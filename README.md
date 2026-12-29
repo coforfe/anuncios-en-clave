@@ -1,12 +1,18 @@
-# Notices in cipher in the Spanish press, 1908-1913
+# Notices in cipher in the Spanish press before the Civil War (1908-1913)
 
 **English** · [Español](README.es.md)
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before 1 April 1939. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+
+**The study, in three stages.** This page is the first; the other two are still to be done.
+
+1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936, and we are still looking.
+2. **During the war**, from 18 July 1936 to 1 April 1939: the press and, in a separate chapter, military messages in cipher.
+3. **After the war.**
 
 > **How reliable they are.** We have looked at 27 of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 

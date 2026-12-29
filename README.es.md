@@ -1,12 +1,18 @@
-# Anuncios en clave en la prensa española, 1908-1913
+# Anuncios en clave en la prensa española antes de la Guerra Civil (1908-1913)
 
 [English](README.md) · **Español**
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior al 1 de abril de 1939. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+
+**El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
+
+1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno, y seguimos buscando.
+2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
+3. **Después de la guerra.**
 
 > **Qué fiabilidad tienen.** Hemos mirado 27 de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 

@@ -113,15 +113,21 @@ firmados = sum(bool(a["firma"]) for a in serie)
 lib = sum(a["periodico"] == "El Liberal" for a in A)
 assert (len(A), vistos, len(serie)) == (28, 27, 22)
 
-ES = f'''# Anuncios en clave en la prensa española, 1908-1913
+ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (1908-1913)
 
 [English](README.md) · **Español**
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior al 1 de abril de 1939. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+
+**El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
+
+1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno, y seguimos buscando.
+2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
+3. **Después de la guerra.**
 
 > **Qué fiabilidad tienen.** Hemos mirado {vistos} de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
@@ -239,15 +245,21 @@ El texto se puede reutilizar con la licencia [CC BY 4.0](LICENSE-CC-BY-4.0.md), 
 Página hermana: [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas).
 '''
 
-EN = f'''# Notices in cipher in the Spanish press, 1908-1913
+EN = f'''# Notices in cipher in the Spanish press before the Civil War (1908-1913)
 
 **English** · [Español](README.es.md)
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before 1 April 1939. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+
+**The study, in three stages.** This page is the first; the other two are still to be done.
+
+1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936, and we are still looking.
+2. **During the war**, from 18 July 1936 to 1 April 1939: the press and, in a separate chapter, military messages in cipher.
+3. **After the war.**
 
 > **How reliable they are.** We have looked at {vistos} of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
