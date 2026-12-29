@@ -112,6 +112,8 @@ How to read the entries: in the copy, (?) marks what is hard to see or doubtful.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Signed: F. F. · Love message · Key: just backwards · 41 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&amp;page=4"><img src="docs/img/01_1908-01-10.png" alt="Clipping of the notice in El Liberal, 10 January 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 10 January 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -162,6 +164,8 @@ It is not clear what “aparato” (apparatus) means here; it could be the telep
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: just backwards · 27 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=bd462122-3139-4abc-83c6-00e39cfde488&amp;page=6"><img src="docs/img/03_1908-05-16.png" alt="Clipping of the notice in El Liberal, 16 May 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 16 May 1908, p. 6, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -191,6 +195,8 @@ The first of the series, and the only one written just backwards, without number
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 46 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=52839acd-9170-4a43-bfa7-f388b18d3ad2&amp;page=6"><img src="docs/img/04_1908-05-19.png" alt="Clipping of the notice in El Liberal, 19 May 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 19 May 1908, p. 6, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -224,6 +230,8 @@ Two words remain unread. “Oenorram” backwards gives “marroneo”; “nof�
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 28 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=cc15d729-5747-4ac6-914a-50c07b784ac3&amp;page=4"><img src="docs/img/05_1908-05-28.png" alt="Clipping of the notice in El Liberal, 28 May 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 28 May 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -253,6 +261,8 @@ The sheet is in very poor condition.
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 30 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&amp;page=6"><img src="docs/img/06_1908-06-01.png" alt="Clipping of the notice in El Liberal, 1 June 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 1 June 1908, p. 6, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -281,6 +291,8 @@ H. de S.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 24 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=d15bb83e-b4b5-47eb-815a-33a89f7c9784&amp;page=4"><img src="docs/img/07_1908-06-04.png" alt="Clipping of the notice in El Liberal, 4 June 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 4 June 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -307,6 +319,8 @@ abarepse 5n2ch4.
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 39 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=a70d7690-a1f8-4c85-a28e-81a5fcb5e37a&amp;page=6"><img src="docs/img/08_1908-06-07.png" alt="Clipping of the notice in El Liberal, 7 June 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 7 June 1908, p. 6, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -338,6 +352,8 @@ The two doubtful words seem to be printed “otreuf” and “s3n4”.
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 62 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&amp;page=4"><img src="docs/img/09_1908-07-18.png" alt="Clipping of the notice in El Liberal, 18 July 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 18 July 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -374,6 +390,8 @@ The “p.” that is “down” might be a blind (*persiana*), but that is only 
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 79 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&amp;page=4"><img src="docs/img/10_1908-08-08.png" alt="Clipping of the notice in El Liberal, 8 August 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 8 August 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -412,6 +430,8 @@ c2m4r nis, ll4g14 c15nt2 ne.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 78 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&amp;page=4"><img src="docs/img/11_1908-08-24.png" alt="Clipping of the notice in El Liberal, 24 August 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 24 August 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -449,6 +469,8 @@ q14 3nd1d5bl4 se.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 29 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f&amp;page=4"><img src="docs/img/12_1908-09-02.png" alt="Clipping of the notice in El Liberal, 2 September 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 2 September 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -476,6 +498,8 @@ H. de S.
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 46 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=280d6b1d-8508-438e-b20e-e97532214844&amp;page=4"><img src="docs/img/13_1908-09-04.png" alt="Clipping of the notice in El Liberal, 4 September 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 4 September 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -510,6 +534,8 @@ It only says “v”. We read *viernes* (Friday) because 4 September 1908 was a 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 24 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2&amp;page=4"><img src="docs/img/14_1908-09-07.png" alt="Clipping of the notice in El Liberal, 7 September 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 7 September 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -538,6 +564,8 @@ The gap could be *resistiré* (“I will hold out”). “H” may stand for *ho
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 43 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=7f7ebb65-2329-42e2-9044-b881f6b92ab8&amp;page=4"><img src="docs/img/15_1908-09-24.png" alt="Clipping of the notice in El Liberal, 24 September 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 24 September 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -568,6 +596,8 @@ d4s45nd2 yotse, aim v3d3t5.
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 46 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=322171b7-eab5-461f-a930-f2d3828ec444&amp;page=4"><img src="docs/img/16_1908-09-30.png" alt="Clipping of the notice in El Liberal, 30 September 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 30 September 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -602,6 +632,8 @@ Just above it there is another notice, in clear and signed: “Quisiera verte si
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 26 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=4d49a832-e0fa-4966-8ebc-048442119ba0&amp;page=6"><img src="docs/img/17_1908-10-04.png" alt="Clipping of the notice in El Liberal, 4 October 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 4 October 1908, p. 6, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -628,6 +660,8 @@ Edecus t4 q14 ol 4scr3b4m4;
 
 **El Liberal**, Madrid, p. 3 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 39 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=96d632b9-885a-4b61-82a8-a83389180b8b&amp;page=3"><img src="docs/img/18_1908-10-09.png" alt="Clipping of the notice in El Liberal, 9 October 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 9 October 1908, p. 3, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -661,6 +695,8 @@ sol sosochid.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 42 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=ed037170-f755-4070-939a-e4e61bcc8232&amp;page=4"><img src="docs/img/19_1908-10-24.png" alt="Clipping of the notice in El Liberal, 24 October 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 24 October 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -691,6 +727,8 @@ c5s3. 4scr3b4m4.
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 30 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&amp;page=4"><img src="docs/img/20_1908-12-16.png" alt="Clipping of the notice in El Liberal, 16 December 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 16 December 1908, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -720,6 +758,8 @@ The library's image is cut off on the right and some line endings are missing; t
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: H. de S. · Love message · Key: 54321, backwards · 49 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=3368774d-220a-42a1-a40e-65d2a1d86d4d&amp;page=6"><img src="docs/img/21_1908-12-28.png" alt="Clipping of the notice in El Liberal, 28 December 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 28 December 1908, p. 6, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -752,6 +792,8 @@ The signature is inside the message, also backwards. “Go to S today” shows t
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 48 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=6f282aa0-2fee-4d62-a34c-982b2ad8b0d4&amp;page=4"><img src="docs/img/22_1909-01-20.png" alt="Clipping of the notice in El Liberal, 20 January 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 20 January 1909, p. 4, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -786,6 +828,8 @@ Here only the risky part is hidden: the hour, the place and how to throw the let
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 39 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&amp;page=4"><img src="docs/img/23_1909-07-25.png" alt="Clipping of the notice in El Liberal, 25 July 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 25 July 1909, p. 4, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -815,6 +859,8 @@ yotse
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Unsigned · Love message · Key: 54321, backwards · 62 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&amp;page=6"><img src="docs/img/24_1909-08-08.png" alt="Clipping of the notice in El Liberal, 8 August 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 8 August 1909, p. 6, CC BY 4.0; cropped.</sub></p>
 
 **As printed**
 
@@ -852,6 +898,8 @@ t5rd4 reya.
 **El Gran Bufón**, Madrid, no. 10, p. 15 (critical humour, no party)  
 *Signed: Pepillo · Love message · Key: 12345 and 7890 · 21 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=a378861e-c56c-49df-a70e-b886cfb9d71f&amp;page=15"><img src="docs/img/25_1913-02-22.jpg" alt="Clipping of the notice in El Gran Bufón, 22 February 1913"></a><br><sub>Photo: Biblioteca Nacional de España, El Gran Bufón, 22 February 1913, p. 15, CC BY 4.0; cropped.</sub></p>
+
 **As printed**
 
 ```text
@@ -881,6 +929,8 @@ Three numbers do not fit the key and we take them as misprints: 90 (it should be
 **El Gran Bufón**, Madrid, no. 16, p. 13 (critical humour, no party)  
 *Signed: Julián · Love message · Key: just backwards · 66 words*
 
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5bf2d5ba-5a87-4e81-9f3b-534333fb9597&amp;page=13"><img src="docs/img/26_1913-04-12.jpg" alt="Clipping of the notice in El Gran Bufón, 12 April 1913"></a><br><sub>Photo: Biblioteca Nacional de España, El Gran Bufón, 12 April 1913, p. 13, CC BY 4.0; cropped.</sub></p>
+
 <details><summary><b>As printed</b></summary>
 
 > ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y et ad nu oesb tu Julián.
@@ -907,6 +957,8 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: C. · Love message · Key: 12345 · 193 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&amp;page=6"><img src="docs/img/27_1913-08-21.png" alt="Clipping of the notice in El Liberal, 21 August 1913"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 21 August 1913, p. 6, CC BY 4.0; cropped.</sub></p>
 
 <details><summary><b>As printed</b></summary>
 
@@ -976,6 +1028,8 @@ Eight notices one after another in the same column, all but the last ending in �
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
 *Signed: C. · Love message · Key: 12345 · 167 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=27db5677-3acb-4fa0-adab-a4741ece3903&amp;page=6"><img src="docs/img/28_1913-09-03.png" alt="Clipping of the notice in El Liberal, 3 September 1913"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 3 September 1913, p. 6, CC BY 4.0; cropped.</sub></p>
 
 <details><summary><b>As printed</b></summary>
 
@@ -1071,7 +1125,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Where they come from
 
-The newspapers can be consulted in the [Hemeroteca Digital](https://hemerotecadigital.bne.es/) of the Biblioteca Nacional de España (BNE). Each entry links to its page. No image is reproduced here.
+The newspapers can be consulted in the [Hemeroteca Digital](https://hemerotecadigital.bne.es/) of the Biblioteca Nacional de España (BNE). Each entry links to its page. The clippings are “Imágenes procedentes de los fondos de la Biblioteca Nacional de España”, under CC BY 4.0; they have only been cropped and enlarged.
 
 The text may be reused under the [CC BY 4.0](LICENSE-CC-BY-4.0.md) licence, and the code under the [MIT](LICENSE) licence. If you find another notice, or a better reading, open an issue in this repository.
 

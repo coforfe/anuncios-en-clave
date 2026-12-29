@@ -16,4 +16,6 @@ Suggested credit:
 
 - **The notices.** Their printed text comes from newspapers of 1908-1913, consulted in the Hemeroteca Digital of the
   Biblioteca Nacional de España (https://hemerotecadigital.bne.es/). We claim no rights over it.
-- **Images.** This repository contains none. The pages are linked, not copied.
+- **Images.** The clippings in `docs/img/` come from the same pages. The library offers those issues under CC BY 4.0,
+  and asks for this credit: «Imágenes procedentes de los fondos de la Biblioteca Nacional de España». We have cropped
+  and enlarged them; the two tallest are joined from two captures. Each entry links to its page.

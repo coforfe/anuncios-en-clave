@@ -98,8 +98,8 @@ def ficha(a, i):
 def ano(x, i):
     return "\n".join(ficha(a, i) for a in A if a["fecha"].startswith(x))
 
-FOTO = ({"es": "Los recortes son «Imágenes procedentes de los fondos de la Biblioteca Nacional de España», con licencia CC BY 4.0; solo se han recortado.",
-         "en": "The clippings are “Imágenes procedentes de los fondos de la Biblioteca Nacional de España”, under CC BY 4.0; they have only been cropped."}
+FOTO = ({"es": "Los recortes son «Imágenes procedentes de los fondos de la Biblioteca Nacional de España», con licencia CC BY 4.0; solo se han recortado y ampliado.",
+         "en": "The clippings are “Imágenes procedentes de los fondos de la Biblioteca Nacional de España”, under CC BY 4.0; they have only been cropped and enlarged."}
         if any(imagen(a) for a in A) else
         {"es": "Aquí no se reproduce ninguna imagen.", "en": "No image is reproduced here."})
 NEZ = {"es": f"""**Uno que no contamos.** En el mismo número de *El Gran Bufón* que Pepillo (22 de febrero de 1913, p. 15) se lee: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» El 38910 **está sin leer**: con la clave de Pepillo daría «istan», que no dice nada. No fuimos los únicos. Dos semanas después ([n.º 12]({N_NEZ}), 8 de marzo, p. 11) le contestaron en el mismo periódico: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» *Nez* y *oreille* son «nariz» y «oreja» en francés.""",
