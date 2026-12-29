@@ -1,0 +1,522 @@
+# Fuente única de los anuncios. De aquí salen anuncios.csv, transcripciones.md y las fichas de los dos README.
+#
+# Cómo está escrito «texto» (copiado de la página, renglón a renglón):
+#   /        cambio de renglón; -/ palabra partida entre dos renglones
+#   ~        el signo o la palabra se ve mal o es dudoso (en la página sale como «(?)»)
+#   <<...>>  trozo impreso en claro, sin clave
+#   {...}    número o palabra que no está en clave dentro de un trozo en clave
+# Cómo está escrita «lectura»:
+#   [palabra]   la ponemos nosotros: no está en el anuncio
+#   [?palabra]  lectura dudosa
+#   [...]       no se puede leer una palabra; [... 3], tres
+# modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
+# sin_leer: palabras dudosas (~) que no se entienden
+# erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
+
+[[anuncio]]
+n = 1
+fecha = "1908-01-10"
+periodico = "El Liberal"
+pagina = 4
+id = "7e788643-6ad5-4916-9f6f-101296755e71"
+sistema = "reves"
+modo = "reves"
+grupo = "suelto"
+firma = "F. F."
+asunto_es = "Se despide de alguien que le parece indiferente"
+asunto_en = "Takes leave of someone who seems indifferent"
+texto = '''Noisap noc oreiuq et anep al / atam em oev et on odnauc / y it nis oviv on aicnerefidni / ut ed aedi al anoicroporp sal / em sanep sacinu sim y ortal- / odi et euqrop oñirac ed ocop / otarapa led orapes em. <<F. F.>>'''
+lectura = '''Me separo del aparato; poco de cariño porque te idolatro y mis únicas penas me las proporciona la idea de tu indiferencia; no vivo sin ti y cuando no te veo me mata la pena; te quiero con pasión. F. F.'''
+lectura_en = '''I am leaving the apparatus; little affection, because I idolise you and my only sorrows come from the thought of your indifference; I cannot live without you, and when I do not see you grief kills me; I love you passionately. F. F.'''
+nota_es = "El sentido de «aparato» no está claro: podría ser el teléfono."
+nota_en = "It is not clear what “aparato” (apparatus) means here; it could be the telephone."
+
+[[anuncio]]
+n = 2
+fecha = "1908-03-21"
+periodico = "ABC"
+pagina = 6
+id = ""
+sistema = "reves"
+modo = "sin texto"
+grupo = "suelto"
+firma = ""
+asunto_es = "Declaración de amor (solo se conoce un trozo)"
+asunto_en = "A declaration of love (only a fragment is known)"
+texto = ''''''
+lectura = '''[...] te quiero con toda mi alma y necesito todito lo que [...]'''
+lectura_en = '''[...] I love you with all my soul and I need every bit of what [...]'''
+nota_es = "**No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés."
+nota_en = "**We have not seen it.** The page can only be consulted on the computers inside the library. This fragment comes from the search engine's snippet, which shows it written backwards."
+
+[[anuncio]]
+n = 3
+fecha = "1908-05-16"
+periodico = "El Liberal"
+pagina = 6
+id = "bd462122-3139-4abc-83c6-00e39cfde488"
+sistema = "reves"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Tres días sin verse, y nota frialdad"
+asunto_en = "Three days apart, and a sense of coldness"
+texto = '''Odarepsesed yotse, dadlairf / otón secah euq és on, oesap / abarepse reya; etrev nis so- / lam nat said {3} euqrop odnerp- / moc on; atlaf nis S sov~. / <<H. de S.>>'''
+lectura = '''[?Voy] S sin falta; no comprendo por qué 3 días tan malos sin verte; ayer esperaba paseo, no sé qué haces; noto frialdad, estoy desesperado. H. de S.'''
+lectura_en = '''[?I will go to] S without fail; I do not understand why, 3 such bad days without seeing you; yesterday I was expecting a walk, I do not know what you are doing; I notice a coldness, I am desperate. H. de S.'''
+erratas = { sov = "voy" }
+nota_es = "Es el primero de la serie y el único escrito solo al revés, sin números. Tres días después ya usa los números."
+nota_en = "The first of the series, and the only one written just backwards, without numbers. Three days later the numbers appear."
+
+[[anuncio]]
+n = 4
+fecha = "1908-05-19"
+periodico = "El Liberal"
+pagina = 6
+id = "52839acd-9170-4a43-bfa7-f388b18d3ad2"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Un siglo sin verse"
+asunto_en = "It feels like a century apart"
+texto = '''Aim nof~ m3 5 t1 q14 sam / q134r2 t4. 5d2r5d5 m5s al / 3 d3v3n5 sam al m35 m1j4r- / c3t5 ase c2m2 em 3 oev t4 n2 / q14 olgis ecerap euq c5r3ñ2 / m3 3nm4ns2 t5n, sam q134r2 / t4. echón ed isac atsah 5y4r / oenorram~ n2. <<H. de S.>>'''
+lectura = '''No [...] ayer hasta casi de noche. Te quiero más; tan inmenso mi cariño que parece siglo que no te veo, y me como esa mujercita mía, la más divina y la más adorada. Te quiero más que tú a mí, [...] mía. H. de S.'''
+lectura_en = '''Not [...] yesterday until it was almost night. I love you more; so immense is my affection that it seems a century since I saw you, and I could eat up that little woman of mine, the most divine and most adored. I love you more than you love me, my [...]. H. de S.'''
+sin_leer = ["nof", "oenorram"]
+nota_es = "Quedan dos palabras sin leer. «Oenorram», al revés, da «marroneo»; «nof» da «fon», que podría ser un apodo."
+nota_en = "Two words remain unread. “Oenorram” backwards gives “marroneo”; “nof” gives “fon”, which might be a pet name."
+
+[[anuncio]]
+n = 5
+fecha = "1908-05-28"
+periodico = "El Liberal"
+pagina = 4
+id = "cc15d729-5747-4ac6-914a-50c07b784ac3"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Una cita fallida, y él sigue tan constante"
+asunto_en = "A missed meeting, and he is as constant as ever"
+texto = '''¡Etnatsnoc nat! Yos, q14r4s / q14, f14r5 q14 sabarepse on; / {8 1/2} sal h5st5 4st1v4, h2r5 al 5 / etsilas n2 asirp t4n35 q14 d35 / 1n3c2 le.—<<H. de S.>>'''
+lectura = '''El único día que tenía prisa no saliste; a la hora estuve, hasta las 8 1/2; no esperabas que fuera; ¿qué quieres?, soy ¡tan constante! H. de S.'''
+lectura_en = '''The one day I was in a hurry you did not come out; I was there on time, until half past eight; you did not expect me to go; what do you want? I am so constant! H. de S.'''
+erratas = { q14r4s = "quieres" }
+nota_es = "La hoja está muy mal conservada."
+nota_en = "The sheet is in very poor condition."
+
+[[anuncio]]
+n = 6
+fecha = "1908-06-01"
+periodico = "El Liberal"
+pagina = 6
+id = "c183777e-8e72-4816-8d84-bb0a6668dcf2"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Muy ocupado, salió solo para verla"
+asunto_en = "Very busy, he went out only to see her"
+texto = '''Adiv im d4 v3d5 s34mpr4 / d4 oiriled le c2n oroda t4, / 2lv3d4s em n2, c15rt2 sonem / {8} v4rt4 p5r5 olos s5l3, c14nt5s / c2n t5rd4 t2d5 2c1p5d2 yum. / <<H. de S.>>'''
+lectura = '''Muy ocupado toda [la] tarde con cuentas; salí solo para verte, 8 menos cuarto; no me olvides, te adoro con el delirio de siempre, vida de mi vida. H. de S.'''
+lectura_en = '''Very busy all afternoon with accounts; I went out only to see you, a quarter to eight; do not forget me, I adore you with the same delirium as ever, life of my life. H. de S.'''
+
+[[anuncio]]
+n = 7
+fecha = "1908-06-04"
+periodico = "El Liberal"
+pagina = 4
+id = "d15bb83e-b4b5-47eb-815a-33a89f7c9784"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Pasará temprano; que no olvide el retrato"
+asunto_en = "He will pass by early; do not forget the portrait"
+texto = '''Otarter sedivlo t4 n2; sam / q134r2 t4 d35 c5d5, v4rt4 d4 / t4ng2 osed q14, S osaca is rop / t4mpr5n3t2 p5s5r4 h23, p5s42 / abarepse 5n2ch4.'''
+lectura = '''Anoche esperaba paseo; hoy pasaré tempranito, por si acaso S; ¡qué deseo tengo de verte!; cada día te quiero más; no te olvides [del] retrato.'''
+lectura_en = '''Last night I was expecting a walk; today I will pass by nice and early, just in case S; how I long to see you!; every day I love you more; do not forget [the] portrait.'''
+erratas = { osed = "deseo" }
+
+[[anuncio]]
+n = 8
+fecha = "1908-06-07"
+periodico = "El Liberal"
+pagina = 6
+id = "a70d7690-a1f8-4c85-a28e-81a5fcb5e37a"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Volvió a pasar por si ella se asomaba"
+asunto_en = "He passed by again in case she looked out"
+texto = '''4ll2 d4 etecnevnoc, im 5 t1 / q14 etrev ed d4s42s sam / m1ch2s t4ng2 erpmeis; otreum~ / v3n4~ m4 3 {8 1/2} sal 5 d4sp14s 3 / 5s2m5b5s et s3 p2r 4ns4g13d5 / ésap t3 d4 orapes m4 c15nd2. / <<Salí para ponerte esto.>>'''
+lectura = '''Cuando me separo de ti, pasé enseguida por si te asomabas, y después a las 8 1/2, y me [?vine] [?muerto]; siempre tengo muchos más deseos de verte que tú a mí, convéncete de ello. Salí para ponerte esto.'''
+lectura_en = '''When I left you I passed by at once in case you looked out, and later at half past eight, and I [?came back] [?dead tired]; I always long to see you far more than you long to see me, believe it. I went out to post you this.'''
+nota_es = "Las dos palabras dudosas parecen impresas «otreuf» y «s3n4»."
+nota_en = "The two doubtful words seem to be printed “otreuf” and “s3n4”."
+
+[[anuncio]]
+n = 9
+fecha = "1908-07-18"
+periodico = "El Liberal"
+pagina = 4
+id = "621bc4c3-39ec-44af-9a9f-c634ca1774d5"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Ella está enferma y él reza por su salud"
+asunto_en = "She is ill, and he prays for her health"
+texto = '''C5r3ñ2 m3 se q14 3nm4ns2 ol / d4 dadiruges al t4n 3, m32 / c2r5z2n, m1ch2 etadiuc 1n5d5~ / se on q14 rebas p1d34r5 y2 / is t~; otisecen oy q14 d3v3n5 / adiv ase c2ns4rv4 et p2rq14 / écer, dulas ut rop D32s 5 idep / aiselgi ut ne? aneub 4st5b5s / on s3 reyaetna 5s2m5st4 et / p2rq14, {2.ª} 5~ sam~ 5~ c53d5 p.~ / rev la 3mpr4s32n al f3g1- / r4t4.'''
+lectura = '''Figúrate la impresión al ver [...] caída, [... 3] 2.ª; ¿por qué te asomaste anteayer si no estabas buena? En tu iglesia pedí a Dios por tu salud, recé porque te conserve esa vida divina que yo necesito; [...] si yo pudiera saber que no es [?nada]... Cuídate mucho, corazón mío, y ten la seguridad de lo inmenso que es mi cariño.'''
+lectura_en = '''Imagine the impression on seeing the [...] down, [... 3] 2nd; why did you look out the day before yesterday if you were not well? In your church I prayed to God for your health, I prayed that he may keep for you that divine life which I need; [...] if only I could know that it is [?nothing]... Take great care of yourself, my heart, and be sure of how immense my affection is.'''
+erratas = { 1n5d5 = "nada", f3g1r4t4 = "figúrate" }
+sin_leer = ["t", "5", "sam", "5", "p."]
+nota_es = "La «p.» que está «caída» podría ser una persiana, pero es solo una idea. «2.ª», «3.ª» y «segunda» vuelven a salir en otros anuncios y no sabemos qué cuentan."
+nota_en = "The “p.” that is “down” might be a blind (*persiana*), but that is only a guess. “2nd”, “3rd” and “second” come back in other notices, and we do not know what they count."
+
+[[anuncio]]
+n = 10
+fecha = "1908-08-08"
+periodico = "El Liberal"
+pagina = 4
+id = "15130aa6-4f1e-44dc-9d12-c95a633ddd10"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Enfermo, se levanta solo para verla y poner el anuncio"
+asunto_en = "Ill, he gets up only to see her and place the notice"
+texto = '''D4l3r32 noc oroda t4, 4sp4r5 / em n2ch4 q14, d4s4sp4r5d2 / 4st23; sojel d4 olos v34nd2t4 / d35s {3} 2tr2s p5s4n q14 q134r2 / n2, 5nt4s c2m2 q134r5s em q14 / l5b32s sut d4 23r, odunema / m13 v4rt4 n4c4s3t2, S v4s~ / D2m3ng2 p14d4s s3, f3s3c5 q14 / m2r5l sam se 4nf4rm4d5d im, / litúni oerc ol orep m4d3c5m4- / nt2 1n ramot 5 h23 4mp4z5d2 / h4; tr3st4 m13 3 olam yotse; / 4st2 p2n4r 3 etrev p2r otnavel / em olos, amac ne ítem m4 / c2m4r nis, ll4g14 c15nt2 ne.'''
+lectura = '''En cuanto llegué, sin comer, me metí en cama; solo me levanto por verte y poner esto; estoy malo y muy triste; he empezado hoy a tomar un medicamento, pero lo creo inútil, mi enfermedad es más moral que física; si puedes, domingo [?ves] S; necesito verte muy a menudo, oír de tus labios que me quieras como antes; no quiero que pasen otros 3 días viéndote solo de lejos; estoy desesperado; qué noche me espera; te adoro con delirio.'''
+lectura_en = '''As soon as I arrived, without eating, I went to bed; I get up only to see you and to place this; I am ill and very sad; today I have begun to take a medicine, but I think it useless, my illness is more of the spirit than of the body; if you can, on Sunday [?go to] S; I need to see you very often, to hear from your lips that you love me as before; I do not want another 3 days to go by seeing you only from afar; I am desperate; what a night awaits me; I adore you with delirium.'''
+
+[[anuncio]]
+n = 11
+fecha = "1908-08-24"
+periodico = "El Liberal"
+pagina = 4
+id = "1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Soñó con ella en la siesta"
+asunto_en = "He dreamed of her during his siesta"
+texto = '''Odazortsed abatse, c5b5ll2 / 5m3~ ne rilas p1d4 on. C2lm2 / le se y5, c2nt3g2 s2ñ4 reya d4 / s34st5 al 4n. P14d4s 3m5g3- / n5rt4 {que} 4xtr52rd3n5r32 sam / c5r3ñ2 led añeud seré q14 / m3r5. aim n4n5, 1nst5nt4 in / 2lv3d4s em n2; v3v3r redop / arap v4rt4 n4c4s3t2, p5s43n~ / sedivlo et n2, S t5rd5m2s s3. / Adaroda sam m1j4r l5, 5lm5 / m3, adiv im 4r4s; 3d45l t1y2 le / c2n res m3 t2d2 m5s 1n4 s4, / q134r2 t4 m5s v42 et sam c15nt2 / q14 3nd1d5bl4 se.'''
+lectura = '''Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.'''
+lectura_en = '''There is no doubt that the more I see you the more I love you; my whole being becomes more one with your ideal self; you are my life, my soul, the most adored of women. If we are late at S, do not forget the [?little walk]; I need to see you in order to live; do not forget me for [an] instant, my girl. See, you are mistress of the most extraordinary affection you can imagine. In yesterday's siesta I dreamed of you; that beats everything. I could not go out on [?my] horse, it was worn out.'''
+erratas = { 5m3 = "mi", 1nst5nt4 = "instante" }
+
+[[anuncio]]
+n = 12
+fecha = "1908-09-02"
+periodico = "El Liberal"
+pagina = 4
+id = "60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Un alfiler y unas alhajitas"
+asunto_en = "A pin and some little jewels"
+texto = '''Relifla 4l eracas m5ñ5n5, / m1ch2 q134r4m4. B2n3t5 / t5n arac ase c2m2 et 3 v42 t4 / on q14 olgis nu. <<Qué ganas / tengo de ver mis alhajitas. / H. de S.>>'''
+lectura = '''Un siglo que no te veo, y te como esa cara tan bonita. Quiéreme mucho; mañana sacaré el alfiler. Qué ganas tengo de ver mis alhajitas. H. de S.'''
+lectura_en = '''A century since I saw you, and I could eat up that pretty face of yours. Love me very much; tomorrow I will get the pin out. How I long to see my little jewels. H. de S.'''
+
+[[anuncio]]
+n = 13
+fecha = "1908-09-04"
+periodico = "El Liberal"
+pagina = 4
+id = "280d6b1d-8508-438e-b20e-e97532214844"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Un disgusto: una palabra puede devolverles la alegría"
+asunto_en = "A quarrel: one word can bring back their happiness"
+texto = '''¡Olasneip! adiv n14str5 adot / d4 f4l3c3d5d al f14r5 q13z5 / q14 ol d4str13r 3nc2mpr4ns3- / bl4 nóicanimreted 1n5, 5l4gr- / 35 al d4v2lv4rn2s p14d4, aim / adiv t1y5 p5l5br5 1n5; omref- / ne 3 d4s4sp4r5d2 t5rd4 al ésap / reya; S 4n q14d4 v le q14 / q134r2 yoh. <<Primera imposible. Segunda dudosa, creo que sí.>>'''
+lectura = '''Hoy quiero que el v[iernes] quede en S; ayer pasé la tarde desesperado y enfermo; una palabra tuya, vida mía, puede devolvernos la alegría; una determinación incomprensible, destruir lo que quizá fuera la felicidad de toda nuestra vida, ¡piénsalo! Primera imposible. Segunda dudosa, creo que sí.'''
+lectura_en = '''Today I want F[riday] to stay at S; yesterday I spent the afternoon desperate and ill; one word of yours, my life, can give us back our happiness; an incomprehensible decision, to destroy what might be the happiness of our whole life, think of it! First impossible. Second doubtful, I think so.'''
+nota_es = "Solo pone «v». Leemos «viernes» porque el 4 de septiembre de 1908 fue viernes; es una deducción."
+nota_en = "It only says “v”. We read *viernes* (Friday) because 4 September 1908 was a Friday; that is a deduction."
+
+[[anuncio]]
+n = 14
+fecha = "1908-09-07"
+periodico = "El Liberal"
+pagina = 4
+id = "5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Desesperado, sin ver ninguna señal"
+asunto_en = "In despair, with no sign from her"
+texto = '''M4d35n2 m13 H, amitlú / v2lv3. Adiv im~ se q14 du- / las ut p2r p3d2; aim 5lm5 soid / p2r ésistis~ eur~ on; s4ñ5l v4r / in d4s4sp4r5d2.'''
+lectura = '''Desesperado; ni ver señal; no [... 2] por Dios, alma mía; pido por tu salud, que es [?mi] vida. Volví última H; muy mediano.'''
+lectura_en = '''Desperate; not even a sign to be seen; not [... 2] for God's sake, my soul; I pray for your health, which is [?my] life. I went back at the last H; in poor shape.'''
+sin_leer = ["ésistis", "eur"]
+nota_es = "Lo que falta podría ser «resistiré». «H» puede ser «hora» o un lugar."
+nota_en = "The gap could be *resistiré* (“I will hold out”). “H” may stand for *hora* (hour) or for a place."
+
+[[anuncio]]
+n = 15
+fecha = "1908-09-24"
+periodico = "El Liberal"
+pagina = 4
+id = "7f7ebb65-2329-42e2-9044-b881f6b92ab8"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Espera la tarde para verla y hablar"
+asunto_en = "Waiting for the afternoon to see her and talk"
+texto = '''Noisap acol sam al c2n s34m- / pr4 q14rr4 t4 3 q134r2 et ser- / asep sol 5p4s5r q14 im 4n ras- / nep d4 m2m4nt2 in sejed n2; / m3sm2 ol q134r4s em s3 23rt4 / arap, h5bl4m2s q14 p5r5, / v4rt4 p5r5 t5rd4 al ll4g14 q14 / d4s45nd2 yotse, aim v3d3t5.'''
+lectura = '''Vidita mía, estoy deseando que llegue la tarde para verte, para que hablemos, para oírte si me quieres lo mismo; no dejes ni [un] momento de pensar en mí, que a pesar [de] los pesares te quiero y te querré siempre con la más loca pasión.'''
+lectura_en = '''My darling life, I am longing for the afternoon to come so as to see you, so that we may talk, to hear from you whether you love me just the same; do not stop thinking of me for [a] moment, for in spite [of] everything I love you and will always love you with the maddest passion.'''
+erratas = { q14rr4 = "querré" }
+
+[[anuncio]]
+n = 16
+fecha = "1908-09-30"
+periodico = "El Liberal"
+pagina = 4
+id = "322171b7-eab5-461f-a930-f2d3828ec444"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Triste por algo que ella ya sabe"
+asunto_en = "Sad about something she already knows"
+texto = '''H2mbr4s sol d4 d4sgr5c35d2 / sam le h5r35s m4 p2rq14, / aím amla 4s2 n1nc5 h5g5s on, / sonem q134r5s em 3 pr42c1p4s / t4 q14 omet, sám oroda et q14 / m35 h3j3t5 sedud on orep, / sebas q14 t4~ p2r etsirt m13 / yotse. <<Me fuí casa H en segui- / da 3.ª>>'''
+lectura = '''Estoy muy triste por [?lo] que sabes, pero no dudes, hijita mía, que te adoro más; temo que te preocupes y me quieras menos; no hagas nunca eso, alma mía, porque me harías el más desgraciado de los hombres. Me fui casa H enseguida 3.ª'''
+lectura_en = '''I am very sad about [?what] you know, but do not doubt, my dear girl, that I adore you more; I am afraid that you may worry and love me less; never do that, my soul, for you would make me the most wretched of men. I went to H's house straight away 3rd'''
+erratas = { "t4~" = "lo" }
+nota_es = "Justo encima hay otro anuncio, en claro y firmado: «Quisiera verte sin falta; no dejes paseo H de S.». Apoya que esta serie es de H. de S. aunque muchos anuncios vayan sin firma."
+nota_en = "Just above it there is another notice, in clear and signed: “Quisiera verte sin falta; no dejes paseo H de S.” (I should like to see you without fail; do not miss the walk). It supports the idea that the series is by H. de S. even though many notices are unsigned."
+
+[[anuncio]]
+n = 17
+fecha = "1908-10-04"
+periodico = "El Liberal"
+pagina = 6
+id = "4d49a832-e0fa-4966-8ebc-048442119ba0"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Le pregunta por qué está triste"
+asunto_en = "He asks why she is sad"
+texto = '''<<Tu tristeza me causa mucha / pena, ¿qué tienes? Bueno ó / malo díme lo que sea, quiero / saberlo.>> Arucol noc oroda t4. / Edecus t4 q14 ol 4scr3b4m4;'''
+lectura = '''Tu tristeza me causa mucha pena, ¿qué tienes? Bueno o malo dime lo que sea, quiero saberlo. Escríbeme lo que te sucede; te adoro con locura.'''
+lectura_en = '''Your sadness gives me great sorrow, what is the matter? Good or bad, tell me whatever it is, I want to know. Write to me what is happening to you; I adore you madly.'''
+
+[[anuncio]]
+n = 18
+fecha = "1908-10-09"
+periodico = "El Liberal"
+pagina = 3
+id = "96d632b9-885a-4b61-82a8-a83389180b8b"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Dichosos los que pueden hablar todos los días"
+asunto_en = "Happy are those who can talk every day"
+texto = '''<<El día de ayer me pareció de / aquellos de nuestros ma- / los tiempos; creí c H, estuve / 1 hora desde 7 menos 1/4.>> 4s- / cr3b4m4, m3sm5 al s34mpr4 se- / ré?; oñirac le atam m4; d35s / sol sodot h5bl5r p14d4n q14 / sol sosochid.'''
+lectura = '''El día de ayer me pareció de aquellos de nuestros malos tiempos; creí c H, estuve 1 hora desde 7 menos 1/4. Dichosos los que pueden hablar todos los días; me mata el cariño; ¿eres siempre la misma? Escríbeme.'''
+lectura_en = '''Yesterday seemed to me like one of those days of our bad times; I thought c H, I was there 1 hour from a quarter to 7. Happy are those who can talk every day; affection is killing me; are you still the same? Write to me.'''
+nota_es = "«c H» parece «casa H»."
+nota_en = "“c H” looks like *casa H* (H's house)."
+
+[[anuncio]]
+n = 19
+fecha = "1908-10-24"
+periodico = "El Liberal"
+pagina = 4
+id = "ed037170-f755-4070-939a-e4e61bcc8232"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "La buscó casi toda la tarde"
+asunto_en = "He looked for her most of the afternoon"
+texto = '''<<Buen día ayer, no sé si resis- / tiré muchos así. A pesar de / que me aseguraste que no irías / C, estuve de 6 1/4 á 7. ¿No pu- / diste 2.ª?>> Erpmeis d4 oiriled / le noc oroda t4; d3sg1st5d2 / m13; b1sc5nd2t4 t5rd4 t2d5 / c5s3. 4scr3b4m4.'''
+lectura = '''Buen día ayer, no sé si resistiré muchos así. A pesar de que me aseguraste que no irías C, estuve de 6 1/4 a 7. ¿No pudiste 2.ª? Escríbeme. Casi toda [la] tarde buscándote; muy disgustado; te adoro con el delirio de siempre.'''
+lectura_en = '''A fine day yesterday, I do not know if I can stand many like it. Although you assured me that you would not go to C, I was there from a quarter past 6 to 7. Could you not manage the 2nd? Write to me. Almost all afternoon looking for you; very upset; I adore you with the same delirium as ever.'''
+
+[[anuncio]]
+n = 20
+fecha = "1908-12-16"
+periodico = "El Liberal"
+pagina = 4
+id = "9eb8ce6a-6fce-4401-831f-e90020162de5"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "¿Tendrá miedo al agua, como ayer?"
+asunto_en = "Is she afraid of the rain, as yesterday?"
+texto = '''Oroda et y2 q14 ol c2mpr4n~- / d4r5s j5m5s, n1nc5; rey5~ / c2m2 5g15 la odeim t34n4s ...~ / h23 q14 se is etrev d4 4sp4r5n~- / z5 al noc h3c4 q14 ol 4xpl3c5- / t4.—<<H. de S.>>'''
+lectura = '''Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.'''
+lectura_en = '''Understand what I did in the hope of seeing you, if today [...] you are afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.'''
+erratas = { rey5 = "ayer" }
+sin_leer = ["..."]
+nota_es = "La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros."
+nota_en = "The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us."
+
+[[anuncio]]
+n = 21
+fecha = "1908-12-28"
+periodico = "El Liberal"
+pagina = 6
+id = "3368774d-220a-42a1-a40e-65d2a1d86d4d"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = "H. de S."
+asunto_es = "Le pide verse por la mañana para hablar más"
+asunto_en = "He asks to meet in the morning, to talk longer"
+texto = '''S {de} H ut t3 nis v3v3r p14d4 / on; 5nt4s c2m2 q134r4s m4 q14 / soibal sut d4 23r d4s42, h5bl5r / d4 t34mp2 sam renet arap m5- / ñ5n5 al rop S 5 h23 f14r5s q14 / d4s45r35 q14 se ísa v4rt4 nis / t34mp2 t5nt2 rasap p14d2 on. / <<Salgo solo para ponerte esto.>>'''
+lectura = '''No puedo pasar tanto tiempo sin verte; así es que desearía que fueras hoy a S por la mañana para tener más tiempo de hablar; deseo oír de tus labios que me quieres como antes; no puede vivir sin ti tu H. de S. Salgo solo para ponerte esto.'''
+lectura_en = '''I cannot go so long without seeing you; so I would like you to go to S today in the morning, to have more time to talk; I want to hear from your lips that you love me as before; your H. de S. cannot live without you. I am going out only to place this.'''
+nota_es = "La firma va dentro del mensaje, también al revés. «Fueras hoy a S» muestra que S es el lugar donde se veían."
+nota_en = "The signature is inside the message, also backwards. “Go to S today” shows that S is the place where they met."
+
+[[anuncio]]
+n = 22
+fecha = "1909-01-20"
+periodico = "El Liberal"
+pagina = 4
+id = "6f282aa0-2fee-4d62-a34c-982b2ad8b0d4"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Cómo recoger una carta a medianoche"
+asunto_en = "How to pick up a letter at midnight"
+texto = '''<<Si hoy no nos vemos, como / no espero, pues supongo>> / piel~ ohl~ 3~, <<escríbeme una carta / muy larga>> (ellac al d4 oidem / ne 3 anera noc sahce al, {12} sal / 5 echon 4st5 r4c2j4r4 q14) <<mi / desesperación no puede>> (asap / t4 q14 s5b4r s3n m5s d35 1n / 4sp4r5r.)'''
+lectura = '''Si hoy no nos vemos, como no espero, pues supongo [... 3], escríbeme una carta muy larga (que recogeré esta noche a las 12; la echas con arena y en medio de la calle); mi desesperación no puede (esperar un día más sin saber qué te pasa).'''
+lectura_en = '''If we do not see each other today, as I do not expect, for I suppose [... 3], write me a very long letter (which I will pick up tonight at 12; throw it with sand and into the middle of the street); my despair cannot (wait one more day without knowing what is the matter with you).'''
+sin_leer = ["piel", "ohl", "3"]
+erratas = { r4c2j4r4 = "recogeré" }
+nota_es = "Aquí solo va en clave lo comprometido: la hora, el lugar y el modo de tirar la carta. Suponemos que la arena era para que pesara."
+nota_en = "Here only the risky part is hidden: the hour, the place and how to throw the letter. We suppose the sand was there to give it weight."
+
+[[anuncio]]
+n = 23
+fecha = "1909-07-25"
+periodico = "El Liberal"
+pagina = 4
+id = "25757d1b-b206-4517-a5f9-a047384b0ecf"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Fue a verla y no estaba"
+asunto_en = "He went to see her and she was not there"
+texto = '''<<Volvió aga~ 7 1/2 2~ v~ y no tu- / vo la suerte de verele~; ¿dón- / de estaba?>> Amsim al seré, m2- / m4nt2s pr4s4nt4s ne c2m2 s1- / fr3d2 h4 on, 5h2r5 ím erbos / c54 t2d2 q14 p5r4c4, 3m5g3n5r- / t4 p14d4s on c2m2 etsirt nat / yotse'''
+lectura = '''Volvió [...] 7 1/2 [... 2] y no tuvo la suerte de [?verla]; ¿dónde estaba? Estoy tan triste como no puedes imaginarte; parece que todo cae sobre mí; ahora no he sufrido como en presentes momentos; ¿eres la misma?'''
+lectura_en = '''He came back [...] half past 7 [... 2] and was not lucky enough to [?see her]; where was she? I am sadder than you can imagine; everything seems to fall on me; I have never suffered as at the present moments; are you the same?'''
+erratas = { verele = "verla" }
+sin_leer = ["aga", "2", "v"]
+
+[[anuncio]]
+n = 24
+fecha = "1909-08-08"
+periodico = "El Liberal"
+pagina = 6
+id = "d847c6b2-4369-48f5-8f04-646b7c10b3cb"
+sistema = "B"
+modo = "reves"
+grupo = "serie"
+firma = ""
+asunto_es = "Un ataque al corazón, y una carta que no llega"
+asunto_en = "A heart attack, and a letter that does not arrive"
+texto = '''<<Aún no está en mi poder por / no haber llegado L. C.; es- / pero será hoy; hasta en esto / desgracia; pues deseo con loca / impaciencia.>> Oñirac d4l3r5nt4 / sam 4l noc oroda et q14 m3r5, / m2m4nt2 1n in sedivlo m4 on. / M4j2r 51nq14 b34n yotse on / t5rd4 {6} 4st2 p2n4rt4 h5st5 3 / 3nst5nt4s p2r 5h2g5b5 em, / c2r5z2n la 5t5q14 nu d32 em / t5rd4 reya.'''
+lectura = '''Aún no está en mi poder por no haber llegado L. C.; espero será hoy; hasta en esto desgracia; pues deseo con loca impaciencia. Ayer tarde me dio un ataque al corazón, me ahogaba por instantes, y hasta ponerte esto, 6 tarde, no estoy bien, aunque mejor. No me olvides ni un momento; mira que te adoro con el más delirante cariño.'''
+lectura_en = '''It is not yet in my hands because it has not reached L. C.; I hope it will be today; unlucky even in this; for I long for it with mad impatience. Yesterday afternoon I had a heart attack, I was suffocating by the moment, and up to the time of placing this, 6 in the afternoon, I am not well, although better. Do not forget me for a moment; see how I adore you with the most delirious affection.'''
+nota_es = "«L. C.» es probablemente la Lista de Correos: es una deducción."
+nota_en = "“L. C.” is probably *Lista de Correos* (poste restante); that is a deduction."
+
+[[anuncio]]
+n = 25
+fecha = "1913-02-22"
+periodico = "El Gran Bufón"
+numero = 10
+pagina = 15
+id = "a378861e-c56c-49df-a70e-b886cfb9d71f"
+sistema = "A+"
+modo = "normal"
+grupo = "suelto"
+firma = "Pepillo"
+asunto_es = "Pepillo se queja a Pura"
+asunto_en = "Pepillo complains to Pura"
+texto = '''<<PURA.>> Encanto de tu 0202. Si 90 m2 / q33832718 c4m4 y4 h17316 c4818 q52 m2 / g5891820. No te olvida tu <<Pepillo.>>'''
+lectura = '''Pura. Encanto de tu nene. Si [?tú] me quisieras como yo, harías cosas que me gustasen. No te olvida tu Pepillo.'''
+lectura_en = '''Pura. Delight of your little boy. If [?you] loved me as I love you, you would do things that pleased me. Your Pepillo does not forget you.'''
+erratas = { 90 = "tú", q33832718 = "quisieras", h17316 = "harías" }
+nota_es = "Hay tres números que no cuadran con la clave y los tomamos por erratas: 90 (sería 95, «tú»), el primer 3 de q33832718 (sería 5) y el último 6 de h17316 (sería 8)."
+nota_en = "Three numbers do not fit the key and we take them as misprints: 90 (it should be 95, *tú*), the first 3 of q33832718 (it should be 5) and the final 6 of h17316 (it should be 8)."
+
+[[anuncio]]
+n = 26
+fecha = "1913-04-12"
+periodico = "El Gran Bufón"
+numero = 16
+pagina = 13
+id = "5bf2d5ba-5a87-4e81-9f3b-534333fb9597"
+sistema = "reves"
+modo = "palabra"
+grupo = "suelto"
+firma = "Julián"
+asunto_es = "Todo en claro, menos el beso"
+asunto_en = "All in clear except the kiss"
+texto = '''<<ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y>> et ad nu oesb <<tu Julián.>>'''
+lectura = '''Enna. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa a ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y te da un beso tu Julián.'''
+lectura_en = '''Enna. I think you will be pleased with the way I am going about it, seeing you every day without anyone noticing. My life, how I long for this to be over. I love you more and more; the harder circumstances become, the more I adore you: is it the same for you? It is, isn't it? Trust always in this great affection, and a kiss from your Julián.'''
+erratas = { oesb = "beso" }
+nota_es = "Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 de abril de 1913), p. 15. «Oesb» no es «beso» al revés exacto («oseb»): las dos letras del medio están cambiadas."
+nota_en = "It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 April 1913), p. 15. “Oesb” is not exactly *beso* (kiss) backwards, which would be “oseb”: the two middle letters are swapped."
+
+[[anuncio]]
+n = 27
+fecha = "1913-08-21"
+periodico = "El Liberal"
+pagina = 6
+id = "5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a"
+sistema = "A"
+modo = "normal"
+grupo = "micape"
+firma = "C."
+asunto_es = "Carta por entregas a Micape: celos, quejas y un abrazo"
+asunto_en = "A letter in instalments to Micape: jealousy, complaints and an embrace"
+texto = '''Adorada Micape: Siento muchísimo sufrimientos tuyos; 2nf2rm2d1d m31 tú tienes medios c5r1rl1, como 1gr1v1rl1; p2rd4n1m2 4f2ns1 4r4~ amargado amor propio escuchando conversación quien dices (sigue) // que poníais todos medios vosotros conseguirlo diciéndome manera hablarle tú conversaciones, no ha sido, por no q52r2r 2l, oyendo todo esto yo q52r32nd4t2 c4m4 á (sigue) // nadie q53s2; d31 n4ch2 p2ns1nd4 Micape, puedes figurarte qué efecto causaría, qué paciencia oir gr4s2r31s que no creí, sin poder contestarle por no d2sc5br3rl4 (sigue). // Conociéndote sobradamente fué d3r3g3rm3 1 t3 como te dije en mi primera; no te c4n4zc4 siendo como eres ahora; sólo q52r2s á m3, dices hoy (sigue). // Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st2~ m5nd4, imposible poder decirte periódico todo (sigue). // cuando regreses buscaremos medios hablar solos, 1t4rm2nt1rt2 n4 quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al r21l3z1rl4, para qué, faltándote valor (sigue) // ¿Q52 p4dr31 4c5rr3r q52r32nd4t2~? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue) // no me escribes todas ds t5 como párrafo ante último carta lunes, terminándolas c4n 5n f52rt2 1br1z4 c4m4 el que te envía tuyo C.'''
+lectura = '''Adorada Micape: Siento muchísimo sufrimientos tuyos; enfermedad mía tú tienes medios curarla, como agravarla; perdóname ofensa [...] amargado amor propio escuchando conversación quien dices (sigue) // que poníais todos medios vosotros conseguirlo diciéndome manera hablarle tú conversaciones, no ha sido, por no querer él, oyendo todo esto yo queriéndote como a (sigue) // nadie quise; día noche pensando Micape, puedes figurarte qué efecto causaría, qué paciencia oír groserías que no creí, sin poder contestarle por no descubrirlo (sigue). // Conociéndote sobradamente fue dirigirme a ti como te dije en mi primera; no te conozco siendo como eres ahora; solo quieres a mí, dices hoy (sigue). // Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única [?este] mundo, imposible poder decirte periódico todo (sigue). // cuando regreses buscaremos medios hablar solos, atormentarte no quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al realizarlo, para qué, faltándote valor (sigue) // ¿Qué podría ocurrir [?queriéndote]? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue) // no me escribes todas ds tú como párrafo ante último carta lunes, terminándolas con un fuerte abrazo como el que te envía tuyo C.'''
+lectura_en = '''Adored Micape: I am very sorry for your sufferings; my illness, you have the means to cure it, as to make it worse; forgive me offence [...] embittered pride on hearing conversation the one you say (continued) // that you all did everything to achieve it, telling me the way to speak to him you conversations, it has not been, because he did not want to, hearing all this I, loving you as (continued) // I loved nobody; day night thinking Micape, you can imagine what effect it would have, what patience to hear coarse words that I did not believe, without being able to answer him so as not to give it away (continued). // Knowing you only too well was to turn to you as I told you in my first; I do not know you, being as you are now; you love only me, you say today (continued). // However, impossible to carry it out, true affection lets nothing stand in its way, it tramples on everything; seeing examples daily; you will be the only one [?this] world, impossible to be able to tell you everything in a newspaper (continued). // when you return we will look for means to talk alone, I do not want to torment you, I am suffering enough myself; I began to keep what I offered, that we should be alone when carrying it out, what for, if you lack courage (continued) // What could happen [?loving you]? Nothing, a very great proof that your affection is only tacked together is that you sacrifice it for so little, why (continued) // do you not write to me all [?with] *tú* as the last paragraph but one Monday's letter, ending them with a strong embrace like the one sent to you by your C.'''
+erratas = { d3r3g3rm3 = "dirigirme", q52r2s = "quieres", 2st2 = "este" }
+sin_leer = ["4r4"]
+nota_es = "Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta."
+nota_en = "Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter."
+
+[[anuncio]]
+n = 28
+fecha = "1913-09-03"
+periodico = "El Liberal"
+pagina = 6
+id = "27db5677-3acb-4fa0-adab-a4741ece3903"
+sistema = "A"
+modo = "normal"
+grupo = "micape"
+firma = "C."
+asunto_es = "Otra carta a Micape: teme que ella quiera romper"
+asunto_en = "Another letter to Micape: he fears she wants to break it off"
+texto = '''Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue) // llegada tuya; deseos grandísimos desahogar tanto sufrimiento, desde que hiciste último viaje, á pesar de tus manifestaciones contrarias, acentúas más deseos rompimiento, queriendo hacerle inevitable (sigue). // ¡Como juegas conmigo! Empeñándote tú tendrá que ser forzosamente, pero con todas sus consecuencias, suceda lo que quiera ¿cómo quedo yo después? Verte imposible (sigue). // Igual creo que te pasará siendo verdad cuanto dices, q52 2nf2rm2 y4 m52r1 s43 v32j4 n4 3mp4rt1 tú varía mucho, con p4s3c34n, j4v2n, haces bien (sigue) // no querer, mucho más teniendo proporcion mejor en todo, y, sobre todo, realizable en seguida, contrario nosotros, imposible realizarse; así, cuando vengas, como soberana dispondrás (sigue). // Yo, sintiéndolo hasta el alma, minando mi salud, procuraré contenerme hasta donde pueda; pedirme visitarte no hagas comprende sacrificio sería, pudiendo ocurrir cualquier día (sigue) // algo desagradable, que tú eres primera debes evitar, esperando llegada resolución tuya, sabes siempre te adora, envía abrazo, tuyo C.'''
+lectura = '''Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue) // llegada tuya; deseos grandísimos desahogar tanto sufrimiento, desde que hiciste último viaje, a pesar de tus manifestaciones contrarias, acentúas más deseos rompimiento, queriendo hacerle inevitable (sigue). // ¡Cómo juegas conmigo! Empeñándote tú tendrá que ser forzosamente, pero con todas sus consecuencias, suceda lo que quiera ¿cómo quedo yo después? Verte imposible (sigue). // Igual creo que te pasará siendo verdad cuanto dices, que enferme yo, muera, soy viejo, no importa; tú varía mucho, con posición, joven, haces bien (sigue) // no querer, mucho más teniendo proporción mejor en todo, y, sobre todo, realizable enseguida, contrario nosotros, imposible realizarse; así, cuando vengas, como soberana dispondrás (sigue). // Yo, sintiéndolo hasta el alma, minando mi salud, procuraré contenerme hasta donde pueda; pedirme visitarte no hagas comprende sacrificio sería, pudiendo ocurrir cualquier día (sigue) // algo desagradable, que tú eres primera debes evitar, esperando llegada resolución tuya, sabes siempre te adora, envía abrazo, tuyo C.'''
+lectura_en = '''Adored Micape: Twenty-fifth twenty-seventh, received; great joy to hear from you; completely bewildered by your letters, much more being unable to write freely. Station Madrid letter (continued) // your arrival; very great wish to pour out so much suffering, since you made your last journey, in spite of your statements to the contrary, you stress more the wish to break off, wanting to make it inevitable (continued). // How you play with me! If you insist it will have to be, but with all its consequences, come what may, how am I left afterwards? Impossible to see you (continued). // I think the same will happen to you if all you say is true, that I should fall ill, die, I am old, it does not matter; you it is very different, with position, young, you do well (continued) // not to want it, much more having a better match in everything and, above all, one that can be carried out at once, unlike us, impossible to carry out; so, when you come, you shall decide like a queen (continued). // I, feeling it to my soul, undermining my health, will try to contain myself as far as I can; do not ask me to visit you, understand it would be a sacrifice, since any day there could happen (continued) // something unpleasant, which you are the first who must avoid, awaiting your arrival and decision, you know he always adores you, sends an embrace, your C.'''
+nota_es = "Siete anuncios seguidos. Solo pone en números la frase que más le duele: que es viejo y que ella es joven y tiene posición. Hay más entregas a Micape escritas del todo en claro, el [27 de julio](https://hemerotecadigital.bne.es/hd/es/viewer?id=212316e7-4a07-4beb-87ce-91bc8d7b9475&page=6) y el [4 de septiembre](https://hemerotecadigital.bne.es/hd/es/viewer?id=be128d0a-f744-4656-aeab-8d3e5ec3b77c&page=6) de 1913."
+nota_en = "Seven notices one after another. He puts into numbers only the sentence that hurts most: that he is old, and that she is young and well placed. There are more instalments to Micape written entirely in clear, on [27 July](https://hemerotecadigital.bne.es/hd/es/viewer?id=212316e7-4a07-4beb-87ce-91bc8d7b9475&page=6) and [4 September](https://hemerotecadigital.bne.es/hd/es/viewer?id=be128d0a-f744-4656-aeab-8d3e5ec3b77c&page=6) 1913."
