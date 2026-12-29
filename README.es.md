@@ -6,12 +6,12 @@
 
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
-**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
-**El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
+**El estudio, en tres etapas.** Esta página es la primera. La segunda [ya está empezada](guerra.es.md) y la tercera está por hacer.
 
 1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno: contamos [qué hemos mirado](#despues).
-2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
+2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
 > **Qué fiabilidad tienen.** Hemos mirado 27 de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
@@ -1061,7 +1061,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 - **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 14 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
-- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado](#despues)). Se probaron pocas claves, todas sencillas.
+- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.
 - **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 

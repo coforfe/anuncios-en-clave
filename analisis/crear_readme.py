@@ -121,12 +121,12 @@ ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (ha
 
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
-**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
-**El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
+**El estudio, en tres etapas.** Esta página es la primera. La segunda [ya está empezada](guerra.es.md) y la tercera está por hacer.
 
 1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno: contamos [qué hemos mirado](#despues).
-2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
+2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
 > **Qué fiabilidad tienen.** Hemos mirado {vistos} de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
@@ -256,7 +256,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 - **Entero o casi.** {enteros} anuncios se leen enteros. En los demás hay algún hueco o alguna de las {dud} palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
-- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado](#despues)). Se probaron pocas claves, todas sencillas.
+- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.
 - **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 
@@ -277,12 +277,12 @@ EN = f'''# Notices in cipher in the Spanish press before the Civil War (up to Ju
 
 From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. We have searched up to July 1936, but all those found date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
-**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 
-**The study, in three stages.** This page is the first; the other two are still to be done.
+**The study, in three stages.** This page is the first. The second [has been started](guerra.md) and the third is still to be done.
 
 1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936: see [what we have searched](#despues).
-2. **During the war**, from 18 July 1936 to 1 April 1939: the press and, in a separate chapter, military messages in cipher.
+2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
 > **How reliable they are.** We have looked at {vistos} of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
@@ -412,7 +412,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 - **All or almost.** {enteros} notices are read in full. The others have some gap or one of the {dud} doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
-- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched](#despues)). Few keys were tried, all of them simple.
+- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
 - **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. There may be studies we do not know of.
 - **The keys were easy.** What is interesting here is not the key but the messages: what was hidden, and from whom.
 
