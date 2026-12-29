@@ -75,7 +75,7 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 | 24 | 8&nbsp;ago&nbsp;1909 | *El&nbsp;Liberal* | — | [Un ataque al corazón, y una carta que no llega](#a24) | 62 | Entero |
 | 25 | 22&nbsp;feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo se queja a Pura](#a25) | 21 | Casi&nbsp;entero |
 | 26 | 12&nbsp;abr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [Todo en claro, menos el beso](#a26) | 66 | Entero |
-| 27 | 21&nbsp;ago&nbsp;1913 | *El&nbsp;Liberal* | C. | [Carta por entregas a Micape: celos, quejas y un abrazo](#a27) | 193 | Casi&nbsp;entero |
+| 27 | 21&nbsp;ago&nbsp;1913 | *El&nbsp;Liberal* | C. | [Carta por entregas a Micape: celos, quejas y un abrazo](#a27) | 194 | Casi&nbsp;entero |
 | 28 | 3&nbsp;sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Otra carta a Micape: teme que ella quiera romper](#a28) | 167 | Entero |
 
 La copia completa está también en [datos/transcripciones.md](datos/transcripciones.md), y la lista para hoja de cálculo, en [datos/anuncios.csv](datos/anuncios.csv).
@@ -908,7 +908,7 @@ Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigita
 ### 27 · 21 de agosto de 1913 · Carta por entregas a Micape: celos, quejas y un abrazo
 
 **El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
-*Firma: C. · Mensaje de amor · Clave: 12345 · 193 palabras*
+*Firma: C. · Mensaje de amor · Clave: 12345 · 194 palabras*
 
 <p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&amp;page=6"><img src="docs/img/27_1913-08-21.png" alt="Recorte del anuncio en El Liberal, 21 de agosto de 1913"></a><br><sub>Foto: Biblioteca Nacional de España, El Liberal, 21 de agosto de 1913, p. 6, CC BY 4.0; recortada.</sub></p>
 
@@ -922,11 +922,11 @@ Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigita
 >
 > Conociéndote sobradamente fué d3r3g3rm3 1 t3 como te dije en mi primera; no te c4n4zc4 siendo como eres ahora; sólo q52r2s á m3, dices hoy (sigue).
 >
-> Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st2(?) m5nd4, imposible poder decirte periódico todo (sigue).
+> Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st3(?) m5nd4, imposible poder decirte periódico todo (sigue).
 >
 > cuando regreses buscaremos medios hablar solos, 1t4rm2nt1rt2 n4 quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al r21l3z1rl4, para qué, faltándote valor (sigue)
 >
-> ¿Q52 p4dr31 4c5rr3r q52r32nd4t2(?)? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
+> ¿Q52 p4dr31 4c5rr3r q52r32nd4 t5? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
 >
 > no me escribes todas ds t5 como párrafo ante último carta lunes, terminándolas c4n 5n f52rt2 1br1z4 c4m4 el que te envía tuyo C.
 
@@ -942,15 +942,15 @@ Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigita
 >
 > Conociéndote sobradamente fue dirigirme a ti como te dije en mi primera; no te conozco siendo como eres ahora; solo quieres a mí, dices hoy (sigue).
 >
-> Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única [?este] mundo, imposible poder decirte periódico todo (sigue).
+> Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única este mundo, imposible poder decirte periódico todo (sigue).
 >
 > cuando regreses buscaremos medios hablar solos, atormentarte no quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al realizarlo, para qué, faltándote valor (sigue)
 >
-> ¿Qué podría ocurrir [?queriéndote]? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
+> ¿Qué podría ocurrir queriendo tú? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
 >
 > no me escribes todas ds tú como párrafo ante último carta lunes, terminándolas con un fuerte abrazo como el que te envía tuyo C.
 
-Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta.
+Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta. Vuelto a mirar en la página el 29-12-2026: «4r4» está bien impreso, pero «oro» no encaja y no lo leemos; donde copiamos «2st2» la página parece decir «2st3»; y donde copiamos «q52r32nd4t2» dice «q52r32nd4 t5», «queriendo tú».
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6) · [↑ Todos los anuncios](#todos)
 
@@ -1057,8 +1057,8 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los 27 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.438 palabras impresas, 16 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
-- **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 14 palabras dudosas, marcadas con [?].
+- **Comprobado.** Los 27 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.439 palabras impresas, 16 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 12 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.

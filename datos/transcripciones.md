@@ -497,11 +497,11 @@ nadie q53s2; d31 n4ch2 p2ns1nd4 Micape, puedes figurarte qué efecto causaría, 
 
 Conociéndote sobradamente fué d3r3g3rm3 1 t3 como te dije en mi primera; no te c4n4zc4 siendo como eres ahora; sólo q52r2s á m3, dices hoy (sigue).
 
-Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st2(?) m5nd4, imposible poder decirte periódico todo (sigue).
+Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st3(?) m5nd4, imposible poder decirte periódico todo (sigue).
 
 cuando regreses buscaremos medios hablar solos, 1t4rm2nt1rt2 n4 quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al r21l3z1rl4, para qué, faltándote valor (sigue)
 
-¿Q52 p4dr31 4c5rr3r q52r32nd4t2(?)? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
+¿Q52 p4dr31 4c5rr3r q52r32nd4 t5? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
 
 no me escribes todas ds t5 como párrafo ante último carta lunes, terminándolas c4n 5n f52rt2 1br1z4 c4m4 el que te envía tuyo C.
 ```
@@ -514,17 +514,17 @@ nadie quise; día noche pensando Micape, puedes figurarte qué efecto causaría,
 
 Conociéndote sobradamente fue dirigirme a ti como te dije en mi primera; no te conozco siendo como eres ahora; solo quieres a mí, dices hoy (sigue).
 
-Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única [?este] mundo, imposible poder decirte periódico todo (sigue).
+Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única este mundo, imposible poder decirte periódico todo (sigue).
 
 cuando regreses buscaremos medios hablar solos, atormentarte no quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al realizarlo, para qué, faltándote valor (sigue)
 
-¿Qué podría ocurrir [?queriéndote]? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
+¿Qué podría ocurrir queriendo tú? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
 
 no me escribes todas ds tú como párrafo ante último carta lunes, terminándolas con un fuerte abrazo como el que te envía tuyo C.
 
-Leído como errata o con otra grafía: `d3r3g3rm3` → «dirigirme»; `q52r2s` → «quieres»; `2st2` → «este».
+Leído como errata o con otra grafía: `d3r3g3rm3` → «dirigirme»; `q52r2s` → «quieres»; `2st3` → «este».
 
-Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta.
+Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta. Vuelto a mirar en la página el 29-12-2026: «4r4» está bien impreso, pero «oro» no encaja y no lo leemos; donde copiamos «2st2» la página parece decir «2st3»; y donde copiamos «q52r32nd4t2» dice «q52r32nd4 t5», «queriendo tú».
 
 ## 28. 1913-09-03, *El Liberal*, p. 6
 

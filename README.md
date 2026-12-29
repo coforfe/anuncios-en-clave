@@ -75,7 +75,7 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 | 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 62 | All |
 | 25 | 22&nbsp;Feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo complains to Pura](#a25) | 21 | Almost&nbsp;all |
 | 26 | 12&nbsp;Apr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [All in clear except the kiss](#a26) | 66 | All |
-| 27 | 21&nbsp;Aug&nbsp;1913 | *El&nbsp;Liberal* | C. | [A letter in instalments to Micape: jealousy, complaints and an embrace](#a27) | 193 | Almost&nbsp;all |
+| 27 | 21&nbsp;Aug&nbsp;1913 | *El&nbsp;Liberal* | C. | [A letter in instalments to Micape: jealousy, complaints and an embrace](#a27) | 194 | Almost&nbsp;all |
 | 28 | 3&nbsp;Sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Another letter to Micape: he fears she wants to break it off](#a28) | 167 | All |
 
 The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md) (in Spanish), and the list for a spreadsheet in [datos/anuncios.csv](datos/anuncios.csv).
@@ -962,7 +962,7 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 ### 27 · 21 August 1913 · A letter in instalments to Micape: jealousy, complaints and an embrace
 
 **El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
-*Signed: C. · Love message · Key: 12345 · 193 words*
+*Signed: C. · Love message · Key: 12345 · 194 words*
 
 <p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&amp;page=6"><img src="docs/img/27_1913-08-21.png" alt="Clipping of the notice in El Liberal, 21 August 1913"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 21 August 1913, p. 6, CC BY 4.0; cropped.</sub></p>
 
@@ -976,11 +976,11 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 >
 > Conociéndote sobradamente fué d3r3g3rm3 1 t3 como te dije en mi primera; no te c4n4zc4 siendo como eres ahora; sólo q52r2s á m3, dices hoy (sigue).
 >
-> Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st2(?) m5nd4, imposible poder decirte periódico todo (sigue).
+> Sin embargo, 3mp4s3bl2 r21l3z1rl4, c1r3ñ4 verdad nada se pone delante, 1tr4p2ll1 t4d4; ejemplos diariamente viendo; serás 5n3c1 2st3(?) m5nd4, imposible poder decirte periódico todo (sigue).
 >
 > cuando regreses buscaremos medios hablar solos, 1t4rm2nt1rt2 n4 quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al r21l3z1rl4, para qué, faltándote valor (sigue)
 >
-> ¿Q52 p4dr31 4c5rr3r q52r32nd4t2(?)? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
+> ¿Q52 p4dr31 4c5rr3r q52r32nd4 t5? Nada, una prueba grandísima que tu cariño está h3lv1n1d4 solamente es que le s1cr3f3c1s p4r tan poco, por qué (sigue)
 >
 > no me escribes todas ds t5 como párrafo ante último carta lunes, terminándolas c4n 5n f52rt2 1br1z4 c4m4 el que te envía tuyo C.
 
@@ -996,11 +996,11 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 >
 > Conociéndote sobradamente fue dirigirme a ti como te dije en mi primera; no te conozco siendo como eres ahora; solo quieres a mí, dices hoy (sigue).
 >
-> Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única [?este] mundo, imposible poder decirte periódico todo (sigue).
+> Sin embargo, imposible realizarlo, cariño verdad nada se pone delante, atropella todo; ejemplos diariamente viendo; serás única este mundo, imposible poder decirte periódico todo (sigue).
 >
 > cuando regreses buscaremos medios hablar solos, atormentarte no quiero, bastante estoy yo sufriendo; empecé cumplir ofrecido, estuviésemos solos al realizarlo, para qué, faltándote valor (sigue)
 >
-> ¿Qué podría ocurrir [?queriéndote]? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
+> ¿Qué podría ocurrir queriendo tú? Nada, una prueba grandísima que tu cariño está hilvanado solamente es que le sacrificas por tan poco, por qué (sigue)
 >
 > no me escribes todas ds tú como párrafo ante último carta lunes, terminándolas con un fuerte abrazo como el que te envía tuyo C.
 
@@ -1014,15 +1014,15 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 >
 > *Knowing you only too well was to turn to you as I told you in my first; I do not know you, being as you are now; you love only me, you say today (continued).*
 >
-> *However, impossible to carry it out, true affection lets nothing stand in its way, it tramples on everything; seeing examples daily; you will be the only one [?this] world, impossible to be able to tell you everything in a newspaper (continued).*
+> *However, impossible to carry it out, true affection lets nothing stand in its way, it tramples on everything; seeing examples daily; you will be the only one this world, impossible to be able to tell you everything in a newspaper (continued).*
 >
 > *when you return we will look for means to talk alone, I do not want to torment you, I am suffering enough myself; I began to keep what I offered, that we should be alone when carrying it out, what for, if you lack courage (continued)*
 >
-> *What could happen [?loving you]? Nothing, a very great proof that your affection is only tacked together is that you sacrifice it for so little, why (continued)*
+> *What could happen if you wanted to? Nothing, a very great proof that your affection is only tacked together is that you sacrifice it for so little, why (continued)*
 >
 > *do you not write to me all [?with] tú as the last paragraph but one Monday's letter, ending them with a strong embrace like the one sent to you by your C.*
 
-Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter.
+Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter. Looked at again on the page on 29 Dec 2026: “4r4” is clearly printed, but “oro” (gold) does not fit and we leave it unread; where we copied “2st2” the page seems to say “2st3”; and where we copied “q52r32nd4t2” it says “q52r32nd4 t5”, “queriendo tú” (if you wanted to).
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6) · [↑ All the notices](#todos)
 
@@ -1145,8 +1145,8 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 27 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 1,438 printed words, 16 are unread and 19 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **All or almost.** 14 notices are read in full. The others have some gap or one of the 14 doubtful words, marked with [?].
+- **Checked.** The 27 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 1,439 printed words, 16 are unread and 19 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **All or almost.** 14 notices are read in full. The others have some gap or one of the 12 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
