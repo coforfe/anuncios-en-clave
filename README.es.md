@@ -6,7 +6,7 @@
 
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior al 1 de abril de 1939. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
-**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Cartas de amor](#amor) · [Otros mensajes](#otros) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
 
 > **Qué fiabilidad tienen.** Hemos mirado 27 de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
@@ -41,60 +41,124 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 ## Todos los anuncios
 
-| N.º | Fecha | Periódico | Firma | De qué trata | Clave | Qué se lee |
+| N.º | Fecha | Periódico | Firma | De qué trata | Palabras | Qué se lee |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
-| 1 | 10&nbsp;ene&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Se despide de alguien que le parece indiferente](#a1) | Solo al revés | Entero |
-| 2 | 21&nbsp;mar&nbsp;1908 | *ABC* | — | [Declaración de amor (solo se conoce un trozo)](#a2) | Solo al revés | Un&nbsp;trozo |
-| 3 | 16&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Tres días sin verse, y nota frialdad](#a3) | Solo al revés | Casi&nbsp;entero |
-| 4 | 19&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un siglo sin verse](#a4) | 54321 y revés | Casi&nbsp;entero |
-| 5 | 28&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Una cita fallida, y él sigue tan constante](#a5) | 54321 y revés | Entero |
-| 6 | 1&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Muy ocupado, salió solo para verla](#a6) | 54321 y revés | Entero |
-| 7 | 4&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Pasará temprano; que no olvide el retrato](#a7) | 54321 y revés | Entero |
-| 8 | 7&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Volvió a pasar por si ella se asomaba](#a8) | 54321 y revés | Casi&nbsp;entero |
-| 9 | 18&nbsp;jul&nbsp;1908 | *El&nbsp;Liberal* | — | [Ella está enferma y él reza por su salud](#a9) | 54321 y revés | Casi&nbsp;entero |
-| 10 | 8&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Enfermo, se levanta solo para verla y poner el anuncio](#a10) | 54321 y revés | Casi&nbsp;entero |
-| 11 | 24&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Soñó con ella en la siesta](#a11) | 54321 y revés | Casi&nbsp;entero |
-| 12 | 2&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un alfiler y unas alhajitas](#a12) | 54321 y revés | Entero |
-| 13 | 4&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Un disgusto: una palabra puede devolverles la alegría](#a13) | 54321 y revés | Entero |
-| 14 | 7&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Desesperado, sin ver ninguna señal](#a14) | 54321 y revés | Casi&nbsp;entero |
-| 15 | 24&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Espera la tarde para verla y hablar](#a15) | 54321 y revés | Entero |
-| 16 | 30&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Triste por algo que ella ya sabe](#a16) | 54321 y revés | Casi&nbsp;entero |
-| 17 | 4&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Le pregunta por qué está triste](#a17) | 54321 y revés | Entero |
-| 18 | 9&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Dichosos los que pueden hablar todos los días](#a18) | 54321 y revés | Entero |
-| 19 | 24&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [La buscó casi toda la tarde](#a19) | 54321 y revés | Entero |
-| 20 | 16&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [¿Tendrá miedo al agua, como ayer?](#a20) | 54321 y revés | Casi&nbsp;entero |
-| 21 | 28&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Le pide verse por la mañana para hablar más](#a21) | 54321 y revés | Entero |
-| 22 | 20&nbsp;ene&nbsp;1909 | *El&nbsp;Liberal* | — | [Cómo recoger una carta a medianoche](#a22) | 54321 y revés | Casi&nbsp;entero |
-| 23 | 25&nbsp;jul&nbsp;1909 | *El&nbsp;Liberal* | — | [Fue a verla y no estaba](#a23) | 54321 y revés | Casi&nbsp;entero |
-| 24 | 8&nbsp;ago&nbsp;1909 | *El&nbsp;Liberal* | — | [Un ataque al corazón, y una carta que no llega](#a24) | 54321 y revés | Entero |
-| 25 | 22&nbsp;feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo se queja a Pura](#a25) | 12345 y 7890 | Casi&nbsp;entero |
-| 26 | 12&nbsp;abr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [Todo en claro, menos el beso](#a26) | Solo al revés | Entero |
-| 27 | 21&nbsp;ago&nbsp;1913 | *El&nbsp;Liberal* | C. | [Carta por entregas a Micape: celos, quejas y un abrazo](#a27) | 12345 | Casi&nbsp;entero |
-| 28 | 3&nbsp;sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Otra carta a Micape: teme que ella quiera romper](#a28) | 12345 | Entero |
+| 1 | 10&nbsp;ene&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Se despide de alguien que le parece indiferente](#a1) | 41 | Entero |
+| 2 | 21&nbsp;mar&nbsp;1908 | *ABC* | — | [Declaración de amor (solo se conoce un trozo)](#a2) | — | Un&nbsp;trozo |
+| 3 | 16&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Tres días sin verse, y nota frialdad](#a3) | 27 | Casi&nbsp;entero |
+| 4 | 19&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un siglo sin verse](#a4) | 46 | Casi&nbsp;entero |
+| 5 | 28&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Una cita fallida, y él sigue tan constante](#a5) | 28 | Entero |
+| 6 | 1&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Muy ocupado, salió solo para verla](#a6) | 30 | Entero |
+| 7 | 4&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Pasará temprano; que no olvide el retrato](#a7) | 24 | Entero |
+| 8 | 7&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Volvió a pasar por si ella se asomaba](#a8) | 39 | Casi&nbsp;entero |
+| 9 | 18&nbsp;jul&nbsp;1908 | *El&nbsp;Liberal* | — | [Ella está enferma y él reza por su salud](#a9) | 62 | Casi&nbsp;entero |
+| 10 | 8&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Enfermo, se levanta solo para verla y poner el anuncio](#a10) | 79 | Casi&nbsp;entero |
+| 11 | 24&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Soñó con ella en la siesta](#a11) | 78 | Casi&nbsp;entero |
+| 12 | 2&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un alfiler y unas alhajitas](#a12) | 29 | Entero |
+| 13 | 4&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Un disgusto: una palabra puede devolverles la alegría](#a13) | 46 | Entero |
+| 14 | 7&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Desesperado, sin ver ninguna señal](#a14) | 24 | Casi&nbsp;entero |
+| 15 | 24&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Espera la tarde para verla y hablar](#a15) | 43 | Entero |
+| 16 | 30&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Triste por algo que ella ya sabe](#a16) | 46 | Casi&nbsp;entero |
+| 17 | 4&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Le pregunta por qué está triste](#a17) | 26 | Entero |
+| 18 | 9&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Dichosos los que pueden hablar todos los días](#a18) | 39 | Entero |
+| 19 | 24&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [La buscó casi toda la tarde](#a19) | 42 | Entero |
+| 20 | 16&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [¿Tendrá miedo al agua, como ayer?](#a20) | 30 | Casi&nbsp;entero |
+| 21 | 28&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Le pide verse por la mañana para hablar más](#a21) | 49 | Entero |
+| 22 | 20&nbsp;ene&nbsp;1909 | *El&nbsp;Liberal* | — | [Cómo recoger una carta a medianoche](#a22) | 48 | Casi&nbsp;entero |
+| 23 | 25&nbsp;jul&nbsp;1909 | *El&nbsp;Liberal* | — | [Fue a verla y no estaba](#a23) | 39 | Casi&nbsp;entero |
+| 24 | 8&nbsp;ago&nbsp;1909 | *El&nbsp;Liberal* | — | [Un ataque al corazón, y una carta que no llega](#a24) | 62 | Entero |
+| 25 | 22&nbsp;feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo se queja a Pura](#a25) | 21 | Casi&nbsp;entero |
+| 26 | 12&nbsp;abr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [Todo en claro, menos el beso](#a26) | 66 | Entero |
+| 27 | 21&nbsp;ago&nbsp;1913 | *El&nbsp;Liberal* | C. | [Carta por entregas a Micape: celos, quejas y un abrazo](#a27) | 193 | Casi&nbsp;entero |
+| 28 | 3&nbsp;sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Otra carta a Micape: teme que ella quiera romper](#a28) | 167 | Entero |
 
 La copia completa está también en [datos/transcripciones.md](datos/transcripciones.md), y la lista para hoja de cálculo, en [datos/anuncios.csv](datos/anuncios.csv).
 
 <a id="amor"></a>
 
-## Cartas de amor
+## Por tipo de mensaje
 
-Aquí están los 28. No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone en este grupo por el trozo que se conoce.
+**Cartas de amor: los 28.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay dos historias que se siguen de un anuncio a otro:
 
-Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra.
+- **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo 7 de los 22 van firmados, y los 7, por «H. de S.».
+- **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
+- **Los otros cuatro van sueltos:** [1](#a1), [2](#a2), [25](#a25) y [26](#a26).
 
-<a id="serie"></a>
+**Otros mensajes: ninguno.** Solo hay una [noticia de 1896](#otros) que prueba que existieron.
 
-### El novio de *El Liberal*, 1908-1909
+<a id="uno"></a>
 
-Son 22 anuncios en quince meses, del 16 de mayo de 1908 al 8 de agosto de 1909. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle.
+## Uno a uno, del más antiguo al más reciente
 
-**¿Es siempre la misma pareja?** Es lo que creemos, pero es una deducción. A favor están la misma clave, el mismo periódico, los mismos lugares (S, C, H) y las mismas frases. Solo 7 de los 22 van firmados, y los 7, por «H. de S.».
+Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra. En las palabras de cada anuncio se cuenta también la firma.
+
+<a id="otros"></a>
+
+### Antes, en 1896 · Una noticia sobre estafadores
+
+**La Correspondencia de España** y **El Nacional**, Madrid, 21 de agosto de 1896, p. 3  
+*No es un anuncio: es una noticia sobre anuncios*
+
+[*La Correspondencia de España*](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb0d3c09-3889-49fc-a4a4-b981e34e790c&page=3) contó cómo se entendían unos estafadores de Madrid con sus cómplices, presos en Inglaterra: ponían en periódicos madrileños «anuncios convenidos entre ellos», y les contestaban con otros en *The Times*. Otra trama usaba números de lotería que en realidad eran nombres propios. [*El Nacional*](https://hemerotecadigital.bne.es/hd/es/viewer?id=14d746d8-6377-4cd7-9874-66fbc1f33f87&page=3) dio la misma noticia ese día. No hemos localizado los anuncios.
+
+[↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a1"></a>
+
+### 1 · 10 de enero de 1908 · Se despide de alguien que le parece indiferente
+
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Firma: F. F. · Mensaje de amor · Clave: solo al revés · 41 palabras*
+
+**Cómo salió impreso**
+
+```text
+Noisap noc oreiuq et anep al
+atam em oev et on odnauc
+y it nis oviv on aicnerefidni
+ut ed aedi al anoicroporp sal
+em sanep sacinu sim y ortal-
+odi et euqrop oñirac ed ocop
+otarapa led orapes em. F. F.
+```
+
+**Qué dice**
+
+> Me separo del aparato; poco de cariño porque te idolatro y mis únicas penas me las proporciona la idea de tu indiferencia; no vivo sin ti y cuando no te veo me mata la pena; te quiero con pasión. F. F.
+
+El sentido de «aparato» no está claro: podría ser el teléfono.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a2"></a>
+
+### 2 · 21 de marzo de 1908 · Declaración de amor (solo se conoce un trozo)
+
+**ABC**, Madrid, p. 6 (monárquico y conservador, de derecha)  
+*Sin firma · Mensaje de amor · Clave: solo al revés*
+
+**Qué dice**
+
+> [...] te quiero con toda mi alma y necesito todito lo que [...]
+
+**No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés.
+
+[↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a3"></a>
 
-#### 3 · Tres días sin verse, y nota frialdad
+### 3 · 16 de mayo de 1908 · Tres días sin verse, y nota frialdad
 
-*16 de mayo de 1908* · *El Liberal*, p. 6 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd462122-3139-4abc-83c6-00e39cfde488&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: solo al revés · 27 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Odarepsesed yotse, dadlairf
@@ -105,15 +169,24 @@ moc on; atlaf nis S sov(?).
 H. de S.
 ```
 
+**Qué dice**
+
 > [?Voy] S sin falta; no comprendo por qué 3 días tan malos sin verte; ayer esperaba paseo, no sé qué haces; noto frialdad, estoy desesperado. H. de S.
 
 Es el primero de la serie y el único escrito solo al revés, sin números. Tres días después ya usa los números.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd462122-3139-4abc-83c6-00e39cfde488&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a4"></a>
 
-#### 4 · Un siglo sin verse
+### 4 · 19 de mayo de 1908 · Un siglo sin verse
 
-*19 de mayo de 1908* · *El Liberal*, p. 6 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=52839acd-9170-4a43-bfa7-f388b18d3ad2&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 46 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Aim nof(?) m3 5 t1 q14 sam
@@ -126,15 +199,24 @@ t4. echón ed isac atsah 5y4r
 oenorram(?) n2. H. de S.
 ```
 
+**Qué dice**
+
 > No [...] ayer hasta casi de noche. Te quiero más; tan inmenso mi cariño que parece siglo que no te veo, y me como esa mujercita mía, la más divina y la más adorada. Te quiero más que tú a mí, [...] mía. H. de S.
 
 Quedan dos palabras sin leer. «Oenorram», al revés, da «marroneo»; «nof» da «fon», que podría ser un apodo.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=52839acd-9170-4a43-bfa7-f388b18d3ad2&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a5"></a>
 
-#### 5 · Una cita fallida, y él sigue tan constante
+### 5 · 28 de mayo de 1908 · Una cita fallida, y él sigue tan constante
 
-*28 de mayo de 1908* · *El Liberal*, p. 4 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=cc15d729-5747-4ac6-914a-50c07b784ac3&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 28 palabras*
+
+**Cómo salió impreso**
 
 ```text
 ¡Etnatsnoc nat! Yos, q14r4s
@@ -144,15 +226,24 @@ etsilas n2 asirp t4n35 q14 d35
 1n3c2 le.—H. de S.
 ```
 
+**Qué dice**
+
 > El único día que tenía prisa no saliste; a la hora estuve, hasta las 8 1/2; no esperabas que fuera; ¿qué quieres?, soy ¡tan constante! H. de S.
 
 La hoja está muy mal conservada.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=cc15d729-5747-4ac6-914a-50c07b784ac3&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a6"></a>
 
-#### 6 · Muy ocupado, salió solo para verla
+### 6 · 1 de junio de 1908 · Muy ocupado, salió solo para verla
 
-*1 de junio de 1908* · *El Liberal*, p. 6 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 30 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Adiv im d4 v3d5 s34mpr4
@@ -163,13 +254,22 @@ c2n t5rd4 t2d5 2c1p5d2 yum.
 H. de S.
 ```
 
+**Qué dice**
+
 > Muy ocupado toda [la] tarde con cuentas; salí solo para verte, 8 menos cuarto; no me olvides, te adoro con el delirio de siempre, vida de mi vida. H. de S.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&page=6) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a7"></a>
 
-#### 7 · Pasará temprano; que no olvide el retrato
+### 7 · 4 de junio de 1908 · Pasará temprano; que no olvide el retrato
 
-*4 de junio de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d15bb83e-b4b5-47eb-815a-33a89f7c9784&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 24 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Otarter sedivlo t4 n2; sam
@@ -179,13 +279,22 @@ t4mpr5n3t2 p5s5r4 h23, p5s42
 abarepse 5n2ch4.
 ```
 
+**Qué dice**
+
 > Anoche esperaba paseo; hoy pasaré tempranito, por si acaso S; ¡qué deseo tengo de verte!; cada día te quiero más; no te olvides [del] retrato.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d15bb83e-b4b5-47eb-815a-33a89f7c9784&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a8"></a>
 
-#### 8 · Volvió a pasar por si ella se asomaba
+### 8 · 7 de junio de 1908 · Volvió a pasar por si ella se asomaba
 
-*7 de junio de 1908* · *El Liberal*, p. 6 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a70d7690-a1f8-4c85-a28e-81a5fcb5e37a&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 39 palabras*
+
+**Cómo salió impreso**
 
 ```text
 4ll2 d4 etecnevnoc, im 5 t1
@@ -197,15 +306,24 @@ v3n4(?) m4 3 8 1/2 sal 5 d4sp14s 3
 Salí para ponerte esto.
 ```
 
+**Qué dice**
+
 > Cuando me separo de ti, pasé enseguida por si te asomabas, y después a las 8 1/2, y me [?vine] [?muerto]; siempre tengo muchos más deseos de verte que tú a mí, convéncete de ello. Salí para ponerte esto.
 
 Las dos palabras dudosas parecen impresas «otreuf» y «s3n4».
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a70d7690-a1f8-4c85-a28e-81a5fcb5e37a&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a9"></a>
 
-#### 9 · Ella está enferma y él reza por su salud
+### 9 · 18 de julio de 1908 · Ella está enferma y él reza por su salud
 
-*18 de julio de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 62 palabras*
+
+**Cómo salió impreso**
 
 ```text
 C5r3ñ2 m3 se q14 3nm4ns2 ol
@@ -222,15 +340,24 @@ rev la 3mpr4s32n al f3g1-
 r4t4.
 ```
 
+**Qué dice**
+
 > Figúrate la impresión al ver [...] caída, [... 3] 2.ª; ¿por qué te asomaste anteayer si no estabas buena? En tu iglesia pedí a Dios por tu salud, recé porque te conserve esa vida divina que yo necesito; [...] si yo pudiera saber que no es [?nada]... Cuídate mucho, corazón mío, y ten la seguridad de lo inmenso que es mi cariño.
 
 La «p.» que está «caída» podría ser una persiana, pero es solo una idea. «2.ª», «3.ª» y «segunda» vuelven a salir en otros anuncios y no sabemos qué cuentan.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a10"></a>
 
-#### 10 · Enfermo, se levanta solo para verla y poner el anuncio
+### 10 · 8 de agosto de 1908 · Enfermo, se levanta solo para verla y poner el anuncio
 
-*8 de agosto de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 79 palabras*
+
+**Cómo salió impreso**
 
 ```text
 D4l3r32 noc oroda t4, 4sp4r5
@@ -250,13 +377,22 @@ em olos, amac ne ítem m4
 c2m4r nis, ll4g14 c15nt2 ne.
 ```
 
+**Qué dice**
+
 > En cuanto llegué, sin comer, me metí en cama; solo me levanto por verte y poner esto; estoy malo y muy triste; he empezado hoy a tomar un medicamento, pero lo creo inútil, mi enfermedad es más moral que física; si puedes, domingo [?ves] S; necesito verte muy a menudo, oír de tus labios que me quieras como antes; no quiero que pasen otros 3 días viéndote solo de lejos; estoy desesperado; qué noche me espera; te adoro con delirio.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a11"></a>
 
-#### 11 · Soñó con ella en la siesta
+### 11 · 24 de agosto de 1908 · Soñó con ella en la siesta
 
-*24 de agosto de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 78 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Odazortsed abatse, c5b5ll2
@@ -276,13 +412,22 @@ q134r2 t4 m5s v42 et sam c15nt2
 q14 3nd1d5bl4 se.
 ```
 
+**Qué dice**
+
 > Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a12"></a>
 
-#### 12 · Un alfiler y unas alhajitas
+### 12 · 2 de septiembre de 1908 · Un alfiler y unas alhajitas
 
-*2 de septiembre de 1908* · *El Liberal*, p. 4 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 29 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Relifla 4l eracas m5ñ5n5,
@@ -293,13 +438,22 @@ tengo de ver mis alhajitas.
 H. de S.
 ```
 
+**Qué dice**
+
 > Un siglo que no te veo, y te como esa cara tan bonita. Quiéreme mucho; mañana sacaré el alfiler. Qué ganas tengo de ver mis alhajitas. H. de S.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a13"></a>
 
-#### 13 · Un disgusto: una palabra puede devolverles la alegría
+### 13 · 4 de septiembre de 1908 · Un disgusto: una palabra puede devolverles la alegría
 
-*4 de septiembre de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=280d6b1d-8508-438e-b20e-e97532214844&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 46 palabras*
+
+**Cómo salió impreso**
 
 ```text
 ¡Olasneip! adiv n14str5 adot
@@ -313,15 +467,24 @@ reya; S 4n q14d4 v le q14
 q134r2 yoh. Primera imposible. Segunda dudosa, creo que sí.
 ```
 
+**Qué dice**
+
 > Hoy quiero que el v[iernes] quede en S; ayer pasé la tarde desesperado y enfermo; una palabra tuya, vida mía, puede devolvernos la alegría; una determinación incomprensible, destruir lo que quizá fuera la felicidad de toda nuestra vida, ¡piénsalo! Primera imposible. Segunda dudosa, creo que sí.
 
 Solo pone «v». Leemos «viernes» porque el 4 de septiembre de 1908 fue viernes; es una deducción.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=280d6b1d-8508-438e-b20e-e97532214844&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a14"></a>
 
-#### 14 · Desesperado, sin ver ninguna señal
+### 14 · 7 de septiembre de 1908 · Desesperado, sin ver ninguna señal
 
-*7 de septiembre de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 24 palabras*
+
+**Cómo salió impreso**
 
 ```text
 M4d35n2 m13 H, amitlú
@@ -331,15 +494,24 @@ p2r ésistis(?) eur(?) on; s4ñ5l v4r
 in d4s4sp4r5d2.
 ```
 
+**Qué dice**
+
 > Desesperado; ni ver señal; no [... 2] por Dios, alma mía; pido por tu salud, que es [?mi] vida. Volví última H; muy mediano.
 
 Lo que falta podría ser «resistiré». «H» puede ser «hora» o un lugar.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a15"></a>
 
-#### 15 · Espera la tarde para verla y hablar
+### 15 · 24 de septiembre de 1908 · Espera la tarde para verla y hablar
 
-*24 de septiembre de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7f7ebb65-2329-42e2-9044-b881f6b92ab8&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 43 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Noisap acol sam al c2n s34m-
@@ -352,13 +524,22 @@ v4rt4 p5r5 t5rd4 al ll4g14 q14
 d4s45nd2 yotse, aim v3d3t5.
 ```
 
+**Qué dice**
+
 > Vidita mía, estoy deseando que llegue la tarde para verte, para que hablemos, para oírte si me quieres lo mismo; no dejes ni [un] momento de pensar en mí, que a pesar [de] los pesares te quiero y te querré siempre con la más loca pasión.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7f7ebb65-2329-42e2-9044-b881f6b92ab8&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a16"></a>
 
-#### 16 · Triste por algo que ella ya sabe
+### 16 · 30 de septiembre de 1908 · Triste por algo que ella ya sabe
 
-*30 de septiembre de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=322171b7-eab5-461f-a930-f2d3828ec444&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 46 palabras*
+
+**Cómo salió impreso**
 
 ```text
 H2mbr4s sol d4 d4sgr5c35d2
@@ -372,15 +553,24 @@ yotse. Me fuí casa H en segui-
 da 3.ª
 ```
 
+**Qué dice**
+
 > Estoy muy triste por [?lo] que sabes, pero no dudes, hijita mía, que te adoro más; temo que te preocupes y me quieras menos; no hagas nunca eso, alma mía, porque me harías el más desgraciado de los hombres. Me fui casa H enseguida 3.ª
 
 Justo encima hay otro anuncio, en claro y firmado: «Quisiera verte sin falta; no dejes paseo H de S.». Apoya que esta serie es de H. de S. aunque muchos anuncios vayan sin firma.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=322171b7-eab5-461f-a930-f2d3828ec444&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a17"></a>
 
-#### 17 · Le pregunta por qué está triste
+### 17 · 4 de octubre de 1908 · Le pregunta por qué está triste
 
-*4 de octubre de 1908* · *El Liberal*, p. 6 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4d49a832-e0fa-4966-8ebc-048442119ba0&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 26 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Tu tristeza me causa mucha
@@ -390,13 +580,22 @@ saberlo. Arucol noc oroda t4.
 Edecus t4 q14 ol 4scr3b4m4;
 ```
 
+**Qué dice**
+
 > Tu tristeza me causa mucha pena, ¿qué tienes? Bueno o malo dime lo que sea, quiero saberlo. Escríbeme lo que te sucede; te adoro con locura.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4d49a832-e0fa-4966-8ebc-048442119ba0&page=6) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a18"></a>
 
-#### 18 · Dichosos los que pueden hablar todos los días
+### 18 · 9 de octubre de 1908 · Dichosos los que pueden hablar todos los días
 
-*9 de octubre de 1908* · *El Liberal*, p. 3 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=96d632b9-885a-4b61-82a8-a83389180b8b&page=3)
+**El Liberal**, Madrid, p. 3 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 39 palabras*
+
+**Cómo salió impreso**
 
 ```text
 El día de ayer me pareció de
@@ -409,15 +608,24 @@ sol sodot h5bl5r p14d4n q14
 sol sosochid.
 ```
 
+**Qué dice**
+
 > El día de ayer me pareció de aquellos de nuestros malos tiempos; creí c H, estuve 1 hora desde 7 menos 1/4. Dichosos los que pueden hablar todos los días; me mata el cariño; ¿eres siempre la misma? Escríbeme.
 
 «c H» parece «casa H».
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=96d632b9-885a-4b61-82a8-a83389180b8b&page=3) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a19"></a>
 
-#### 19 · La buscó casi toda la tarde
+### 19 · 24 de octubre de 1908 · La buscó casi toda la tarde
 
-*24 de octubre de 1908* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ed037170-f755-4070-939a-e4e61bcc8232&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 42 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Buen día ayer, no sé si resis-
@@ -430,13 +638,22 @@ m13; b1sc5nd2t4 t5rd4 t2d5
 c5s3. 4scr3b4m4.
 ```
 
+**Qué dice**
+
 > Buen día ayer, no sé si resistiré muchos así. A pesar de que me aseguraste que no irías C, estuve de 6 1/4 a 7. ¿No pudiste 2.ª? Escríbeme. Casi toda [la] tarde buscándote; muy disgustado; te adoro con el delirio de siempre.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ed037170-f755-4070-939a-e4e61bcc8232&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a20"></a>
 
-#### 20 · ¿Tendrá miedo al agua, como ayer?
+### 20 · 16 de diciembre de 1908 · ¿Tendrá miedo al agua, como ayer?
 
-*16 de diciembre de 1908* · *El Liberal*, p. 4 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 30 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Oroda et y2 q14 ol c2mpr4n(?)-
@@ -447,15 +664,24 @@ z5 al noc h3c4 q14 ol 4xpl3c5-
 t4.—H. de S.
 ```
 
+**Qué dice**
+
 > Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
 
 La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a21"></a>
 
-#### 21 · Le pide verse por la mañana para hablar más
+### 21 · 28 de diciembre de 1908 · Le pide verse por la mañana para hablar más
 
-*28 de diciembre de 1908* · *El Liberal*, p. 6 · firma H. de S. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3368774d-220a-42a1-a40e-65d2a1d86d4d&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 49 palabras*
+
+**Cómo salió impreso**
 
 ```text
 S de H ut t3 nis v3v3r p14d4
@@ -468,15 +694,24 @@ t34mp2 t5nt2 rasap p14d2 on.
 Salgo solo para ponerte esto.
 ```
 
+**Qué dice**
+
 > No puedo pasar tanto tiempo sin verte; así es que desearía que fueras hoy a S por la mañana para tener más tiempo de hablar; deseo oír de tus labios que me quieres como antes; no puede vivir sin ti tu H. de S. Salgo solo para ponerte esto.
 
 La firma va dentro del mensaje, también al revés. «Fueras hoy a S» muestra que S es el lugar donde se veían.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3368774d-220a-42a1-a40e-65d2a1d86d4d&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a22"></a>
 
-#### 22 · Cómo recoger una carta a medianoche
+### 22 · 20 de enero de 1909 · Cómo recoger una carta a medianoche
 
-*20 de enero de 1909* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6f282aa0-2fee-4d62-a34c-982b2ad8b0d4&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 48 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Si hoy no nos vemos, como
@@ -490,15 +725,24 @@ t4 q14 s5b4r s3n m5s d35 1n
 4sp4r5r.)
 ```
 
+**Qué dice**
+
 > Si hoy no nos vemos, como no espero, pues supongo [... 3], escríbeme una carta muy larga (que recogeré esta noche a las 12; la echas con arena y en medio de la calle); mi desesperación no puede (esperar un día más sin saber qué te pasa).
 
 Aquí solo va en clave lo comprometido: la hora, el lugar y el modo de tirar la carta. Suponemos que la arena era para que pesara.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6f282aa0-2fee-4d62-a34c-982b2ad8b0d4&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a23"></a>
 
-#### 23 · Fue a verla y no estaba
+### 23 · 25 de julio de 1909 · Fue a verla y no estaba
 
-*25 de julio de 1909* · *El Liberal*, p. 4 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&page=4)
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 39 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Volvió aga(?) 7 1/2 2(?) v(?) y no tu-
@@ -511,13 +755,22 @@ t4 p14d4s on c2m2 etsirt nat
 yotse
 ```
 
+**Qué dice**
+
 > Volvió [...] 7 1/2 [... 2] y no tuvo la suerte de [?verla]; ¿dónde estaba? Estoy tan triste como no puedes imaginarte; parece que todo cae sobre mí; ahora no he sufrido como en presentes momentos; ¿eres la misma?
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&page=4) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a24"></a>
 
-#### 24 · Un ataque al corazón, y una carta que no llega
+### 24 · 8 de agosto de 1909 · Un ataque al corazón, y una carta que no llega
 
-*8 de agosto de 1909* · *El Liberal*, p. 6 · sin firma · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Sin firma · Mensaje de amor · Clave: 54321 y revés · 62 palabras*
+
+**Cómo salió impreso**
 
 ```text
 Aún no está en mi poder por
@@ -534,25 +787,74 @@ c2r5z2n la 5t5q14 nu d32 em
 t5rd4 reya.
 ```
 
+**Qué dice**
+
 > Aún no está en mi poder por no haber llegado L. C.; espero será hoy; hasta en esto desgracia; pues deseo con loca impaciencia. Ayer tarde me dio un ataque al corazón, me ahogaba por instantes, y hasta ponerte esto, 6 tarde, no estoy bien, aunque mejor. No me olvides ni un momento; mira que te adoro con el más delirante cariño.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
 
-[↑ Todos los anuncios](#todos)
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6) · [↑ Todos los anuncios](#todos)
 
-<a id="micape"></a>
+---
 
-### La carta a Micape, 1913
+<a id="a25"></a>
 
-Un hombre que firma «C.» escribe a «Micape» largas cartas en *El Liberal*, partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
+### 25 · 22 de febrero de 1913 · Pepillo se queja a Pura
+
+**El Gran Bufón**, Madrid, n.º 10, p. 15 (humor crítico, sin partido)  
+*Firma: Pepillo · Mensaje de amor · Clave: 12345 y 7890 · 21 palabras*
+
+**Cómo salió impreso**
+
+```text
+PURA. Encanto de tu 0202. Si 90 m2
+q33832718 c4m4 y4 h17316 c4818 q52 m2
+g5891820. No te olvida tu Pepillo.
+```
+
+**Qué dice**
+
+> Pura. Encanto de tu nene. Si [?tú] me quisieras como yo, harías cosas que me gustasen. No te olvida tu Pepillo.
+
+Hay tres números que no cuadran con la clave y los tomamos por erratas: 90 (sería 95, «tú»), el primer 3 de q33832718 (sería 5) y el último 6 de h17316 (sería 8).
+
+**Uno que no contamos.** En el mismo número de *El Gran Bufón* que Pepillo (22 de febrero de 1913, p. 15) se lee: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» El 38910 **está sin leer**: con la clave de Pepillo daría «istan», que no dice nada. No fuimos los únicos. Dos semanas después ([n.º 12](https://hemerotecadigital.bne.es/hd/es/viewer?id=76543223-cf6d-4f8f-a183-d7a962ad51c1&page=11), 8 de marzo, p. 11) le contestaron en el mismo periódico: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» *Nez* y *oreille* son «nariz» y «oreja» en francés.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a378861e-c56c-49df-a70e-b886cfb9d71f&page=15) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a26"></a>
+
+### 26 · 12 de abril de 1913 · Todo en claro, menos el beso
+
+**El Gran Bufón**, Madrid, n.º 16, p. 13 (humor crítico, sin partido)  
+*Firma: Julián · Mensaje de amor · Clave: solo al revés · 66 palabras*
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y et ad nu oesb tu Julián.
+
+</details>
+
+**Qué dice**
+
+> Enna. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa a ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y te da un beso tu Julián.
+
+Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 de abril de 1913), p. 15. «Oesb» no es «beso» al revés exacto («oseb»): las dos letras del medio están cambiadas.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5bf2d5ba-5a87-4e81-9f3b-534333fb9597&page=13) · [↑ Todos los anuncios](#todos)
+
+---
 
 <a id="a27"></a>
 
-#### 27 · Carta por entregas a Micape: celos, quejas y un abrazo
+### 27 · 21 de agosto de 1913 · Carta por entregas a Micape: celos, quejas y un abrazo
 
-*21 de agosto de 1913* · *El Liberal*, p. 6 · firma C. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: C. · Mensaje de amor · Clave: 12345 · 193 palabras*
 
-<details><summary>Texto impreso</summary>
+<details><summary><b>Cómo salió impreso</b></summary>
 
 > Adorada Micape: Siento muchísimo sufrimientos tuyos; 2nf2rm2d1d m31 tú tienes medios c5r1rl1, como 1gr1v1rl1; p2rd4n1m2 4f2ns1 4r4(?) amargado amor propio escuchando conversación quien dices (sigue)
 >
@@ -572,6 +874,8 @@ Un hombre que firma «C.» escribe a «Micape» largas cartas en *El Liberal*, p
 
 </details>
 
+**Qué dice**
+
 > Adorada Micape: Siento muchísimo sufrimientos tuyos; enfermedad mía tú tienes medios curarla, como agravarla; perdóname ofensa [...] amargado amor propio escuchando conversación quien dices (sigue)
 >
 > que poníais todos medios vosotros conseguirlo diciéndome manera hablarle tú conversaciones, no ha sido, por no querer él, oyendo todo esto yo queriéndote como a (sigue)
@@ -590,13 +894,18 @@ Un hombre que firma «C.» escribe a «Micape» largas cartas en *El Liberal*, p
 
 Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta.
 
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a28"></a>
 
-#### 28 · Otra carta a Micape: teme que ella quiera romper
+### 28 · 3 de septiembre de 1913 · Otra carta a Micape: teme que ella quiera romper
 
-*3 de septiembre de 1913* · *El Liberal*, p. 6 · firma C. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=27db5677-3acb-4fa0-adab-a4741ece3903&page=6)
+**El Liberal**, Madrid, p. 6 (republicano moderado, de izquierda)  
+*Firma: C. · Mensaje de amor · Clave: 12345 · 167 palabras*
 
-<details><summary>Texto impreso</summary>
+<details><summary><b>Cómo salió impreso</b></summary>
 
 > Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue)
 >
@@ -614,6 +923,8 @@ Son ocho anuncios seguidos en la misma columna; todos menos el último terminan 
 
 </details>
 
+**Qué dice**
+
 > Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue)
 >
 > llegada tuya; deseos grandísimos desahogar tanto sufrimiento, desde que hiciste último viaje, a pesar de tus manifestaciones contrarias, acentúas más deseos rompimiento, queriendo hacerle inevitable (sigue).
@@ -630,109 +941,33 @@ Son ocho anuncios seguidos en la misma columna; todos menos el último terminan 
 
 Siete anuncios seguidos. Solo pone en números la frase que más le duele: que es viejo y que ella es joven y tiene posición. Hay más entregas a Micape escritas del todo en claro, el [27 de julio](https://hemerotecadigital.bne.es/hd/es/viewer?id=212316e7-4a07-4beb-87ce-91bc8d7b9475&page=6) y el [4 de septiembre](https://hemerotecadigital.bne.es/hd/es/viewer?id=be128d0a-f744-4656-aeab-8d3e5ec3b77c&page=6) de 1913.
 
-[↑ Todos los anuncios](#todos)
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=27db5677-3acb-4fa0-adab-a4741ece3903&page=6) · [↑ Todos los anuncios](#todos)
 
-<a id="sueltos"></a>
-
-### Anuncios sueltos
-
-<a id="a1"></a>
-
-#### 1 · Se despide de alguien que le parece indiferente
-
-*10 de enero de 1908* · *El Liberal*, p. 4 · firma F. F. · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4)
-
-```text
-Noisap noc oreiuq et anep al
-atam em oev et on odnauc
-y it nis oviv on aicnerefidni
-ut ed aedi al anoicroporp sal
-em sanep sacinu sim y ortal-
-odi et euqrop oñirac ed ocop
-otarapa led orapes em. F. F.
-```
-
-> Me separo del aparato; poco de cariño porque te idolatro y mis únicas penas me las proporciona la idea de tu indiferencia; no vivo sin ti y cuando no te veo me mata la pena; te quiero con pasión. F. F.
-
-El sentido de «aparato» no está claro: podría ser el teléfono.
-
-<a id="a2"></a>
-
-#### 2 · Declaración de amor (solo se conoce un trozo)
-
-*21 de marzo de 1908* · *ABC*, p. 6 · sin firma
-
-> [...] te quiero con toda mi alma y necesito todito lo que [...]
-
-**No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés.
-
-<a id="a25"></a>
-
-#### 25 · Pepillo se queja a Pura
-
-*22 de febrero de 1913* · *El Gran Bufón*, n.º 10, p. 15 · firma Pepillo · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a378861e-c56c-49df-a70e-b886cfb9d71f&page=15)
-
-```text
-PURA. Encanto de tu 0202. Si 90 m2
-q33832718 c4m4 y4 h17316 c4818 q52 m2
-g5891820. No te olvida tu Pepillo.
-```
-
-> Pura. Encanto de tu nene. Si [?tú] me quisieras como yo, harías cosas que me gustasen. No te olvida tu Pepillo.
-
-Hay tres números que no cuadran con la clave y los tomamos por erratas: 90 (sería 95, «tú»), el primer 3 de q33832718 (sería 5) y el último 6 de h17316 (sería 8).
-
-<a id="a26"></a>
-
-#### 26 · Todo en claro, menos el beso
-
-*12 de abril de 1913* · *El Gran Bufón*, n.º 16, p. 13 · firma Julián · [ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5bf2d5ba-5a87-4e81-9f3b-534333fb9597&page=13)
-
-<details><summary>Texto impreso</summary>
-
-> ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y et ad nu oesb tu Julián.
-
-</details>
-
-> Enna. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa a ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y te da un beso tu Julián.
-
-Se imprimió igual una semana después, en el [n.º 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 de abril de 1913), p. 15. «Oesb» no es «beso» al revés exacto («oseb»): las dos letras del medio están cambiadas.
-
-**Uno que no contamos.** En el mismo número de *El Gran Bufón* que Pepillo (22 de febrero de 1913, p. 15) se lee: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» El 38910 **está sin leer**: con la clave de Pepillo daría «istan», que no dice nada. No fuimos los únicos. Dos semanas después ([n.º 12](https://hemerotecadigital.bne.es/hd/es/viewer?id=76543223-cf6d-4f8f-a183-d7a962ad51c1&page=11), 8 de marzo, p. 11) le contestaron en el mismo periódico: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» *Nez* y *oreille* son «nariz» y «oreja» en francés.
-
-[↑ Todos los anuncios](#todos)
-
-<a id="otros"></a>
-
-## Otros mensajes
-
-**En este grupo no hay ningún anuncio**, solo una noticia que prueba que existieron.
-
-El 21 de agosto de 1896, [*La Correspondencia de España*](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb0d3c09-3889-49fc-a4a4-b981e34e790c&page=3) (p. 3) contó cómo se entendían unos estafadores de Madrid con sus cómplices, presos en Inglaterra: ponían en periódicos madrileños «anuncios convenidos entre ellos», y les contestaban con otros en *The Times*. Otra trama usaba números de lotería que en realidad eran nombres propios. [*El Nacional*](https://hemerotecadigital.bne.es/hd/es/viewer?id=14d746d8-6377-4cd7-9874-66fbc1f33f87&page=3) dio la misma noticia ese día. No hemos localizado los anuncios.
+---
 
 <a id="periodicos"></a>
 
 ## Los periódicos y su línea política
 
-De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publicaban. «Izquierda» y «derecha» se dicen aquí **para la época**: en 1908 España era una monarquía en la que se turnaban en el gobierno conservadores y liberales. Pedir una república, aunque fuera con moderación, era estar a la izquierda.
+De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publicaban. «Izquierda» y «derecha» se dicen aquí **para la época**: en 1908 España era una monarquía en la que se turnaban en el gobierno conservadores y liberales. Pedir una república, aunque fuera con moderación, era estar a la izquierda. Van por la fecha en que aparecen en esta página.
 
 | Periódico | Anuncios | Años de vida | Línea en esas fechas | En una palabra |
 |:---:|:---:|:---:|:---|:---:|
-| *El Liberal* | 25 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
-| *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
-| *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
 | *La Correspondencia de España* | Noticia de 1896 | 1859‑1925 | Informativa, monárquica, sin partido | Centro |
 | *El Nacional* | Noticia de 1896 | 1894‑1934 | No hemos encontrado fuente | Sin datos |
-
-**El Liberal.** Salió el 31 de mayo de 1879, fundado por redactores que dejaron *El Imparcial*. La BNE lo describe como republicano moderado, leído sobre todo por las capas obreras, y dice que fue el que introdujo y afianzó en España los anuncios por palabras. Eso ayuda a entender por qué casi todos los anuncios en clave están ahí. Desde 1906 era de la Sociedad Editorial de España, el llamado «Trust», que presidía Miguel Moya. Desde 1907 lo dirigía Alfredo Vicenti. Hacía oposición a Maura y veía bien al Partido Liberal de Moret y Canalejas. Se vendió a los hermanos Busquets en 1923 y dejó de salir en marzo de 1939, incautado. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=ffc97910-eb5d-4002-a605-568b9a18499f).
-
-**El Gran Bufón.** Fue un semanario ilustrado de humor, de aire modernista. Duró 19 números, del 22 de diciembre de 1912 al 3 de mayo de 1913. Lo fundó, dirigió y editó el dibujante Ricardo Marín, que después de la guerra se exilió en México. Atacaba tanto al conservador Maura como al liberal Romanones, a la burocracia y a la burguesía. La BNE cree probable que lo cerrara una orden del ministerio. No encontramos que se declarara de ningún partido. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=1f6970e3-8448-49b7-9377-c6b64160ecb5).
-
-**ABC.** Lo fundó Torcuato Luca de Tena en 1903 y era diario desde 1905. La BNE lo llama «monárquico-conservador». En 1908, el año de nuestro anuncio, era por tanto el diario de derechas de esta lista. La ficha del propio *ABC* no trae perfil; la descripción está en la de su revista hermana. Fuentes: [ficha de *Blanco y Negro*](https://hemerotecadigital.bne.es/hd/es/issn/0006-4572) y [ficha de *ABC*](https://hemerotecadigital.bne.es/hd/es/issn/1136-0143), en la BNE; la fecha de 1905, en [Biografías y Vidas](https://www.biografiasyvidas.com/biografia/l/luca_de_tena_torcuato.htm).
+| *El Liberal* | 25 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
+| *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
+| *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
 
 **La Correspondencia de España.** Fue el gran diario de noticias del siglo XIX, fundado por Manuel María de Santa Ana. Presumía de no ser de ningún partido; la BNE habla de «neutralidad monárquica». En 1896 lo dirigía Andrés Mellado. Desapareció en 1925. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/issn/1137-1188).
 
 **El Nacional.** Según su ficha en la BNE, salió de 1894 a 1934. La [ficha](https://hemerotecadigital.bne.es/hd/es/issn/2387-0583) no dice nada de su línea política y en dos búsquedas no hemos encontrado otra fuente. Preferimos dejarlo sin clasificar.
+
+**El Liberal.** Salió el 31 de mayo de 1879, fundado por redactores que dejaron *El Imparcial*. La BNE lo describe como republicano moderado, leído sobre todo por las capas obreras, y dice que fue el que introdujo y afianzó en España los anuncios por palabras. Eso ayuda a entender por qué casi todos los anuncios en clave están ahí. Desde 1906 era de la Sociedad Editorial de España, el llamado «Trust», que presidía Miguel Moya. Desde 1907 lo dirigía Alfredo Vicenti. Hacía oposición a Maura y veía bien al Partido Liberal de Moret y Canalejas. Se vendió a los hermanos Busquets en 1923 y dejó de salir en marzo de 1939, incautado. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=ffc97910-eb5d-4002-a605-568b9a18499f).
+
+**ABC.** Lo fundó Torcuato Luca de Tena en 1903 y era diario desde 1905. La BNE lo llama «monárquico-conservador». En 1908, el año de nuestro anuncio, era por tanto el diario de derechas de esta lista. La ficha del propio *ABC* no trae perfil; la descripción está en la de su revista hermana. Fuentes: [ficha de *Blanco y Negro*](https://hemerotecadigital.bne.es/hd/es/issn/0006-4572) y [ficha de *ABC*](https://hemerotecadigital.bne.es/hd/es/issn/1136-0143), en la BNE; la fecha de 1905, en [Biografías y Vidas](https://www.biografiasyvidas.com/biografia/l/luca_de_tena_torcuato.htm).
+
+**El Gran Bufón.** Fue un semanario ilustrado de humor, de aire modernista. Duró 19 números, del 22 de diciembre de 1912 al 3 de mayo de 1913. Lo fundó, dirigió y editó el dibujante Ricardo Marín, que después de la guerra se exilió en México. Atacaba tanto al conservador Maura como al liberal Romanones, a la burocracia y a la burguesía. La BNE cree probable que lo cerrara una orden del ministerio. No encontramos que se declarara de ningún partido. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=1f6970e3-8448-49b7-9377-c6b64160ecb5).
 
 <a id="limites"></a>
 

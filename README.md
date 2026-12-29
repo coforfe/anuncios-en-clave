@@ -6,7 +6,7 @@
 
 From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before 1 April 1939. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
-**Go to:** [How they are written](#clave) · [All the notices](#todos) · [Love letters](#amor) · [Other messages](#otros) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
 
 > **How reliable they are.** We have looked at 27 of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
@@ -41,60 +41,128 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-| No. | Date | Newspaper | Signed | What it says | Key | How much is read |
+| No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
-| 1 | 10&nbsp;Jan&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Takes leave of someone who seems indifferent](#a1) | Just backwards | All |
-| 2 | 21&nbsp;Mar&nbsp;1908 | *ABC* | — | [A declaration of love (only a fragment is known)](#a2) | Just backwards | A&nbsp;fragment |
-| 3 | 16&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Three days apart, and a sense of coldness](#a3) | Just backwards | Almost&nbsp;all |
-| 4 | 19&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [It feels like a century apart](#a4) | 54321, backwards | Almost&nbsp;all |
-| 5 | 28&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [A missed meeting, and he is as constant as ever](#a5) | 54321, backwards | All |
-| 6 | 1&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Very busy, he went out only to see her](#a6) | 54321, backwards | All |
-| 7 | 4&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | — | [He will pass by early; do not forget the portrait](#a7) | 54321, backwards | All |
-| 8 | 7&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | — | [He passed by again in case she looked out](#a8) | 54321, backwards | Almost&nbsp;all |
-| 9 | 18&nbsp;Jul&nbsp;1908 | *El&nbsp;Liberal* | — | [She is ill, and he prays for her health](#a9) | 54321, backwards | Almost&nbsp;all |
-| 10 | 8&nbsp;Aug&nbsp;1908 | *El&nbsp;Liberal* | — | [Ill, he gets up only to see her and place the notice](#a10) | 54321, backwards | Almost&nbsp;all |
-| 11 | 24&nbsp;Aug&nbsp;1908 | *El&nbsp;Liberal* | — | [He dreamed of her during his siesta](#a11) | 54321, backwards | Almost&nbsp;all |
-| 12 | 2&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [A pin and some little jewels](#a12) | 54321, backwards | All |
-| 13 | 4&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [A quarrel: one word can bring back their happiness](#a13) | 54321, backwards | All |
-| 14 | 7&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [In despair, with no sign from her](#a14) | 54321, backwards | Almost&nbsp;all |
-| 15 | 24&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Waiting for the afternoon to see her and talk](#a15) | 54321, backwards | All |
-| 16 | 30&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Sad about something she already knows](#a16) | 54321, backwards | Almost&nbsp;all |
-| 17 | 4&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He asks why she is sad](#a17) | 54321, backwards | All |
-| 18 | 9&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Happy are those who can talk every day](#a18) | 54321, backwards | All |
-| 19 | 24&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He looked for her most of the afternoon](#a19) | 54321, backwards | All |
-| 20 | 16&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Is she afraid of the rain, as yesterday?](#a20) | 54321, backwards | Almost&nbsp;all |
-| 21 | 28&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [He asks to meet in the morning, to talk longer](#a21) | 54321, backwards | All |
-| 22 | 20&nbsp;Jan&nbsp;1909 | *El&nbsp;Liberal* | — | [How to pick up a letter at midnight](#a22) | 54321, backwards | Almost&nbsp;all |
-| 23 | 25&nbsp;Jul&nbsp;1909 | *El&nbsp;Liberal* | — | [He went to see her and she was not there](#a23) | 54321, backwards | Almost&nbsp;all |
-| 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 54321, backwards | All |
-| 25 | 22&nbsp;Feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo complains to Pura](#a25) | 12345 and 7890 | Almost&nbsp;all |
-| 26 | 12&nbsp;Apr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [All in clear except the kiss](#a26) | Just backwards | All |
-| 27 | 21&nbsp;Aug&nbsp;1913 | *El&nbsp;Liberal* | C. | [A letter in instalments to Micape: jealousy, complaints and an embrace](#a27) | 12345 | Almost&nbsp;all |
-| 28 | 3&nbsp;Sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Another letter to Micape: he fears she wants to break it off](#a28) | 12345 | All |
+| 1 | 10&nbsp;Jan&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Takes leave of someone who seems indifferent](#a1) | 41 | All |
+| 2 | 21&nbsp;Mar&nbsp;1908 | *ABC* | — | [A declaration of love (only a fragment is known)](#a2) | — | A&nbsp;fragment |
+| 3 | 16&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Three days apart, and a sense of coldness](#a3) | 27 | Almost&nbsp;all |
+| 4 | 19&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [It feels like a century apart](#a4) | 46 | Almost&nbsp;all |
+| 5 | 28&nbsp;May&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [A missed meeting, and he is as constant as ever](#a5) | 28 | All |
+| 6 | 1&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Very busy, he went out only to see her](#a6) | 30 | All |
+| 7 | 4&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | — | [He will pass by early; do not forget the portrait](#a7) | 24 | All |
+| 8 | 7&nbsp;Jun&nbsp;1908 | *El&nbsp;Liberal* | — | [He passed by again in case she looked out](#a8) | 39 | Almost&nbsp;all |
+| 9 | 18&nbsp;Jul&nbsp;1908 | *El&nbsp;Liberal* | — | [She is ill, and he prays for her health](#a9) | 62 | Almost&nbsp;all |
+| 10 | 8&nbsp;Aug&nbsp;1908 | *El&nbsp;Liberal* | — | [Ill, he gets up only to see her and place the notice](#a10) | 79 | Almost&nbsp;all |
+| 11 | 24&nbsp;Aug&nbsp;1908 | *El&nbsp;Liberal* | — | [He dreamed of her during his siesta](#a11) | 78 | Almost&nbsp;all |
+| 12 | 2&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [A pin and some little jewels](#a12) | 29 | All |
+| 13 | 4&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [A quarrel: one word can bring back their happiness](#a13) | 46 | All |
+| 14 | 7&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [In despair, with no sign from her](#a14) | 24 | Almost&nbsp;all |
+| 15 | 24&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Waiting for the afternoon to see her and talk](#a15) | 43 | All |
+| 16 | 30&nbsp;Sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Sad about something she already knows](#a16) | 46 | Almost&nbsp;all |
+| 17 | 4&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He asks why she is sad](#a17) | 26 | All |
+| 18 | 9&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Happy are those who can talk every day](#a18) | 39 | All |
+| 19 | 24&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He looked for her most of the afternoon](#a19) | 42 | All |
+| 20 | 16&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Is she afraid of the rain, as yesterday?](#a20) | 30 | Almost&nbsp;all |
+| 21 | 28&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [He asks to meet in the morning, to talk longer](#a21) | 49 | All |
+| 22 | 20&nbsp;Jan&nbsp;1909 | *El&nbsp;Liberal* | — | [How to pick up a letter at midnight](#a22) | 48 | Almost&nbsp;all |
+| 23 | 25&nbsp;Jul&nbsp;1909 | *El&nbsp;Liberal* | — | [He went to see her and she was not there](#a23) | 39 | Almost&nbsp;all |
+| 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 62 | All |
+| 25 | 22&nbsp;Feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo complains to Pura](#a25) | 21 | Almost&nbsp;all |
+| 26 | 12&nbsp;Apr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [All in clear except the kiss](#a26) | 66 | All |
+| 27 | 21&nbsp;Aug&nbsp;1913 | *El&nbsp;Liberal* | C. | [A letter in instalments to Micape: jealousy, complaints and an embrace](#a27) | 193 | Almost&nbsp;all |
+| 28 | 3&nbsp;Sep&nbsp;1913 | *El&nbsp;Liberal* | C. | [Another letter to Micape: he fears she wants to break it off](#a28) | 167 | All |
 
 The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md) (in Spanish), and the list for a spreadsheet in [datos/anuncios.csv](datos/anuncios.csv).
 
 <a id="amor"></a>
 
-## Love letters
+## By type of message
 
-All 28 are here. We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed in this group because of the fragment that is known.
+**Love letters: all 28.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Two stories run on from one notice to the next:
 
-How to read the entries: in the copy, (?) marks what is hard to see or doubtful. In the reading, [word] is supplied by us, [?word] is doubtful, [...] cannot be read and [... 3] means three unread words. The punctuation is ours.
+- **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
+- **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
+- **The other four stand alone:** [1](#a1), [2](#a2), [25](#a25) and [26](#a26).
 
-<a id="serie"></a>
+**Other messages: none.** There is only a [news item of 1896](#otros) showing that they existed.
 
-### The sweetheart of *El Liberal*, 1908-1909
+<a id="uno"></a>
 
-These are 22 notices in fifteen months, from 16 May 1908 to 8 August 1909. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street.
+## One by one, from the oldest to the most recent
 
-**Is it always the same couple?** We believe so, but it is a deduction. In favour are the same key, the same newspaper, the same places (S, C, H) and the same phrases. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
+How to read the entries: in the copy, (?) marks what is hard to see or doubtful. In the reading, [word] is supplied by us, [?word] is doubtful, [...] cannot be read and [... 3] means three unread words. The punctuation is ours. The word count of each notice includes the signature.
+
+<a id="otros"></a>
+
+### Before, in 1896 · A news item about swindlers
+
+**La Correspondencia de España** and **El Nacional**, Madrid, 21 August 1896, p. 3  
+*Not a notice: a news item about notices*
+
+[*La Correspondencia de España*](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb0d3c09-3889-49fc-a4a4-b981e34e790c&page=3) told how some Madrid swindlers kept in touch with their accomplices, prisoners in England: they placed in Madrid newspapers “notices agreed between them”, and were answered with others in *The Times*. Another ring used lottery numbers that really stood for people's names. [*El Nacional*](https://hemerotecadigital.bne.es/hd/es/viewer?id=14d746d8-6377-4cd7-9874-66fbc1f33f87&page=3) carried the same news that day. We have not located the notices.
+
+[↑ All the notices](#todos)
+
+---
+
+<a id="a1"></a>
+
+### 1 · 10 January 1908 · Takes leave of someone who seems indifferent
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Signed: F. F. · Love message · Key: just backwards · 41 words*
+
+**As printed**
+
+```text
+Noisap noc oreiuq et anep al
+atam em oev et on odnauc
+y it nis oviv on aicnerefidni
+ut ed aedi al anoicroporp sal
+em sanep sacinu sim y ortal-
+odi et euqrop oñirac ed ocop
+otarapa led orapes em. F. F.
+```
+
+**What it says**
+
+> Me separo del aparato; poco de cariño porque te idolatro y mis únicas penas me las proporciona la idea de tu indiferencia; no vivo sin ti y cuando no te veo me mata la pena; te quiero con pasión. F. F.
+>
+> *I am leaving the apparatus; little affection, because I idolise you and my only sorrows come from the thought of your indifference; I cannot live without you, and when I do not see you grief kills me; I love you passionately. F. F.*
+
+It is not clear what “aparato” (apparatus) means here; it could be the telephone.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a2"></a>
+
+### 2 · 21 March 1908 · A declaration of love (only a fragment is known)
+
+**ABC**, Madrid, p. 6 (monarchist and conservative, on the right)  
+*Unsigned · Love message · Key: just backwards*
+
+**What it says**
+
+> [...] te quiero con toda mi alma y necesito todito lo que [...]
+>
+> *[...] I love you with all my soul and I need every bit of what [...]*
+
+**We have not seen it.** The page can only be consulted on the computers inside the library. This fragment comes from the search engine's snippet, which shows it written backwards.
+
+[↑ All the notices](#todos)
+
+---
 
 <a id="a3"></a>
 
-#### 3 · Three days apart, and a sense of coldness
+### 3 · 16 May 1908 · Three days apart, and a sense of coldness
 
-*16 May 1908* · *El Liberal*, p. 6 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd462122-3139-4abc-83c6-00e39cfde488&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: just backwards · 27 words*
+
+**As printed**
 
 ```text
 Odarepsesed yotse, dadlairf
@@ -105,17 +173,26 @@ moc on; atlaf nis S sov(?).
 H. de S.
 ```
 
+**What it says**
+
 > [?Voy] S sin falta; no comprendo por qué 3 días tan malos sin verte; ayer esperaba paseo, no sé qué haces; noto frialdad, estoy desesperado. H. de S.
 >
 > *[?I will go to] S without fail; I do not understand why, 3 such bad days without seeing you; yesterday I was expecting a walk, I do not know what you are doing; I notice a coldness, I am desperate. H. de S.*
 
 The first of the series, and the only one written just backwards, without numbers. Three days later the numbers appear.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd462122-3139-4abc-83c6-00e39cfde488&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a4"></a>
 
-#### 4 · It feels like a century apart
+### 4 · 19 May 1908 · It feels like a century apart
 
-*19 May 1908* · *El Liberal*, p. 6 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=52839acd-9170-4a43-bfa7-f388b18d3ad2&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 46 words*
+
+**As printed**
 
 ```text
 Aim nof(?) m3 5 t1 q14 sam
@@ -128,17 +205,26 @@ t4. echón ed isac atsah 5y4r
 oenorram(?) n2. H. de S.
 ```
 
+**What it says**
+
 > No [...] ayer hasta casi de noche. Te quiero más; tan inmenso mi cariño que parece siglo que no te veo, y me como esa mujercita mía, la más divina y la más adorada. Te quiero más que tú a mí, [...] mía. H. de S.
 >
 > *Not [...] yesterday until it was almost night. I love you more; so immense is my affection that it seems a century since I saw you, and I could eat up that little woman of mine, the most divine and most adored. I love you more than you love me, my [...]. H. de S.*
 
 Two words remain unread. “Oenorram” backwards gives “marroneo”; “nof” gives “fon”, which might be a pet name.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=52839acd-9170-4a43-bfa7-f388b18d3ad2&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a5"></a>
 
-#### 5 · A missed meeting, and he is as constant as ever
+### 5 · 28 May 1908 · A missed meeting, and he is as constant as ever
 
-*28 May 1908* · *El Liberal*, p. 4 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=cc15d729-5747-4ac6-914a-50c07b784ac3&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 28 words*
+
+**As printed**
 
 ```text
 ¡Etnatsnoc nat! Yos, q14r4s
@@ -148,17 +234,26 @@ etsilas n2 asirp t4n35 q14 d35
 1n3c2 le.—H. de S.
 ```
 
+**What it says**
+
 > El único día que tenía prisa no saliste; a la hora estuve, hasta las 8 1/2; no esperabas que fuera; ¿qué quieres?, soy ¡tan constante! H. de S.
 >
 > *The one day I was in a hurry you did not come out; I was there on time, until half past eight; you did not expect me to go; what do you want? I am so constant! H. de S.*
 
 The sheet is in very poor condition.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=cc15d729-5747-4ac6-914a-50c07b784ac3&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a6"></a>
 
-#### 6 · Very busy, he went out only to see her
+### 6 · 1 June 1908 · Very busy, he went out only to see her
 
-*1 June 1908* · *El Liberal*, p. 6 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 30 words*
+
+**As printed**
 
 ```text
 Adiv im d4 v3d5 s34mpr4
@@ -169,15 +264,24 @@ c2n t5rd4 t2d5 2c1p5d2 yum.
 H. de S.
 ```
 
+**What it says**
+
 > Muy ocupado toda [la] tarde con cuentas; salí solo para verte, 8 menos cuarto; no me olvides, te adoro con el delirio de siempre, vida de mi vida. H. de S.
 >
 > *Very busy all afternoon with accounts; I went out only to see you, a quarter to eight; do not forget me, I adore you with the same delirium as ever, life of my life. H. de S.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a7"></a>
 
-#### 7 · He will pass by early; do not forget the portrait
+### 7 · 4 June 1908 · He will pass by early; do not forget the portrait
 
-*4 June 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d15bb83e-b4b5-47eb-815a-33a89f7c9784&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 24 words*
+
+**As printed**
 
 ```text
 Otarter sedivlo t4 n2; sam
@@ -187,15 +291,24 @@ t4mpr5n3t2 p5s5r4 h23, p5s42
 abarepse 5n2ch4.
 ```
 
+**What it says**
+
 > Anoche esperaba paseo; hoy pasaré tempranito, por si acaso S; ¡qué deseo tengo de verte!; cada día te quiero más; no te olvides [del] retrato.
 >
 > *Last night I was expecting a walk; today I will pass by nice and early, just in case S; how I long to see you!; every day I love you more; do not forget [the] portrait.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d15bb83e-b4b5-47eb-815a-33a89f7c9784&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a8"></a>
 
-#### 8 · He passed by again in case she looked out
+### 8 · 7 June 1908 · He passed by again in case she looked out
 
-*7 June 1908* · *El Liberal*, p. 6 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a70d7690-a1f8-4c85-a28e-81a5fcb5e37a&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 39 words*
+
+**As printed**
 
 ```text
 4ll2 d4 etecnevnoc, im 5 t1
@@ -207,17 +320,26 @@ v3n4(?) m4 3 8 1/2 sal 5 d4sp14s 3
 Salí para ponerte esto.
 ```
 
+**What it says**
+
 > Cuando me separo de ti, pasé enseguida por si te asomabas, y después a las 8 1/2, y me [?vine] [?muerto]; siempre tengo muchos más deseos de verte que tú a mí, convéncete de ello. Salí para ponerte esto.
 >
 > *When I left you I passed by at once in case you looked out, and later at half past eight, and I [?came back] [?dead tired]; I always long to see you far more than you long to see me, believe it. I went out to post you this.*
 
 The two doubtful words seem to be printed “otreuf” and “s3n4”.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a70d7690-a1f8-4c85-a28e-81a5fcb5e37a&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a9"></a>
 
-#### 9 · She is ill, and he prays for her health
+### 9 · 18 July 1908 · She is ill, and he prays for her health
 
-*18 July 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 62 words*
+
+**As printed**
 
 ```text
 C5r3ñ2 m3 se q14 3nm4ns2 ol
@@ -234,17 +356,26 @@ rev la 3mpr4s32n al f3g1-
 r4t4.
 ```
 
+**What it says**
+
 > Figúrate la impresión al ver [...] caída, [... 3] 2.ª; ¿por qué te asomaste anteayer si no estabas buena? En tu iglesia pedí a Dios por tu salud, recé porque te conserve esa vida divina que yo necesito; [...] si yo pudiera saber que no es [?nada]... Cuídate mucho, corazón mío, y ten la seguridad de lo inmenso que es mi cariño.
 >
 > *Imagine the impression on seeing the [...] down, [... 3] 2nd; why did you look out the day before yesterday if you were not well? In your church I prayed to God for your health, I prayed that he may keep for you that divine life which I need; [...] if only I could know that it is [?nothing]... Take great care of yourself, my heart, and be sure of how immense my affection is.*
 
 The “p.” that is “down” might be a blind (*persiana*), but that is only a guess. “2nd”, “3rd” and “second” come back in other notices, and we do not know what they count.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a10"></a>
 
-#### 10 · Ill, he gets up only to see her and place the notice
+### 10 · 8 August 1908 · Ill, he gets up only to see her and place the notice
 
-*8 August 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 79 words*
+
+**As printed**
 
 ```text
 D4l3r32 noc oroda t4, 4sp4r5
@@ -264,15 +395,24 @@ em olos, amac ne ítem m4
 c2m4r nis, ll4g14 c15nt2 ne.
 ```
 
+**What it says**
+
 > En cuanto llegué, sin comer, me metí en cama; solo me levanto por verte y poner esto; estoy malo y muy triste; he empezado hoy a tomar un medicamento, pero lo creo inútil, mi enfermedad es más moral que física; si puedes, domingo [?ves] S; necesito verte muy a menudo, oír de tus labios que me quieras como antes; no quiero que pasen otros 3 días viéndote solo de lejos; estoy desesperado; qué noche me espera; te adoro con delirio.
 >
 > *As soon as I arrived, without eating, I went to bed; I get up only to see you and to place this; I am ill and very sad; today I have begun to take a medicine, but I think it useless, my illness is more of the spirit than of the body; if you can, on Sunday [?go to] S; I need to see you very often, to hear from your lips that you love me as before; I do not want another 3 days to go by seeing you only from afar; I am desperate; what a night awaits me; I adore you with delirium.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a11"></a>
 
-#### 11 · He dreamed of her during his siesta
+### 11 · 24 August 1908 · He dreamed of her during his siesta
 
-*24 August 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 78 words*
+
+**As printed**
 
 ```text
 Odazortsed abatse, c5b5ll2
@@ -292,15 +432,24 @@ q134r2 t4 m5s v42 et sam c15nt2
 q14 3nd1d5bl4 se.
 ```
 
+**What it says**
+
 > Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.
 >
 > *There is no doubt that the more I see you the more I love you; my whole being becomes more one with your ideal self; you are my life, my soul, the most adored of women. If we are late at S, do not forget the [?little walk]; I need to see you in order to live; do not forget me for [an] instant, my girl. See, you are mistress of the most extraordinary affection you can imagine. In yesterday's siesta I dreamed of you; that beats everything. I could not go out on [?my] horse, it was worn out.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a12"></a>
 
-#### 12 · A pin and some little jewels
+### 12 · 2 September 1908 · A pin and some little jewels
 
-*2 September 1908* · *El Liberal*, p. 4 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 29 words*
+
+**As printed**
 
 ```text
 Relifla 4l eracas m5ñ5n5,
@@ -311,15 +460,24 @@ tengo de ver mis alhajitas.
 H. de S.
 ```
 
+**What it says**
+
 > Un siglo que no te veo, y te como esa cara tan bonita. Quiéreme mucho; mañana sacaré el alfiler. Qué ganas tengo de ver mis alhajitas. H. de S.
 >
 > *A century since I saw you, and I could eat up that pretty face of yours. Love me very much; tomorrow I will get the pin out. How I long to see my little jewels. H. de S.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=60fb592f-9a40-4dfe-b8b2-4fb989e7bc1f&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a13"></a>
 
-#### 13 · A quarrel: one word can bring back their happiness
+### 13 · 4 September 1908 · A quarrel: one word can bring back their happiness
 
-*4 September 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=280d6b1d-8508-438e-b20e-e97532214844&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 46 words*
+
+**As printed**
 
 ```text
 ¡Olasneip! adiv n14str5 adot
@@ -333,17 +491,26 @@ reya; S 4n q14d4 v le q14
 q134r2 yoh. Primera imposible. Segunda dudosa, creo que sí.
 ```
 
+**What it says**
+
 > Hoy quiero que el v[iernes] quede en S; ayer pasé la tarde desesperado y enfermo; una palabra tuya, vida mía, puede devolvernos la alegría; una determinación incomprensible, destruir lo que quizá fuera la felicidad de toda nuestra vida, ¡piénsalo! Primera imposible. Segunda dudosa, creo que sí.
 >
 > *Today I want F[riday] to stay at S; yesterday I spent the afternoon desperate and ill; one word of yours, my life, can give us back our happiness; an incomprehensible decision, to destroy what might be the happiness of our whole life, think of it! First impossible. Second doubtful, I think so.*
 
 It only says “v”. We read *viernes* (Friday) because 4 September 1908 was a Friday; that is a deduction.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=280d6b1d-8508-438e-b20e-e97532214844&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a14"></a>
 
-#### 14 · In despair, with no sign from her
+### 14 · 7 September 1908 · In despair, with no sign from her
 
-*7 September 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 24 words*
+
+**As printed**
 
 ```text
 M4d35n2 m13 H, amitlú
@@ -353,17 +520,26 @@ p2r ésistis(?) eur(?) on; s4ñ5l v4r
 in d4s4sp4r5d2.
 ```
 
+**What it says**
+
 > Desesperado; ni ver señal; no [... 2] por Dios, alma mía; pido por tu salud, que es [?mi] vida. Volví última H; muy mediano.
 >
 > *Desperate; not even a sign to be seen; not [... 2] for God's sake, my soul; I pray for your health, which is [?my] life. I went back at the last H; in poor shape.*
 
 The gap could be *resistiré* (“I will hold out”). “H” may stand for *hora* (hour) or for a place.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5246dfa6-0e2f-4da2-9d4c-c2ef47b6c9a2&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a15"></a>
 
-#### 15 · Waiting for the afternoon to see her and talk
+### 15 · 24 September 1908 · Waiting for the afternoon to see her and talk
 
-*24 September 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7f7ebb65-2329-42e2-9044-b881f6b92ab8&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 43 words*
+
+**As printed**
 
 ```text
 Noisap acol sam al c2n s34m-
@@ -376,15 +552,24 @@ v4rt4 p5r5 t5rd4 al ll4g14 q14
 d4s45nd2 yotse, aim v3d3t5.
 ```
 
+**What it says**
+
 > Vidita mía, estoy deseando que llegue la tarde para verte, para que hablemos, para oírte si me quieres lo mismo; no dejes ni [un] momento de pensar en mí, que a pesar [de] los pesares te quiero y te querré siempre con la más loca pasión.
 >
 > *My darling life, I am longing for the afternoon to come so as to see you, so that we may talk, to hear from you whether you love me just the same; do not stop thinking of me for [a] moment, for in spite [of] everything I love you and will always love you with the maddest passion.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7f7ebb65-2329-42e2-9044-b881f6b92ab8&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a16"></a>
 
-#### 16 · Sad about something she already knows
+### 16 · 30 September 1908 · Sad about something she already knows
 
-*30 September 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=322171b7-eab5-461f-a930-f2d3828ec444&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 46 words*
+
+**As printed**
 
 ```text
 H2mbr4s sol d4 d4sgr5c35d2
@@ -398,17 +583,26 @@ yotse. Me fuí casa H en segui-
 da 3.ª
 ```
 
+**What it says**
+
 > Estoy muy triste por [?lo] que sabes, pero no dudes, hijita mía, que te adoro más; temo que te preocupes y me quieras menos; no hagas nunca eso, alma mía, porque me harías el más desgraciado de los hombres. Me fui casa H enseguida 3.ª
 >
 > *I am very sad about [?what] you know, but do not doubt, my dear girl, that I adore you more; I am afraid that you may worry and love me less; never do that, my soul, for you would make me the most wretched of men. I went to H's house straight away 3rd*
 
 Just above it there is another notice, in clear and signed: “Quisiera verte sin falta; no dejes paseo H de S.” (I should like to see you without fail; do not miss the walk). It supports the idea that the series is by H. de S. even though many notices are unsigned.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=322171b7-eab5-461f-a930-f2d3828ec444&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a17"></a>
 
-#### 17 · He asks why she is sad
+### 17 · 4 October 1908 · He asks why she is sad
 
-*4 October 1908* · *El Liberal*, p. 6 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4d49a832-e0fa-4966-8ebc-048442119ba0&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 26 words*
+
+**As printed**
 
 ```text
 Tu tristeza me causa mucha
@@ -418,15 +612,24 @@ saberlo. Arucol noc oroda t4.
 Edecus t4 q14 ol 4scr3b4m4;
 ```
 
+**What it says**
+
 > Tu tristeza me causa mucha pena, ¿qué tienes? Bueno o malo dime lo que sea, quiero saberlo. Escríbeme lo que te sucede; te adoro con locura.
 >
 > *Your sadness gives me great sorrow, what is the matter? Good or bad, tell me whatever it is, I want to know. Write to me what is happening to you; I adore you madly.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4d49a832-e0fa-4966-8ebc-048442119ba0&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a18"></a>
 
-#### 18 · Happy are those who can talk every day
+### 18 · 9 October 1908 · Happy are those who can talk every day
 
-*9 October 1908* · *El Liberal*, p. 3 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=96d632b9-885a-4b61-82a8-a83389180b8b&page=3)
+**El Liberal**, Madrid, p. 3 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 39 words*
+
+**As printed**
 
 ```text
 El día de ayer me pareció de
@@ -439,17 +642,26 @@ sol sodot h5bl5r p14d4n q14
 sol sosochid.
 ```
 
+**What it says**
+
 > El día de ayer me pareció de aquellos de nuestros malos tiempos; creí c H, estuve 1 hora desde 7 menos 1/4. Dichosos los que pueden hablar todos los días; me mata el cariño; ¿eres siempre la misma? Escríbeme.
 >
 > *Yesterday seemed to me like one of those days of our bad times; I thought c H, I was there 1 hour from a quarter to 7. Happy are those who can talk every day; affection is killing me; are you still the same? Write to me.*
 
 “c H” looks like *casa H* (H's house).
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=96d632b9-885a-4b61-82a8-a83389180b8b&page=3) · [↑ All the notices](#todos)
+
+---
+
 <a id="a19"></a>
 
-#### 19 · He looked for her most of the afternoon
+### 19 · 24 October 1908 · He looked for her most of the afternoon
 
-*24 October 1908* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ed037170-f755-4070-939a-e4e61bcc8232&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 42 words*
+
+**As printed**
 
 ```text
 Buen día ayer, no sé si resis-
@@ -462,15 +674,24 @@ m13; b1sc5nd2t4 t5rd4 t2d5
 c5s3. 4scr3b4m4.
 ```
 
+**What it says**
+
 > Buen día ayer, no sé si resistiré muchos así. A pesar de que me aseguraste que no irías C, estuve de 6 1/4 a 7. ¿No pudiste 2.ª? Escríbeme. Casi toda [la] tarde buscándote; muy disgustado; te adoro con el delirio de siempre.
 >
 > *A fine day yesterday, I do not know if I can stand many like it. Although you assured me that you would not go to C, I was there from a quarter past 6 to 7. Could you not manage the 2nd? Write to me. Almost all afternoon looking for you; very upset; I adore you with the same delirium as ever.*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ed037170-f755-4070-939a-e4e61bcc8232&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a20"></a>
 
-#### 20 · Is she afraid of the rain, as yesterday?
+### 20 · 16 December 1908 · Is she afraid of the rain, as yesterday?
 
-*16 December 1908* · *El Liberal*, p. 4 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 30 words*
+
+**As printed**
 
 ```text
 Oroda et y2 q14 ol c2mpr4n(?)-
@@ -481,17 +702,26 @@ z5 al noc h3c4 q14 ol 4xpl3c5-
 t4.—H. de S.
 ```
 
+**What it says**
+
 > Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
 >
 > *Understand what I did in the hope of seeing you, if today [...] you are afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.*
 
 The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a21"></a>
 
-#### 21 · He asks to meet in the morning, to talk longer
+### 21 · 28 December 1908 · He asks to meet in the morning, to talk longer
 
-*28 December 1908* · *El Liberal*, p. 6 · signed H. de S. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3368774d-220a-42a1-a40e-65d2a1d86d4d&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: H. de S. · Love message · Key: 54321, backwards · 49 words*
+
+**As printed**
 
 ```text
 S de H ut t3 nis v3v3r p14d4
@@ -504,17 +734,26 @@ t34mp2 t5nt2 rasap p14d2 on.
 Salgo solo para ponerte esto.
 ```
 
+**What it says**
+
 > No puedo pasar tanto tiempo sin verte; así es que desearía que fueras hoy a S por la mañana para tener más tiempo de hablar; deseo oír de tus labios que me quieres como antes; no puede vivir sin ti tu H. de S. Salgo solo para ponerte esto.
 >
 > *I cannot go so long without seeing you; so I would like you to go to S today in the morning, to have more time to talk; I want to hear from your lips that you love me as before; your H. de S. cannot live without you. I am going out only to place this.*
 
 The signature is inside the message, also backwards. “Go to S today” shows that S is the place where they met.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3368774d-220a-42a1-a40e-65d2a1d86d4d&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a22"></a>
 
-#### 22 · How to pick up a letter at midnight
+### 22 · 20 January 1909 · How to pick up a letter at midnight
 
-*20 January 1909* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6f282aa0-2fee-4d62-a34c-982b2ad8b0d4&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 48 words*
+
+**As printed**
 
 ```text
 Si hoy no nos vemos, como
@@ -528,17 +767,26 @@ t4 q14 s5b4r s3n m5s d35 1n
 4sp4r5r.)
 ```
 
+**What it says**
+
 > Si hoy no nos vemos, como no espero, pues supongo [... 3], escríbeme una carta muy larga (que recogeré esta noche a las 12; la echas con arena y en medio de la calle); mi desesperación no puede (esperar un día más sin saber qué te pasa).
 >
 > *If we do not see each other today, as I do not expect, for I suppose [... 3], write me a very long letter (which I will pick up tonight at 12; throw it with sand and into the middle of the street); my despair cannot (wait one more day without knowing what is the matter with you).*
 
 Here only the risky part is hidden: the hour, the place and how to throw the letter. We suppose the sand was there to give it weight.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6f282aa0-2fee-4d62-a34c-982b2ad8b0d4&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a23"></a>
 
-#### 23 · He went to see her and she was not there
+### 23 · 25 July 1909 · He went to see her and she was not there
 
-*25 July 1909* · *El Liberal*, p. 4 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&page=4)
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 39 words*
+
+**As printed**
 
 ```text
 Volvió aga(?) 7 1/2 2(?) v(?) y no tu-
@@ -551,15 +799,24 @@ t4 p14d4s on c2m2 etsirt nat
 yotse
 ```
 
+**What it says**
+
 > Volvió [...] 7 1/2 [... 2] y no tuvo la suerte de [?verla]; ¿dónde estaba? Estoy tan triste como no puedes imaginarte; parece que todo cae sobre mí; ahora no he sufrido como en presentes momentos; ¿eres la misma?
 >
 > *He came back [...] half past 7 [... 2] and was not lucky enough to [?see her]; where was she? I am sadder than you can imagine; everything seems to fall on me; I have never suffered as at the present moments; are you the same?*
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a24"></a>
 
-#### 24 · A heart attack, and a letter that does not arrive
+### 24 · 8 August 1909 · A heart attack, and a letter that does not arrive
 
-*8 August 1909* · *El Liberal*, p. 6 · unsigned · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321, backwards · 62 words*
+
+**As printed**
 
 ```text
 Aún no está en mi poder por
@@ -576,27 +833,82 @@ c2r5z2n la 5t5q14 nu d32 em
 t5rd4 reya.
 ```
 
+**What it says**
+
 > Aún no está en mi poder por no haber llegado L. C.; espero será hoy; hasta en esto desgracia; pues deseo con loca impaciencia. Ayer tarde me dio un ataque al corazón, me ahogaba por instantes, y hasta ponerte esto, 6 tarde, no estoy bien, aunque mejor. No me olvides ni un momento; mira que te adoro con el más delirante cariño.
 >
 > *It is not yet in my hands because it has not reached L. C.; I hope it will be today; unlucky even in this; for I long for it with mad impatience. Yesterday afternoon I had a heart attack, I was suffocating by the moment, and up to the time of placing this, 6 in the afternoon, I am not well, although better. Do not forget me for a moment; see how I adore you with the most delirious affection.*
 
 “L. C.” is probably *Lista de Correos* (poste restante); that is a deduction.
 
-[↑ All the notices](#todos)
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6) · [↑ All the notices](#todos)
 
-<a id="micape"></a>
+---
 
-### The letter to Micape, 1913
+<a id="a25"></a>
 
-A man who signs “C.” writes “Micape” long letters in *El Liberal*, split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
+### 25 · 22 February 1913 · Pepillo complains to Pura
+
+**El Gran Bufón**, Madrid, no. 10, p. 15 (critical humour, no party)  
+*Signed: Pepillo · Love message · Key: 12345 and 7890 · 21 words*
+
+**As printed**
+
+```text
+PURA. Encanto de tu 0202. Si 90 m2
+q33832718 c4m4 y4 h17316 c4818 q52 m2
+g5891820. No te olvida tu Pepillo.
+```
+
+**What it says**
+
+> Pura. Encanto de tu nene. Si [?tú] me quisieras como yo, harías cosas que me gustasen. No te olvida tu Pepillo.
+>
+> *Pura. Delight of your little boy. If [?you] loved me as I love you, you would do things that pleased me. Your Pepillo does not forget you.*
+
+Three numbers do not fit the key and we take them as misprints: 90 (it should be 95, *tú*), the first 3 of q33832718 (it should be 5) and the final 6 of h17316 (it should be 8).
+
+**One we do not count.** The same issue of *El Gran Bufón* that carries Pepillo (22 February 1913, p. 15) says: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» (I am capable of not coming back if I were sure of 38910.) The 38910 **remains unread**: with Pepillo's key it would give “istan”, which means nothing. We were not the only ones. Two weeks later ([no. 12](https://hemerotecadigital.bne.es/hd/es/viewer?id=76543223-cf6d-4f8f-a183-d7a962ad51c1&page=11), 8 March, p. 11) came a reply in the same paper: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» (I could not understand your notice of 22 February. Nor could anyone! Waiting for you… sitting down, your Oreille.) *Nez* and *oreille* are French for “nose” and “ear”.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a378861e-c56c-49df-a70e-b886cfb9d71f&page=15) · [↑ All the notices](#todos)
+
+---
+
+<a id="a26"></a>
+
+### 26 · 12 April 1913 · All in clear except the kiss
+
+**El Gran Bufón**, Madrid, no. 16, p. 13 (critical humour, no party)  
+*Signed: Julián · Love message · Key: just backwards · 66 words*
+
+<details><summary><b>As printed</b></summary>
+
+> ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y et ad nu oesb tu Julián.
+
+</details>
+
+**What it says**
+
+> Enna. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa a ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y te da un beso tu Julián.
+
+**In English**
+
+> *Enna. I think you will be pleased with the way I am going about it, seeing you every day without anyone noticing. My life, how I long for this to be over. I love you more and more; the harder circumstances become, the more I adore you: is it the same for you? It is, isn't it? Trust always in this great affection, and a kiss from your Julián.*
+
+It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 April 1913), p. 15. “Oesb” is not exactly *beso* (kiss) backwards, which would be “oseb”: the two middle letters are swapped.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5bf2d5ba-5a87-4e81-9f3b-534333fb9597&page=13) · [↑ All the notices](#todos)
+
+---
 
 <a id="a27"></a>
 
-#### 27 · A letter in instalments to Micape: jealousy, complaints and an embrace
+### 27 · 21 August 1913 · A letter in instalments to Micape: jealousy, complaints and an embrace
 
-*21 August 1913* · *El Liberal*, p. 6 · signed C. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: C. · Love message · Key: 12345 · 193 words*
 
-<details><summary>Text as printed</summary>
+<details><summary><b>As printed</b></summary>
 
 > Adorada Micape: Siento muchísimo sufrimientos tuyos; 2nf2rm2d1d m31 tú tienes medios c5r1rl1, como 1gr1v1rl1; p2rd4n1m2 4f2ns1 4r4(?) amargado amor propio escuchando conversación quien dices (sigue)
 >
@@ -616,6 +928,8 @@ A man who signs “C.” writes “Micape” long letters in *El Liberal*, split
 
 </details>
 
+**What it says**
+
 > Adorada Micape: Siento muchísimo sufrimientos tuyos; enfermedad mía tú tienes medios curarla, como agravarla; perdóname ofensa [...] amargado amor propio escuchando conversación quien dices (sigue)
 >
 > que poníais todos medios vosotros conseguirlo diciéndome manera hablarle tú conversaciones, no ha sido, por no querer él, oyendo todo esto yo queriéndote como a (sigue)
@@ -632,7 +946,7 @@ A man who signs “C.” writes “Micape” long letters in *El Liberal*, split
 >
 > no me escribes todas ds tú como párrafo ante último carta lunes, terminándolas con un fuerte abrazo como el que te envía tuyo C.
 
-**In English:**
+**In English**
 
 > *Adored Micape: I am very sorry for your sufferings; my illness, you have the means to cure it, as to make it worse; forgive me offence [...] embittered pride on hearing conversation the one you say (continued)*
 >
@@ -652,13 +966,18 @@ A man who signs “C.” writes “Micape” long letters in *El Liberal*, split
 
 Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter.
 
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a28"></a>
 
-#### 28 · Another letter to Micape: he fears she wants to break it off
+### 28 · 3 September 1913 · Another letter to Micape: he fears she wants to break it off
 
-*3 September 1913* · *El Liberal*, p. 6 · signed C. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=27db5677-3acb-4fa0-adab-a4741ece3903&page=6)
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Signed: C. · Love message · Key: 12345 · 167 words*
 
-<details><summary>Text as printed</summary>
+<details><summary><b>As printed</b></summary>
 
 > Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue)
 >
@@ -676,6 +995,8 @@ Eight notices one after another in the same column, all but the last ending in �
 
 </details>
 
+**What it says**
+
 > Adorada Micape: Veinticinco veintisiete, recibidas; alegría grande saber de ti; desorientado completamente cartas tuyas, mucho más estando imposibilitado poder escribir libertad. Estación Madrid carta (sigue)
 >
 > llegada tuya; deseos grandísimos desahogar tanto sufrimiento, desde que hiciste último viaje, a pesar de tus manifestaciones contrarias, acentúas más deseos rompimiento, queriendo hacerle inevitable (sigue).
@@ -690,7 +1011,7 @@ Eight notices one after another in the same column, all but the last ending in �
 >
 > algo desagradable, que tú eres primera debes evitar, esperando llegada resolución tuya, sabes siempre te adora, envía abrazo, tuyo C.
 
-**In English:**
+**In English**
 
 > *Adored Micape: Twenty-fifth twenty-seventh, received; great joy to hear from you; completely bewildered by your letters, much more being unable to write freely. Station Madrid letter (continued)*
 >
@@ -708,119 +1029,33 @@ Eight notices one after another in the same column, all but the last ending in �
 
 Seven notices one after another. He puts into numbers only the sentence that hurts most: that he is old, and that she is young and well placed. There are more instalments to Micape written entirely in clear, on [27 July](https://hemerotecadigital.bne.es/hd/es/viewer?id=212316e7-4a07-4beb-87ce-91bc8d7b9475&page=6) and [4 September](https://hemerotecadigital.bne.es/hd/es/viewer?id=be128d0a-f744-4656-aeab-8d3e5ec3b77c&page=6) 1913.
 
-[↑ All the notices](#todos)
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=27db5677-3acb-4fa0-adab-a4741ece3903&page=6) · [↑ All the notices](#todos)
 
-<a id="sueltos"></a>
-
-### Single notices
-
-<a id="a1"></a>
-
-#### 1 · Takes leave of someone who seems indifferent
-
-*10 January 1908* · *El Liberal*, p. 4 · signed F. F. · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4)
-
-```text
-Noisap noc oreiuq et anep al
-atam em oev et on odnauc
-y it nis oviv on aicnerefidni
-ut ed aedi al anoicroporp sal
-em sanep sacinu sim y ortal-
-odi et euqrop oñirac ed ocop
-otarapa led orapes em. F. F.
-```
-
-> Me separo del aparato; poco de cariño porque te idolatro y mis únicas penas me las proporciona la idea de tu indiferencia; no vivo sin ti y cuando no te veo me mata la pena; te quiero con pasión. F. F.
->
-> *I am leaving the apparatus; little affection, because I idolise you and my only sorrows come from the thought of your indifference; I cannot live without you, and when I do not see you grief kills me; I love you passionately. F. F.*
-
-It is not clear what “aparato” (apparatus) means here; it could be the telephone.
-
-<a id="a2"></a>
-
-#### 2 · A declaration of love (only a fragment is known)
-
-*21 March 1908* · *ABC*, p. 6 · unsigned
-
-> [...] te quiero con toda mi alma y necesito todito lo que [...]
->
-> *[...] I love you with all my soul and I need every bit of what [...]*
-
-**We have not seen it.** The page can only be consulted on the computers inside the library. This fragment comes from the search engine's snippet, which shows it written backwards.
-
-<a id="a25"></a>
-
-#### 25 · Pepillo complains to Pura
-
-*22 February 1913* · *El Gran Bufón*, no. 10, p. 15 · signed Pepillo · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a378861e-c56c-49df-a70e-b886cfb9d71f&page=15)
-
-```text
-PURA. Encanto de tu 0202. Si 90 m2
-q33832718 c4m4 y4 h17316 c4818 q52 m2
-g5891820. No te olvida tu Pepillo.
-```
-
-> Pura. Encanto de tu nene. Si [?tú] me quisieras como yo, harías cosas que me gustasen. No te olvida tu Pepillo.
->
-> *Pura. Delight of your little boy. If [?you] loved me as I love you, you would do things that pleased me. Your Pepillo does not forget you.*
-
-Three numbers do not fit the key and we take them as misprints: 90 (it should be 95, *tú*), the first 3 of q33832718 (it should be 5) and the final 6 of h17316 (it should be 8).
-
-<a id="a26"></a>
-
-#### 26 · All in clear except the kiss
-
-*12 April 1913* · *El Gran Bufón*, no. 16, p. 13 · signed Julián · [see the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5bf2d5ba-5a87-4e81-9f3b-534333fb9597&page=13)
-
-<details><summary>Text as printed</summary>
-
-> ENNA. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa á ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y et ad nu oesb tu Julián.
-
-</details>
-
-> Enna. Creo estarás contenta mi manera de proceder, viéndote todos los días sin que nadie se dé cuenta. Mi vida, qué ganas tengo de que se acabe esto. Cada vez te quiero más; cuanto más difícil se ponen las circunstancias, más te adoro: ¿te pasa a ti lo mismo? ¿verdad que sí? Confía siempre en el cariño tan grande y te da un beso tu Julián.
-
-**In English:**
-
-> *Enna. I think you will be pleased with the way I am going about it, seeing you every day without anyone noticing. My life, how I long for this to be over. I love you more and more; the harder circumstances become, the more I adore you: is it the same for you? It is, isn't it? Trust always in this great affection, and a kiss from your Julián.*
-
-It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/hd/es/viewer?id=2f205530-5b26-4d36-b2d0-c37167660e68&page=15) (19 April 1913), p. 15. “Oesb” is not exactly *beso* (kiss) backwards, which would be “oseb”: the two middle letters are swapped.
-
-**One we do not count.** The same issue of *El Gran Bufón* that carries Pepillo (22 February 1913, p. 15) says: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» (I am capable of not coming back if I were sure of 38910.) The 38910 **remains unread**: with Pepillo's key it would give “istan”, which means nothing. We were not the only ones. Two weeks later ([no. 12](https://hemerotecadigital.bne.es/hd/es/viewer?id=76543223-cf6d-4f8f-a183-d7a962ad51c1&page=11), 8 March, p. 11) came a reply in the same paper: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» (I could not understand your notice of 22 February. Nor could anyone! Waiting for you… sitting down, your Oreille.) *Nez* and *oreille* are French for “nose” and “ear”.
-
-[↑ All the notices](#todos)
-
-<a id="otros"></a>
-
-## Other messages
-
-**There is no notice in this group**, only a news item showing that they existed.
-
-On 21 August 1896 [*La Correspondencia de España*](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb0d3c09-3889-49fc-a4a4-b981e34e790c&page=3) (p. 3) told how some Madrid swindlers kept in touch with their accomplices, prisoners in England: they placed in Madrid newspapers “notices agreed between them”, and were answered with others in *The Times*. Another ring used lottery numbers that really stood for people's names. [*El Nacional*](https://hemerotecadigital.bne.es/hd/es/viewer?id=14d746d8-6377-4cd7-9874-66fbc1f33f87&page=3) carried the same news that day. We have not located the notices.
+---
 
 <a id="periodicos"></a>
 
 ## The newspapers and their politics
 
-There are no portraits of the writers and nothing is known about them. We do know which newspapers they used. “Left” and “right” are meant here **for the time**: in 1908 Spain was a monarchy in which conservatives and liberals took turns in government. To ask for a republic, even moderately, was to be on the left.
+There are no portraits of the writers and nothing is known about them. We do know which newspapers they used. “Left” and “right” are meant here **for the time**: in 1908 Spain was a monarchy in which conservatives and liberals took turns in government. To ask for a republic, even moderately, was to be on the left. They follow the order in which they appear on this page.
 
 | Newspaper | Notices | Years published | Line at that time | In a word |
 |:---:|:---:|:---:|:---|:---:|
-| *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
-| *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
-| *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
-
-**El Liberal.** It first appeared on 31 May 1879, founded by journalists who left *El Imparcial*. The Spanish national library (BNE) describes it as moderate republican, read above all by the working classes, and says that it introduced classified notices to Spain and made them take root. That helps to explain why almost all the notices in cipher are there. From 1906 it belonged to the Sociedad Editorial de España, the so-called “Trust”, chaired by Miguel Moya. From 1907 its editor was Alfredo Vicenti. It opposed Maura and looked kindly on the Liberal Party of Moret and Canalejas. It was sold to the Busquets brothers in 1923 and ceased in March 1939, when it was seized. [Source: BNE record](https://hemerotecadigital.bne.es/hd/es/card?sid=ffc97910-eb5d-4002-a605-568b9a18499f).
-
-**El Gran Bufón.** An illustrated humour weekly with a modernist air. It lasted 19 issues, from 22 December 1912 to 3 May 1913. It was founded, edited and published by the cartoonist Ricardo Marín, who went into exile in Mexico after the war. It attacked the conservative Maura as well as the liberal Romanones, the bureaucracy and the bourgeoisie. The BNE thinks it was probably closed by order of the ministry. We have not found that it declared itself for any party. [Source: BNE record](https://hemerotecadigital.bne.es/hd/es/card?sid=1f6970e3-8448-49b7-9377-c6b64160ecb5).
-
-**ABC.** Founded by Torcuato Luca de Tena in 1903 and a daily since 1905. The BNE calls it “monárquico-conservador” (monarchist and conservative). In 1908, the year of our notice, it was therefore the right-wing daily of this list. The record of *ABC* itself has no profile; the description is in that of its sister magazine. Sources: [record of *Blanco y Negro*](https://hemerotecadigital.bne.es/hd/es/issn/0006-4572) and [record of *ABC*](https://hemerotecadigital.bne.es/hd/es/issn/1136-0143), at the BNE; the date of 1905, in [Biografías y Vidas](https://www.biografiasyvidas.com/biografia/l/luca_de_tena_torcuato.htm).
+| *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
+| *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
+| *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
 
 **La Correspondencia de España.** The great news daily of the nineteenth century, founded by Manuel María de Santa Ana. It prided itself on belonging to no party; the BNE speaks of “monarchist neutrality”. In 1896 its editor was Andrés Mellado. It disappeared in 1925. [Source: BNE record](https://hemerotecadigital.bne.es/hd/es/issn/1137-1188).
 
 **El Nacional.** According to its BNE record it was published from 1894 to 1934. The [record](https://hemerotecadigital.bne.es/hd/es/issn/2387-0583) says nothing about its politics, and two searches turned up no other source. We prefer to leave it unclassified.
+
+**El Liberal.** It first appeared on 31 May 1879, founded by journalists who left *El Imparcial*. The Spanish national library (BNE) describes it as moderate republican, read above all by the working classes, and says that it introduced classified notices to Spain and made them take root. That helps to explain why almost all the notices in cipher are there. From 1906 it belonged to the Sociedad Editorial de España, the so-called “Trust”, chaired by Miguel Moya. From 1907 its editor was Alfredo Vicenti. It opposed Maura and looked kindly on the Liberal Party of Moret and Canalejas. It was sold to the Busquets brothers in 1923 and ceased in March 1939, when it was seized. [Source: BNE record](https://hemerotecadigital.bne.es/hd/es/card?sid=ffc97910-eb5d-4002-a605-568b9a18499f).
+
+**ABC.** Founded by Torcuato Luca de Tena in 1903 and a daily since 1905. The BNE calls it “monárquico-conservador” (monarchist and conservative). In 1908, the year of our notice, it was therefore the right-wing daily of this list. The record of *ABC* itself has no profile; the description is in that of its sister magazine. Sources: [record of *Blanco y Negro*](https://hemerotecadigital.bne.es/hd/es/issn/0006-4572) and [record of *ABC*](https://hemerotecadigital.bne.es/hd/es/issn/1136-0143), at the BNE; the date of 1905, in [Biografías y Vidas](https://www.biografiasyvidas.com/biografia/l/luca_de_tena_torcuato.htm).
+
+**El Gran Bufón.** An illustrated humour weekly with a modernist air. It lasted 19 issues, from 22 December 1912 to 3 May 1913. It was founded, edited and published by the cartoonist Ricardo Marín, who went into exile in Mexico after the war. It attacked the conservative Maura as well as the liberal Romanones, the bureaucracy and the bourgeoisie. The BNE thinks it was probably closed by order of the ministry. We have not found that it declared itself for any party. [Source: BNE record](https://hemerotecadigital.bne.es/hd/es/card?sid=1f6970e3-8448-49b7-9377-c6b64160ecb5).
 
 <a id="limites"></a>
 
