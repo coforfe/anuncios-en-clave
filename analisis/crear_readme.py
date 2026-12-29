@@ -121,11 +121,11 @@ ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (19
 
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
-**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
 
 **El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
 
-1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno, y seguimos buscando.
+1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno: contamos [qué hemos mirado](#despues).
 2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
 3. **Después de la guerra.**
 
@@ -200,6 +200,30 @@ Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En l
 {ano("1908", "es")}
 {ano("1909", "es")}
 {ano("1913", "es")}
+<a id="despues"></a>
+
+## Después de 1913: qué hemos buscado hasta la guerra
+
+**No hemos encontrado ningún anuncio en clave entre 1914 y julio de 1936.** Hemos mirado 100 ejemplares de cinco diarios de Madrid, muy pocos para veintidós años. Interesaban sobre todo los meses anteriores a la guerra, por si alguien usaba los anuncios para pasar mensajes ocultos.
+
+| Periódico | Fechas | Ejemplares | Vistos en la imagen | Solo texto automático |
+|:---:|:---:|:---:|:---:|:---:|
+| *El Liberal* | 1914‑1935 | 66 | 36 | 30 |
+| *El Liberal* | Enero a julio de 1936 | 11 | 11 | 0 |
+| *La Voz* | Marzo y julio de 1936 | 14 | 2 | 12 |
+| *Ahora* | Julio de 1936 | 6 | 1 | 5 |
+| *La Libertad* | Marzo de 1936 | 2 | 0 | 2 |
+| *Heraldo de Madrid* | Marzo de 1936 | 1 | 1 | 0 |
+| **Total** | | **100** | **51** | **49** |
+
+**Cómo se ha mirado.** «En la imagen» quiere decir que ampliamos una parte de la página, casi siempre la de los mensajes personales, no el periódico entero. En los demás ejemplares solo se leyó, a veces en parte, el texto que saca la máquina, que tiene muchos errores: ahí el resultado está sin comprobar. En *El Liberal* de 1914 a 1935 buscamos además, con un programa, números dentro de palabras y palabras al revés. Lo probamos antes con dos páginas de 1908 y 1913 que sí tienen clave, y la reconoció en las dos.
+
+**Qué se ve.** La gente seguía mandándose mensajes por el periódico, pero en claro. En *El Liberal* de 1914 a 1918 van mezclados con los demás anuncios. Más tarde tienen un apartado propio, «Correspondencia»: el primero que hemos visto es del 23 de mayo de 1920, y sigue ahí el 18 de julio de 1936. En los años treinta parecen menos y más cortos. Es una impresión de pocos días, no un recuento.
+
+**Qué no se puede decir.** No hemos visto nada que pruebe mensajes de conspiración, pero tampoco podemos descartarlos. Una frase normal, pactada de antemano, no se distingue de un anuncio corriente. Puede haber claves en los días que no hemos mirado, o de un tipo que no supimos ver.
+
+[↑ Todos los anuncios](#todos)
+
 <a id="periodicos"></a>
 
 ## Los periódicos y su línea política
@@ -232,7 +256,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 - **Entero o casi.** {enteros} anuncios se leen enteros. En los demás hay algún hueco o alguna de las {dud} palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
-- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera. Se probaron pocas claves, todas sencillas.
+- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado](#despues)). Se probaron pocas claves, todas sencillas.
 - **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 
@@ -253,11 +277,11 @@ EN = f'''# Notices in cipher in the Spanish press before the Civil War (1908-191
 
 From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
-**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
 
 **The study, in three stages.** This page is the first; the other two are still to be done.
 
-1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936, and we are still looking.
+1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936: see [what we have searched](#despues).
 2. **During the war**, from 18 July 1936 to 1 April 1939: the press and, in a separate chapter, military messages in cipher.
 3. **After the war.**
 
@@ -332,6 +356,30 @@ How to read the entries: in the copy, (?) marks what is hard to see or doubtful.
 {ano("1908", "en")}
 {ano("1909", "en")}
 {ano("1913", "en")}
+<a id="despues"></a>
+
+## After 1913: what we have searched up to the war
+
+**We have found no notice in cipher between 1914 and July 1936.** We have looked at 100 issues of five Madrid dailies, very few for twenty-two years. We were most interested in the months before the war, in case someone was using the notices to pass hidden messages.
+
+| Newspaper | Dates | Issues | Seen on the image | Automatic text only |
+|:---:|:---:|:---:|:---:|:---:|
+| *El Liberal* | 1914‑1935 | 66 | 36 | 30 |
+| *El Liberal* | January to July 1936 | 11 | 11 | 0 |
+| *La Voz* | March and July 1936 | 14 | 2 | 12 |
+| *Ahora* | July 1936 | 6 | 1 | 5 |
+| *La Libertad* | March 1936 | 2 | 0 | 2 |
+| *Heraldo de Madrid* | March 1936 | 1 | 1 | 0 |
+| **Total** | | **100** | **51** | **49** |
+
+**How we looked.** “On the image” means that we enlarged part of the page, almost always the part with the personal messages, not the whole newspaper. For the other issues we read only, and sometimes only in part, the text produced by the machine, which has many errors: there the result is unchecked. In *El Liberal* from 1914 to 1935 we also used a program to look for numbers inside words and words written backwards. We first tried it on two pages of 1908 and 1913 that do have notices in cipher, and it recognised them on both.
+
+**What can be seen.** People went on sending each other messages through the newspaper, but in clear. In *El Liberal* from 1914 to 1918 they are mixed in with the other notices. Later they have a section of their own, “Correspondencia” (correspondence): the first we have seen is of 23 May 1920, and it is still there on 18 July 1936. In the 1930s they seem fewer and shorter. That is an impression from a few days, not a count.
+
+**What cannot be said.** We have seen nothing that proves messages of conspiracy, but we cannot rule them out either. An ordinary sentence, agreed beforehand, looks just like any other notice. There may be notices in cipher on the days we have not looked at, or of a kind we failed to see.
+
+[↑ All the notices](#todos)
+
 <a id="periodicos"></a>
 
 ## The newspapers and their politics
@@ -364,7 +412,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 - **All or almost.** {enteros} notices are read in full. The others have some gap or one of the {dud} doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
-- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none. Few keys were tried, all of them simple.
+- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched](#despues)). Few keys were tried, all of them simple.
 - **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. There may be studies we do not know of.
 - **The keys were easy.** What is interesting here is not the key but the messages: what was hidden, and from whom.
 

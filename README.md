@@ -6,11 +6,11 @@
 
 From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
-**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
+**Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
 
 **The study, in three stages.** This page is the first; the other two are still to be done.
 
-1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936, and we are still looking.
+1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936: see [what we have searched](#despues).
 2. **During the war**, from 18 July 1936 to 1 April 1939: the press and, in a separate chapter, military messages in cipher.
 3. **After the war.**
 
@@ -1093,6 +1093,30 @@ Seven notices one after another. He puts into numbers only the sentence that hur
 
 ---
 
+<a id="despues"></a>
+
+## After 1913: what we have searched up to the war
+
+**We have found no notice in cipher between 1914 and July 1936.** We have looked at 100 issues of five Madrid dailies, very few for twenty-two years. We were most interested in the months before the war, in case someone was using the notices to pass hidden messages.
+
+| Newspaper | Dates | Issues | Seen on the image | Automatic text only |
+|:---:|:---:|:---:|:---:|:---:|
+| *El Liberal* | 1914‑1935 | 66 | 36 | 30 |
+| *El Liberal* | January to July 1936 | 11 | 11 | 0 |
+| *La Voz* | March and July 1936 | 14 | 2 | 12 |
+| *Ahora* | July 1936 | 6 | 1 | 5 |
+| *La Libertad* | March 1936 | 2 | 0 | 2 |
+| *Heraldo de Madrid* | March 1936 | 1 | 1 | 0 |
+| **Total** | | **100** | **51** | **49** |
+
+**How we looked.** “On the image” means that we enlarged part of the page, almost always the part with the personal messages, not the whole newspaper. For the other issues we read only, and sometimes only in part, the text produced by the machine, which has many errors: there the result is unchecked. In *El Liberal* from 1914 to 1935 we also used a program to look for numbers inside words and words written backwards. We first tried it on two pages of 1908 and 1913 that do have notices in cipher, and it recognised them on both.
+
+**What can be seen.** People went on sending each other messages through the newspaper, but in clear. In *El Liberal* from 1914 to 1918 they are mixed in with the other notices. Later they have a section of their own, “Correspondencia” (correspondence): the first we have seen is of 23 May 1920, and it is still there on 18 July 1936. In the 1930s they seem fewer and shorter. That is an impression from a few days, not a count.
+
+**What cannot be said.** We have seen nothing that proves messages of conspiracy, but we cannot rule them out either. An ordinary sentence, agreed beforehand, looks just like any other notice. There may be notices in cipher on the days we have not looked at, or of a kind we failed to see.
+
+[↑ All the notices](#todos)
+
 <a id="periodicos"></a>
 
 ## The newspapers and their politics
@@ -1125,7 +1149,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 - **All or almost.** 14 notices are read in full. The others have some gap or one of the 13 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
-- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none. Few keys were tried, all of them simple.
+- **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched](#despues)). Few keys were tried, all of them simple.
 - **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. There may be studies we do not know of.
 - **The keys were easy.** What is interesting here is not the key but the messages: what was hidden, and from whom.
 

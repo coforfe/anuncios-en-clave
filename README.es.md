@@ -6,11 +6,11 @@
 
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
-**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
+**Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
 
 **El estudio, en tres etapas.** Esta página es la primera; las otras dos están por hacer.
 
-1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno, y seguimos buscando.
+1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno: contamos [qué hemos mirado](#despues).
 2. **Durante la guerra**, del 18 de julio de 1936 al 1 de abril de 1939: la prensa y, en un capítulo aparte, los mensajes militares en cifra.
 3. **Después de la guerra.**
 
@@ -1005,6 +1005,30 @@ Siete anuncios seguidos. Solo pone en números la frase que más le duele: que e
 
 ---
 
+<a id="despues"></a>
+
+## Después de 1913: qué hemos buscado hasta la guerra
+
+**No hemos encontrado ningún anuncio en clave entre 1914 y julio de 1936.** Hemos mirado 100 ejemplares de cinco diarios de Madrid, muy pocos para veintidós años. Interesaban sobre todo los meses anteriores a la guerra, por si alguien usaba los anuncios para pasar mensajes ocultos.
+
+| Periódico | Fechas | Ejemplares | Vistos en la imagen | Solo texto automático |
+|:---:|:---:|:---:|:---:|:---:|
+| *El Liberal* | 1914‑1935 | 66 | 36 | 30 |
+| *El Liberal* | Enero a julio de 1936 | 11 | 11 | 0 |
+| *La Voz* | Marzo y julio de 1936 | 14 | 2 | 12 |
+| *Ahora* | Julio de 1936 | 6 | 1 | 5 |
+| *La Libertad* | Marzo de 1936 | 2 | 0 | 2 |
+| *Heraldo de Madrid* | Marzo de 1936 | 1 | 1 | 0 |
+| **Total** | | **100** | **51** | **49** |
+
+**Cómo se ha mirado.** «En la imagen» quiere decir que ampliamos una parte de la página, casi siempre la de los mensajes personales, no el periódico entero. En los demás ejemplares solo se leyó, a veces en parte, el texto que saca la máquina, que tiene muchos errores: ahí el resultado está sin comprobar. En *El Liberal* de 1914 a 1935 buscamos además, con un programa, números dentro de palabras y palabras al revés. Lo probamos antes con dos páginas de 1908 y 1913 que sí tienen clave, y la reconoció en las dos.
+
+**Qué se ve.** La gente seguía mandándose mensajes por el periódico, pero en claro. En *El Liberal* de 1914 a 1918 van mezclados con los demás anuncios. Más tarde tienen un apartado propio, «Correspondencia»: el primero que hemos visto es del 23 de mayo de 1920, y sigue ahí el 18 de julio de 1936. En los años treinta parecen menos y más cortos. Es una impresión de pocos días, no un recuento.
+
+**Qué no se puede decir.** No hemos visto nada que pruebe mensajes de conspiración, pero tampoco podemos descartarlos. Una frase normal, pactada de antemano, no se distingue de un anuncio corriente. Puede haber claves en los días que no hemos mirado, o de un tipo que no supimos ver.
+
+[↑ Todos los anuncios](#todos)
+
 <a id="periodicos"></a>
 
 ## Los periódicos y su línea política
@@ -1037,7 +1061,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 - **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 13 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
-- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera. Se probaron pocas claves, todas sencillas.
+- **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado](#despues)). Se probaron pocas claves, todas sencillas.
 - **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 
