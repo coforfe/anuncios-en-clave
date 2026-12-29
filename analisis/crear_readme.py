@@ -113,13 +113,13 @@ firmados = sum(bool(a["firma"]) for a in serie)
 lib = sum(a["periodico"] == "El Liberal" for a in A)
 assert (len(A), vistos, len(serie)) == (28, 27, 22)
 
-ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (1908-1913)
+ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (hasta julio de 1936)
 
 [English](README.md) · **Español**
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Todos son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites)
 
@@ -269,13 +269,13 @@ El texto se puede reutilizar con la licencia [CC BY 4.0](LICENSE-CC-BY-4.0.md), 
 Página hermana: [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas).
 '''
 
-EN = f'''# Notices in cipher in the Spanish press before the Civil War (1908-1913)
+EN = f'''# Notices in cipher in the Spanish press before the Civil War (up to July 1936)
 
 **English** · [Español](README.es.md)
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. We have searched up to July 1936, but all those found date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
 

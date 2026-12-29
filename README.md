@@ -1,10 +1,10 @@
-# Notices in cipher in the Spanish press before the Civil War (1908-1913)
+# Notices in cipher in the Spanish press before the Civil War (up to July 1936)
 
 **English** · [Español](README.es.md)
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. All of them date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. We have searched up to July 1936, but all those found date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites)
 

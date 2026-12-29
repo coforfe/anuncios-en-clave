@@ -10,7 +10,7 @@ Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Suggested credit:
 
-> Carlos Ortega, *Notices in cipher in the Spanish press before the Civil War (1908-1913)*, CC BY 4.0.
+> Carlos Ortega, *Notices in cipher in the Spanish press before the Civil War (up to July 1936)*, CC BY 4.0.
 
 ## Third-party material
 
