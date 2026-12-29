@@ -4,6 +4,50 @@ Los anuncios copiados signo a signo de la página, con su lectura. Archivo gener
 
 **Signos.** En la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación y las mayúsculas de la lectura son nuestras.
 
+## 29. 1907-06-06, *Nuevo Mundo*, p. 27
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd6cebce-3405-45e4-842b-becdbc812c35&page=27) · Clave: alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…) · Firma: C.
+
+```text
+Zoushqz qnvuxqyou zo gzyuh vufq, ñqdqvz qsezo
+ieuhqunvlfu con llvzoz(?) duruñunxqz vuñq zoñz
+unzñlhzvz.—C.
+```
+
+**Lectura.** Alegría indecible al saber de ti, mi vida, igual queriéndote con toda la vehemencia de mi alma enamorada. C.
+
+Leído como errata o con otra grafía: `llvzoz` → «toda la».
+
+Va justo debajo de una carta de Radamés. Todo está en clave menos «con» y la firma. «De ti», «mi vida» y «de mi» van escritos juntos. Donde copiamos «llvzoz» la clave daría «oodala»; si la primera letra es una «f», da «toda la», que es lo que pide la frase. En la página no se distingue bien. Escribe en femenino («enamorada»).
+
+## 30. 1907-07-04, *Nuevo Mundo*, p. 27
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · Clave: alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…) · Firma: C.
+
+```text
+Oqflñql(?) no, deuodzg á untzvzhfu, nunca dí, ni
+daré motivo, causándome gran disgusto. Hun-
+zxqvz xzoñz en. C.
+```
+
+**Lectura.** [...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
+
+Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra daría «litomio», que no dice nada, y queda sin leer. En la página la coma va después de «no». Lo demás va en claro.
+
+## 31. 1908-01-09, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&page=30) · Clave: sin descubrir · Firma: C.
+
+```text
+Ermnñ arsizi foimr biproz dujra rsrmn iarllo,
+rñdzj pndll ñnllz ipjiz llimi conseguiremos.
+Siempre—C.
+```
+
+**Lectura.** [... 12] conseguiremos. Siempre. C.
+
+No lo abren la clave de C. de 1907, la de Radamés ni las claves sencillas que probamos con un programa. Quizá C. cambió de clave. Queda abierto.
+
 ## 1. 1908-01-10, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7e788643-6ad5-4916-9f6f-101296755e71&page=4) · Clave: solo al revés · Firma: F. F.
@@ -22,6 +66,69 @@ otarapa led orapes em. F. F.
 
 El sentido de «aparato» no está claro: podría ser el teléfono.
 
+## 32. 1908-01-23, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30) · Clave: sin descubrir · Sin firma
+
+```text
+Rñpnr oadsi orpru jrerg izaü(?) zqdñn izifo nozdñ
+dydñl ldzrd zirñs orñnd llmra jpion xdtuc.
+```
+
+**Lectura.** [... 15]
+
+Quince grupos de cinco letras, uno de ellos de cuatro, sin firma. No sale con ninguna de las claves de esta página ni con las sencillas que probamos. La última letra de «izaü» puede ser ü o ñ.
+
+## 33. 1908-01-23, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora á nada comparable. Voy siempre tranvía pensando lo que también estará pasando por tí y ñoyuxukuolqa. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto jociño, zui, roulquyulya. Te quiere con idolatría, con toda su alma tu—Radamés.
+```
+
+**Lectura.** Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora a nada comparable. Voy siempre tranvía pensando lo que también estará pasando por ti y recibimiento. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto: llegaré, día veinticinco. Te quiere con idolatría, con toda su alma tu Radamés.
+
+Es la primera carta de Radamés que tiene palabras en clave. Escribe como en un telegrama: «ir paseo», «voy siempre tranvía».
+
+## 34. 1908-01-30, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ce464f52-b450-4285-a77e-62c0c04572f8&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas ésto, estaré loquísimo porque me habrás mandado ya tantos mupaqalop aunque muy zoxuhuqap. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo—Radamés.
+```
+
+**Lectura.** Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas esto, estaré loquísimo porque me habrás mandado ya tantos pisotones, aunque muy debilitos. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo, Radamés.
+
+En la página, «Me encanta lo que haces cuando» va en cursiva.
+
+## 35. 1908-02-27, *Nuevo Mundo*, p. 26
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1f7ace1-0746-4dcc-884d-be0a35672cd6&page=26) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Llego en este momento de la yiki, donde como sabrás he estado un día, y lo primero es salir á llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día en que no ví á mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosin que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, ó bien solamente pollihuqip; pues ¡me pondría tan contento! Tuyísimo—Radamés.
+```
+
+**Lectura.** Llego en este momento de la cama, donde como sabrás he estado un día, y lo primero es salir a llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día, en que no vi a mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosín que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, o bien solamente señalitas; pues ¡me pondría tan contento! Tuyísimo, Radamés.
+
+Pide «señalitas»: por las cartas siguientes, son señales que ella pone en sus propios anuncios. Es una deducción.
+
+## 36. 1908-03-19, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3a046d08-9a75-408e-8cf8-99ce9ea4a2ef&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una pollihuqi tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste qué jociño zui roulqupuogo? ¡Qué alegría te dará! pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo—Radamés.
+```
+
+**Lectura.** Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una señalita tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste que llegaré día veintisiete? ¡Qué alegría te dará!, pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo, Radamés.
+
+Leído como errata o con otra grafía: `roulqupuogo` → «veintisiete».
+
+«roulqupuogo» lleva una g donde la clave pide una q: con la g daría «veintisieke». Vista ampliada, la g está impresa así. La tomamos por errata.
+
 ## 2. 1908-03-21, *ABC*, p. 6
 
 Clave: solo al revés · Sin firma
@@ -29,6 +136,18 @@ Clave: solo al revés · Sin firma
 **Lectura.** [...] te quiero con toda mi alma y necesito todito lo que [...]
 
 **No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés.
+
+## 37. 1908-04-30, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f0ec597a-a0d7-4e00-88c2-b678ca9e42d0&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Decididamente iré saludarte día que por telegrama sabrás. Poñi, zui puoqo. Cuenta conque iré paseo desde casa B., donde iré á las zui yeiqña. Si es así ó hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme á tu lado por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo—Radamés.
+```
+
+**Lectura.** Decididamente iré saludarte día que por telegrama sabrás. Será día siete. Cuenta con que iré paseo desde casa B., donde iré a las… día cuatro. Si es así o hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme a tu lado, por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo, Radamés.
+
+Aquí dice él mismo «aplica clave igual como te advertí». «A las… día cuatro» es así en la página: quizá falta la hora. La carta sigue al pie de la columna de al lado, donde va la firma.
 
 ## 3. 1908-05-16, *El Liberal*, p. 6
 
@@ -86,6 +205,18 @@ Leído como errata o con otra grafía: `q14r4s` → «quieres».
 
 La hoja está muy mal conservada.
 
+## 38. 1908-05-28, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ca77de5f-d27e-4676-8aa5-2d425e0430ac&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Dudo si ir casa B dos horas antes que á la tuya ó desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner pollihuqip un melqa después del kiñui de la buñki imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?
+```
+
+**Lectura.** Dudo si ir casa B dos horas antes que a la tuya o desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría, porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente, como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner señalitas: un punto después del María de la firma, imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?
+
+«Punto», «María» y «firma» son del trozo que apartamos y salieron con la clave ya cerrada. Le pide que ponga en la firma de sus anuncios un punto después de «María», como señal. Que «la general» sea la sección general de anuncios es una deducción. No se intenta saber quién es María.
+
 ## 6. 1908-06-01, *El Liberal*, p. 6
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=c183777e-8e72-4816-8d84-bb0a6668dcf2&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Firma: H. de S.
@@ -135,6 +266,18 @@ Salí para ponerte esto.
 
 Las dos palabras dudosas parecen impresas «otreuf» y «s3n4».
 
+## 39. 1908-07-02, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=471b4b5f-1dd6-43fc-adfa-6b1ddd34c2d7&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de tí y aun á la mitad de lo que estaré y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar á tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar que serán de kopop yeiqña, cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mi quieras y necesites. Tuyísimo—Radamés.
+```
+
+**Lectura.** No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de ti y aun a la mitad de lo que estaré, y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar a tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar, que serán de meses cuatro: cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mí quieras y necesites. Tuyísimo, Radamés.
+
+«De meses cuatro» va así, en ese orden.
+
 ## 9. 1908-07-18, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Sin firma
@@ -160,6 +303,18 @@ Leído como errata o con otra grafía: `1n5d5` → «nada»; `f3g1r4t4` → «fi
 
 La «p.» que está «caída» podría ser una persiana, pero es solo una idea. «2.ª», «3.ª» y «segunda» vuelven a salir en otros anuncios y no sabemos qué cuentan.
 
+## 40. 1908-07-30, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=86220e7e-cd6d-474a-8763-8c6617754938&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Imposible comprendas lo que pasa por mí cuando veo pollihuqip. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas cuando esperaba contestación á mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior ¿qué he de decirte? Creo sea ñoyhika del pokiliñua, ¿no opina igual? Todo tuyísimo—Radamés.
+```
+
+**Lectura.** Imposible comprendas lo que pasa por mí cuando veo señalitas. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas, cuando esperaba contestación a mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior, ¿qué he de decirte? Creo sea reclamo del semanario, ¿no opina igual? Todo tuyísimo, Radamés.
+
+«Reclamo» y «semanario» son del trozo que apartamos y salieron con la clave ya cerrada. «Reclamo» es aquí un anuncio de propaganda: es una deducción.
+
 ## 10. 1908-08-08, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=15130aa6-4f1e-44dc-9d12-c95a633ddd10&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Sin firma
@@ -183,6 +338,16 @@ c2m4r nis, ll4g14 c15nt2 ne.
 ```
 
 **Lectura.** En cuanto llegué, sin comer, me metí en cama; solo me levanto por verte y poner esto; estoy malo y muy triste; he empezado hoy a tomar un medicamento, pero lo creo inútil, mi enfermedad es más moral que física; si puedes, domingo [?ves] S; necesito verte muy a menudo, oír de tus labios que me quieras como antes; no quiero que pasen otros 3 días viéndote solo de lejos; estoy desesperado; qué noche me espera; te adoro con delirio.
+
+## 41. 1908-08-20, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e4e8040b-659a-4b52-b5aa-80a5674a951a&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente á cambio de pollihuqip que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero, te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo—Radamés.
+```
+
+**Lectura.** Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente a cambio de señalitas, que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo, Radamés.
 
 ## 11. 1908-08-24, *El Liberal*, p. 4
 
@@ -209,6 +374,16 @@ q14 3nd1d5bl4 se.
 **Lectura.** Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.
 
 Leído como errata o con otra grafía: `5m3` → «mi»; `1nst5nt4` → «instante».
+
+## 42. 1908-08-27, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6529eb61-08bc-4fd5-b2c2-60126ef65b46&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora que he sabido opqixip kihi. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance é importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu—Radamés.
+```
+
+**Lectura.** Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora, que he sabido estabas mala. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance e importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar, y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu Radamés.
 
 ## 12. 1908-09-02, *El Liberal*, p. 4
 
@@ -412,6 +587,20 @@ Leído como errata o con otra grafía: `r4c2j4r4` → «recogeré».
 
 Aquí solo va en clave lo comprometido: la hora, el lugar y el modo de tirar la carta. Suponemos que la arena era para que pesara.
 
+## 43. 1909-02-04, *Nuevo Mundo*, p. 36
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=dcf1abb9-75b3-4236-af34-ce4392fc8eb0&page=36) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Te escribo(?) ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos du encontrarme. ¿Qué sería si verdaderamente comprendieras lo que lilzul kukapul te quiere, la felicidad que en tí tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la yixoyuqi, qañyuzi. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu—Radamés.
+```
+
+**Lectura.** Te escribo ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos de encontrarme. ¿Qué sería si verdaderamente comprendieras lo que Nandín mimosín te quiere, la felicidad que en ti tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la cabecita torcida. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu Radamés.
+
+Leído como errata o con otra grafía: `du` → «de».
+
+«Nandín» parece un apodo; no se intenta saber de quién. «Mimosín» lo usa él en claro el 27 de febrero de 1908 («lo mimosin que soy»). Donde leemos «escribo» la r parece una l en la página, y «du» está impreso así.
+
 ## 23. 1909-07-25, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=25757d1b-b206-4517-a5f9-a047384b0ecf&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Sin firma
@@ -453,6 +642,20 @@ t5rd4 reya.
 **Lectura.** Aún no está en mi poder por no haber llegado L. C.; espero será hoy; hasta en esto desgracia; pues deseo con loca impaciencia. Ayer tarde me dio un ataque al corazón, me ahogaba por instantes, y hasta ponerte esto, 6 tarde, no estoy bien, aunque mejor. No me olvides ni un momento; mira que te adoro con el más delirante cariño.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
+
+## 44. 1909-12-09, *Nuevo Mundo*, p. 38
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+En el abatimiento que tengo por razón que sabes, al encontrarme pollihuquip cuando y donde menos podía esperarlas me dió verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar á estar junto á tí, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes boydi. Será casi seguro zuov. Tuyísimo—Radamés.
+```
+
+**Lectura.** En el abatimiento que tengo por razón que sabes, al encontrarme señalitas cuando y donde menos podía esperarlas me dio verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar a estar junto a ti, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes fecha. Será casi seguro diez. Tuyísimo, Radamés.
+
+Leído como errata o con otra grafía: `pollihuquip` → «señalitas».
+
+«pollihuquip» lleva una u de más: la clave da «señalitias». Es la última carta de Radamés con clave que hemos visto.
 
 ## 25. 1913-02-22, *El Gran Bufón*, n.º 10, p. 15
 

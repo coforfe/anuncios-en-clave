@@ -13,11 +13,14 @@ F_ABC, F_BYN = BNE + "issn/1136-0143", BNE + "issn/0006-4572"
 F_COR, F_NAC = BNE + "issn/1137-1188", BNE + "issn/2387-0583"
 N_COR, N_NAC = V.format("fb0d3c09-3889-49fc-a4a4-b981e34e790c", 3), V.format("14d746d8-6377-4cd7-9874-66fbc1f33f87", 3)
 N_NEZ = V.format("76543223-cf6d-4f8f-a183-d7a962ad51c1", 11)
+F_NM = BNE + "card?sid=570e5b95-6263-465a-ad29-59002db00b3b"
 MES = {"es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(),
        "en": "January February March April May June July August September October November December".split()}
 CORTA = {"es": "ene feb mar abr may jun jul ago sep oct nov dic".split(), "en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()}
-CLAVE = {"es": {"B": "54321 y revés", "A": "12345", "A+": "12345 y 7890", "reves": "Solo al revés"},
-         "en": {"B": "54321, backwards", "A": "12345", "A+": "12345 and 7890", "reves": "Just backwards"}}
+CLAVE = {"es": {"B": "54321 y revés", "A": "12345", "A+": "12345 y 7890", "reves": "Solo al revés",
+                "radames": "Vocales y consonantes corridas", "invertido": "Alfabeto invertido", "desconocida": "Sin descubrir"},
+         "en": {"B": "54321, backwards", "A": "12345", "A+": "12345 and 7890", "reves": "Just backwards",
+                "radames": "Vowels and consonants shifted", "invertido": "Reversed alphabet", "desconocida": "Not found"}}
 
 def fecha(a, i, corta=False):
     d = datetime.date.fromisoformat(a["fecha"])
@@ -28,11 +31,20 @@ def fecha(a, i, corta=False):
 def estado(a, i):
     if not a["texto"]:
         return ("Un trozo", "A fragment")[i == "en"]
+    if a["sistema"] == "desconocida":
+        return ("Sin leer", "Unread")[i == "en"]
     mal = re.search(r"\[\?|\[\.\.\.", a["lectura"])
     return (("Casi entero", "Almost all") if mal else ("Entero", "All"))[i == "en"]
 
 def impreso(t):
     return re.sub(r"\s+/\s+", "\n", re.sub(r"<<|>>|[{}]", "", t).replace("~", "(?)"))
+
+def marcado(t):
+    """Copia con las palabras en clave en negrita (para las cartas casi en claro de Radamés)."""
+    out = []
+    for x in re.split(r"(<<.*?>>)", t, flags=re.S):
+        out.append(x[2:-2] if x.startswith("<<") else re.sub(r"([^\s,.;:?!¿¡]+)", r"**\1**", x))
+    return impreso("".join(out))
 
 def cita(t):
     return "> " + t.replace(" // ", "\n>\n> ")
@@ -42,8 +54,10 @@ def palabras(a):
     t = re.sub(r"~?-\s*/\s*", "", a["texto"])
     return len([p for p in re.sub(r"<<|>>|[{}~]|\s//?\s|—|\.\.\.|\(sigue\)\.?", " ", t).split() if re.search(r"\w", p)])
 
-LINEA = {"es": {"El Liberal": "republicano moderado, de izquierda", "ABC": "monárquico y conservador, de derecha", "El Gran Bufón": "humor crítico, sin partido"},
-         "en": {"El Liberal": "moderate republican, on the left", "ABC": "monarchist and conservative, on the right", "El Gran Bufón": "critical humour, no party"}}
+LINEA = {"es": {"El Liberal": "republicano moderado, de izquierda", "ABC": "monárquico y conservador, de derecha", "El Gran Bufón": "humor crítico, sin partido",
+                "Nuevo Mundo": "revista gráfica de actualidad, sin línea política conocida"},
+         "en": {"El Liberal": "moderate republican, on the left", "ABC": "monarchist and conservative, on the right", "El Gran Bufón": "critical humour, no party",
+                "Nuevo Mundo": "illustrated news weekly, no known political line"}}
 
 def imagen(a):
     """Recorte del anuncio, si está en docs/img/ (n.º y fecha: 01_1908-01-10.png o .jpg)."""
@@ -68,7 +82,7 @@ def ficha(a, i):
     firma = (f"Firma: {a['firma']}" if es else f"Signed: {a['firma']}") if a["firma"] else ("Sin firma" if es else "Unsigned")
     o = [f'<a id="a{a["n"]}"></a>', "", f"### {a['n']} · {d} · {a['asunto_'+i]}", "",
          f"**{a['periodico']}**, Madrid{num}, p. {a['pagina']} ({LINEA[i][a['periodico']]})  ",
-         f"*{firma} · {'Mensaje de amor' if es else 'Love message'} · {'Clave' if es else 'Key'}: {CLAVE[i][a['sistema']][0].lower() + CLAVE[i][a['sistema']][1:]}"
+         f"*{firma} · {(('Sin leer' if es else 'Unread') if a['sistema'] == 'desconocida' else ('Mensaje de amor' if es else 'Love message'))} · {'Clave' if es else 'Key'}: {CLAVE[i][a['sistema']][0].lower() + CLAVE[i][a['sistema']][1:]}"
          + (f" · {palabras(a)} {'palabras' if es else 'words'}" if a["texto"] else "") + "*", ""]
     v = V.format(a["id"], a["pagina"])
     if imagen(a):
@@ -76,9 +90,10 @@ def ficha(a, i):
         pie = (f"Foto: Biblioteca Nacional de España, {a['periodico']}, {d}, p. {a['pagina']}, CC BY 4.0; recortada." if es else
                f"Photo: Biblioteca Nacional de España, {a['periodico']}, {d}, p. {a['pagina']}, CC BY 4.0; cropped.")
         o += [f'<p align="center"><a href="{v.replace("&", "&amp;")}"><img src="{imagen(a)}" alt="{alt}"></a><br><sub>{pie}</sub></p>', ""]
-    largo = a["grupo"] == "micape" or a["modo"] == "palabra"      # casi todo en claro: la copia va plegada
+    largo = a["grupo"] in ("micape", "radames") or a["modo"] == "palabra"      # casi todo en claro: la copia va plegada
     if a["texto"] and largo:
-        o += [f"<details><summary><b>{'Cómo salió impreso' if es else 'As printed'}</b></summary>", "", cita(impreso(a["texto"])), "", "</details>", ""]
+        copia = marcado(a["texto"]) if a["grupo"] == "radames" else impreso(a["texto"])
+        o += [f"<details><summary><b>{'Cómo salió impreso' if es else 'As printed'}</b></summary>", "", cita(copia), "", "</details>", ""]
     elif a["texto"]:
         o += ["**Cómo salió impreso**" if es else "**As printed**", "", "```text", impreso(a["texto"]), "```", ""]
     o += ["**Qué dice**" if es else "**What it says**", ""]
@@ -111,7 +126,11 @@ dud = sum(len(re.findall(r"\[\?", a["lectura"])) for a in A)
 serie = [a for a in A if a["grupo"] == "serie"]
 firmados = sum(bool(a["firma"]) for a in serie)
 lib = sum(a["periodico"] == "El Liberal" for a in A)
-assert (len(A), vistos, len(serie)) == (28, 27, 22)
+nm = sum(a["periodico"] == "Nuevo Mundo" for a in A)
+sinleer = [a for a in A if a["sistema"] == "desconocida"]
+amor = len(A) - len(sinleer)
+rad = [a for a in A if a["grupo"] == "radames"]
+assert (len(A), vistos, len(serie), nm, len(sinleer), len(rad)) == (44, 43, 22, 16, 2, 12)
 
 ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (hasta julio de 1936)
 
@@ -119,7 +138,7 @@ ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (ha
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **{len(A)} anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: {amor} leídos y {len(sinleer)} sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
@@ -129,13 +148,13 @@ Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les que
 2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa, sin ningún mensaje cifrado por ahora. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
-> **Qué fiabilidad tienen.** Hemos mirado {vistos} de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
+> **Qué fiabilidad tienen.** Hemos mirado {vistos} de los {len(A)} anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
 <a id="clave"></a>
 
 ## Cómo están escritos
 
-Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. Hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**.
+Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. En *El Liberal* y *El Gran Bufón* hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**. En *Nuevo Mundo* se **cambia cada letra por otra**: corriendo el alfabeto o dándole la vuelta.
 
 | Clave | Cómo funciona | Ejemplo | Anuncios |
 |:---:|:---|:---:|:---:|
@@ -143,6 +162,9 @@ Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que
 | **Números 54321, y al revés** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Las palabras con números van hacia delante; las que no llevan números, al revés. Y el mensaje se lee empezando por el final. | `c2m2 erpmeis` → siempre como | 4 a 24 |
 | **Números 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Solo en algunas palabras; el resto va en claro. | `c1r3ñ4` → cariño | 27 y 28 |
 | **Números 12345 y 7890** | Como la anterior, y además 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
+| **Vocales y consonantes corridas** | Cada vocal se escribe con la que va dos puestos después (a → i, e → o, i → u, o → a, u → e). Cada consonante, con la que va tres puestos antes en b c d f g h j k l ll m n ñ p q r s t v x y z, donde la «ll» es una letra. Solo en algunas palabras. | `zui` → día | 33 a 44 |
+| **Alfabeto invertido** | a = z, b = y, c = x…, en un alfabeto de 25 letras sin k ni w. Casi todo el anuncio. | `zoñz` → alma | 29 y 30 |
+| **Sin descubrir** | Grupos de letras que no salen con ninguna de estas claves ni con otras sencillas que probamos. | — | 31 y 32 |
 
 ### Un ejemplo, paso a paso
 
@@ -156,11 +178,14 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 - **La «ch» era una sola letra.** Al dar la vuelta a «noche» sale `echón`, y a «dichosos», `sosochid`: la *ch* queda entera, como en el alfabeto de entonces. No siempre lo cumple: «echas» sale `sahce`.
 - **El 3 vale también por «y»**, y hay números que son números de verdad: «3 días», «8 1/2».
+- **También la «ll» era una letra.** En la clave de Radamés la «ñ» se escribe `ll` y la «ll» se escribe `j`: «señalitas» sale `pollihuqip` y «llegaré», `jociño`.
 - **Letras sueltas.** S es un lugar donde se veían: en el anuncio [21](#a21) le pide «que fueras hoy a S». C y H parecen otros lugares o casas; eso es una deducción. No sabemos qué son «2.ª», «3.ª», «primera» y «segunda».
 
 <a id="todos"></a>
 
 ## Todos los anuncios
+
+Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos y del 29 al 44, los de *Nuevo Mundo*, que vinieron después.
 
 {tabla("es")}
 
@@ -170,11 +195,15 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Por tipo de mensaje
 
-**Cartas de amor: los 28.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay dos historias que se siguen de un anuncio a otro:
+**Cartas de amor: {amor}.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cuatro historias que se siguen de un anuncio a otro:
 
 - **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo {firmados} de los 22 van firmados, y los {firmados}, por «H. de S.».
 - **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
+- **C., en *Nuevo Mundo*, 1907** ([29](#a29) y [30](#a30)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los dos van justo debajo de una carta de Radamés. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después.
+- **Radamés, en *Nuevo Mundo*, 1908-1909** ([33](#a33) a [44](#a44)). Son {len(rad)} cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909. Aquí van solo las {len(rad)} que tienen clave y hemos visto en la página.
 - **Los otros cuatro van sueltos:** [1](#a1), [2](#a2), [25](#a25) y [26](#a26).
+
+**Sin leer: {len(sinleer)}.** Uno de C. de 1908 ([31](#a31)), que solo termina en claro («conseguiremos. Siempre»), y quince grupos de letras sin firma ([32](#a32)).
 
 **Otros mensajes: ninguno.** Solo hay una [noticia de 1896](#otros) que prueba que existieron.
 
@@ -182,7 +211,7 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Uno a uno, del más antiguo al más reciente
 
-Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra. En las palabras de cada anuncio se cuenta también la firma.
+Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra. En las palabras de cada anuncio se cuenta también la firma. En las cartas de Radamés, que van casi en claro, las palabras en clave van en negrita.
 
 <a id="otros"></a>
 
@@ -197,6 +226,7 @@ Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En l
 
 ---
 
+{ano("1907", "es")}
 {ano("1908", "es")}
 {ano("1909", "es")}
 {ano("1913", "es")}
@@ -234,6 +264,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | Noticia de 1896 | 1859‑1925 | Informativa, monárquica, sin partido | Centro |
 | *El Nacional* | Noticia de 1896 | 1894‑1934 | No hemos encontrado fuente | Sin datos |
+| *Nuevo Mundo* | {nm} | 1895‑1933 | Revista gráfica de actualidad y entretenimiento; la ficha no le da línea política | Sin datos |
 | *El Liberal* | {lib} | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
 | *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
@@ -241,6 +272,8 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 **La Correspondencia de España.** Fue el gran diario de noticias del siglo XIX, fundado por Manuel María de Santa Ana. Presumía de no ser de ningún partido; la BNE habla de «neutralidad monárquica». En 1896 lo dirigía Andrés Mellado. Desapareció en 1925. [Fuente: ficha de la BNE]({F_COR}).
 
 **El Nacional.** Según su ficha en la BNE, salió de 1894 a 1934. La [ficha]({F_NAC}) no dice nada de su línea política y en dos búsquedas no hemos encontrado otra fuente. Preferimos dejarlo sin clasificar.
+
+**Nuevo Mundo.** Semanario ilustrado de Madrid, fundado en 1894 por José del Perojo. La BNE lo pone entre las revistas de información general: actualidad con fotografía, para entretener más que para instruir. Llegó a 266.000 ejemplares en 1909, con un reportaje sobre el Barranco del Lobo, y en 1913 lo compró *Mundo Gráfico*. Tenía una «Sección de anuncios telegráficos» que mezclaba comercios y mensajes personales, por orden alfabético. La ficha no le atribuye línea política y no hemos encontrado otra fuente que lo haga, así que lo dejamos sin clasificar. [Fuente: ficha de la BNE]({F_NM}).
 
 **El Liberal.** Salió el 31 de mayo de 1879, fundado por redactores que dejaron *El Imparcial*. La BNE lo describe como republicano moderado, leído sobre todo por las capas obreras, y dice que fue el que introdujo y afianzó en España los anuncios por palabras. Eso ayuda a entender por qué casi todos los anuncios en clave están ahí. Desde 1906 era de la Sociedad Editorial de España, el llamado «Trust», que presidía Miguel Moya. Desde 1907 lo dirigía Alfredo Vicenti. Hacía oposición a Maura y veía bien al Partido Liberal de Moret y Canalejas. Se vendió a los hermanos Busquets en 1923 y dejó de salir en marzo de 1939, incautado. [Fuente: ficha de la BNE]({F_LIB}).
 
@@ -252,12 +285,13 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los {vistos} anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.439 palabras impresas, 16 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Comprobado.** Los {vistos} anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 2.520 palabras impresas, 17 están sin leer y 23 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Las dos claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma»; la quinta queda sin leer. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
 - **Entero o casi.** {enteros} anuncios se leen enteros. En los demás hay algún hueco o alguna de las {dud} palabras dudosas, marcadas con [?].
-- **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
+- **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.
-- **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
+- **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Los de *Nuevo Mundo* solo los hemos buscado en Cyphersolver. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 
 ## De dónde salen
@@ -275,7 +309,7 @@ EN = f'''# Notices in cipher in the Spanish press before the Civil War (up to Ju
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **28 notices in cipher** we have found in the Spanish press before the Civil War. We have searched up to July 1936, but all those found date from 1908 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **{len(A)} notices in cipher** we have found in the Spanish press before the Civil War: {amor} read and {len(sinleer)} unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 
@@ -285,13 +319,13 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at {vistos} of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at {vistos} of the {len(A)} notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
 ## How they are written
 
-The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. There are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**.
+The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. In *El Liberal* and *El Gran Bufón* there are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**. In *Nuevo Mundo* **each letter is replaced by another**: by shifting the alphabet or turning it round.
 
 | Key | How it works | Example | Notices |
 |:---:|:---|:---:|:---:|
@@ -299,6 +333,9 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 54321, backwards** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Words with numbers run forwards; words without numbers run backwards. And the message is read starting from the end. | `c2m2 erpmeis` → siempre como | 4 to 24 |
 | **Numbers 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Only in some words; the rest is in clear. | `c1r3ñ4` → cariño | 27 and 28 |
 | **Numbers 12345 and 7890** | As above, plus 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
+| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 44 |
+| **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29 and 30 |
+| **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
 ### An example, step by step
 
@@ -312,11 +349,14 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 - **“Ch” was a single letter.** Turning *noche* round gives `echón`, and *dichosos* gives `sosochid`: the *ch* stays whole, as in the Spanish alphabet of the time. He does not always keep to it: *echas* comes out as `sahce`.
 - **3 also stands for “y”** (“and”), and some numbers are real numbers: “3 days”, “8 1/2”.
+- **“Ll” was a letter too.** In Radamés's key “ñ” is written `ll` and “ll” is written `j`: *señalitas* comes out as `pollihuqip` and *llegaré* as `jociño`.
 - **Single letters.** S is a place where they met: in notice [21](#a21) he asks her “to go to S today”. C and H seem to be other places or houses; that is a deduction. We do not know what “2nd”, “3rd”, “first” and “second” are.
 
 <a id="todos"></a>
 
 ## All the notices
+
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 44 are those in *Nuevo Mundo*, which came later.
 
 {tabla("en")}
 
@@ -326,11 +366,15 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: all 28.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Two stories run on from one notice to the next:
+**Love letters: {amor}.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only {firmados} of the 22 are signed, and all {firmados} by “H. de S.”.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
+- **C., in *Nuevo Mundo*, 1907** ([29](#a29) and [30](#a30)). Notices almost wholly in cipher, signed “C.” and written in the feminine. Both sit just below a letter from Radamés. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later.
+- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [44](#a44)). {len(rad)} letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the {len(rad)} that have words in cipher and that we have seen on the page.
 - **The other four stand alone:** [1](#a1), [2](#a2), [25](#a25) and [26](#a26).
+
+**Unread: {len(sinleer)}.** One from C. in 1908 ([31](#a31)), which only ends in clear (“conseguiremos. Siempre”, we shall manage it. Always), and fifteen unsigned groups of letters ([32](#a32)).
 
 **Other messages: none.** There is only a [news item of 1896](#otros) showing that they existed.
 
@@ -338,7 +382,7 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## One by one, from the oldest to the most recent
 
-How to read the entries: in the copy, (?) marks what is hard to see or doubtful. In the reading, [word] is supplied by us, [?word] is doubtful, [...] cannot be read and [... 3] means three unread words. The punctuation is ours. The word count of each notice includes the signature.
+How to read the entries: in the copy, (?) marks what is hard to see or doubtful. In the reading, [word] is supplied by us, [?word] is doubtful, [...] cannot be read and [... 3] means three unread words. The punctuation is ours. The word count of each notice includes the signature. In Radamés's letters, which are almost all in clear, the words in cipher are in bold.
 
 <a id="otros"></a>
 
@@ -353,6 +397,7 @@ How to read the entries: in the copy, (?) marks what is hard to see or doubtful.
 
 ---
 
+{ano("1907", "en")}
 {ano("1908", "en")}
 {ano("1909", "en")}
 {ano("1913", "en")}
@@ -390,6 +435,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
+| *Nuevo Mundo* | {nm} | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
 | *El Liberal* | {lib} | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
@@ -397,6 +443,8 @@ There are no portraits of the writers and nothing is known about them. We do kno
 **La Correspondencia de España.** The great news daily of the nineteenth century, founded by Manuel María de Santa Ana. It prided itself on belonging to no party; the BNE speaks of “monarchist neutrality”. In 1896 its editor was Andrés Mellado. It disappeared in 1925. [Source: BNE record]({F_COR}).
 
 **El Nacional.** According to its BNE record it was published from 1894 to 1934. The [record]({F_NAC}) says nothing about its politics, and two searches turned up no other source. We prefer to leave it unclassified.
+
+**Nuevo Mundo.** An illustrated Madrid weekly, founded in 1894 by José del Perojo. The BNE places it among general-interest magazines: current affairs with photographs, meant to entertain more than to instruct. It reached 266,000 copies in 1909, with a report on the Barranco del Lobo, and in 1913 it was bought by *Mundo Gráfico*. It had a “Sección de anuncios telegráficos” (telegraphic notices) mixing shops and personal messages in alphabetical order. The record gives it no political line and we have found no other source that does, so we leave it unclassified. [Source: BNE record]({F_NM}).
 
 **El Liberal.** It first appeared on 31 May 1879, founded by journalists who left *El Imparcial*. The Spanish national library (BNE) describes it as moderate republican, read above all by the working classes, and says that it introduced classified notices to Spain and made them take root. That helps to explain why almost all the notices in cipher are there. From 1906 it belonged to the Sociedad Editorial de España, the so-called “Trust”, chaired by Miguel Moya. From 1907 its editor was Alfredo Vicenti. It opposed Maura and looked kindly on the Liberal Party of Moret and Canalejas. It was sold to the Busquets brothers in 1923 and ceased in March 1939, when it was seized. [Source: BNE record]({F_LIB}).
 
@@ -408,12 +456,13 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The {vistos} notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 1,439 printed words, 16 are unread and 19 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **Checked.** The {vistos} notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,520 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
 - **All or almost.** {enteros} notices are read in full. The others have some gap or one of the {dud} doubtful words, marked with [?].
-- **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
+- **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
-- **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. There may be studies we do not know of.
+- **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. Those in *Nuevo Mundo* we have looked for only in Cyphersolver. There may be studies we do not know of.
 - **The keys were easy.** What is interesting here is not the key but the messages: what was hidden, and from whom.
 
 ## Where they come from

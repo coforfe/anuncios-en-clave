@@ -6,7 +6,9 @@ import csv, pathlib, re, sys, tomllib
 
 V = "https://hemerotecadigital.bne.es/hd/es/viewer?id={}&page={}"
 SISTEMA = {"B": "vocales 5=a 4=e 3=i 2=o 1=u, y al revés", "A": "vocales 1=a 2=e 3=i 4=o 5=u",
-           "A+": "vocales 1=a 2=e 3=i 4=o 5=u, y 7=r 8=s 9=t 0=n", "reves": "solo al revés"}
+           "A+": "vocales 1=a 2=e 3=i 4=o 5=u, y 7=r 8=s 9=t 0=n", "reves": "solo al revés",
+           "radames": "vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z)",
+           "invertido": "alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…)", "desconocida": "sin descubrir"}
 raiz = pathlib.Path(sys.argv[1])
 datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
 
@@ -25,7 +27,7 @@ with open(raiz / "datos/anuncios.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["n", "fecha", "periodico", "pagina", "enlace", "sistema", "firma", "tipo", "visto_en", "lectura"])
     for a in datos:
-        w.writerow([a["n"], a["fecha"], periodico(a), a["pagina"], enlace(a), SISTEMA[a["sistema"]], a["firma"], "amor",
+        w.writerow([a["n"], a["fecha"], periodico(a), a["pagina"], enlace(a), SISTEMA[a["sistema"]], a["firma"], "sin leer" if a["sistema"] == "desconocida" else "amor",
                     "página" if a["texto"] else "solo extracto del buscador", a["lectura"].replace(" // ", " ")])
 
 md = ["# Transcripciones", "",
@@ -46,4 +48,4 @@ for a in datos:
 
 serie = [a for a in datos if a["grupo"] == "serie"]
 print(len(datos), "anuncios;", len(serie), "de la serie 1908-09;", sum(bool(a["texto"]) for a in datos), "vistos en la página")
-assert len(datos) == 28 and len(serie) == 22 and len({a["id"] for a in datos}) == 28
+assert len(datos) == 44 and len(serie) == 22 and len({a["n"] for a in datos}) == 44

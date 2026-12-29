@@ -4,7 +4,7 @@
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **28 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1908 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **44 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 42 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
@@ -14,13 +14,13 @@ Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les que
 2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa, sin ningún mensaje cifrado por ahora. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
-> **Qué fiabilidad tienen.** Hemos mirado 27 de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
+> **Qué fiabilidad tienen.** Hemos mirado 43 de los 44 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
 <a id="clave"></a>
 
 ## Cómo están escritos
 
-Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. Hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**.
+Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. En *El Liberal* y *El Gran Bufón* hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**. En *Nuevo Mundo* se **cambia cada letra por otra**: corriendo el alfabeto o dándole la vuelta.
 
 | Clave | Cómo funciona | Ejemplo | Anuncios |
 |:---:|:---|:---:|:---:|
@@ -28,6 +28,9 @@ Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que
 | **Números 54321, y al revés** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Las palabras con números van hacia delante; las que no llevan números, al revés. Y el mensaje se lee empezando por el final. | `c2m2 erpmeis` → siempre como | 4 a 24 |
 | **Números 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Solo en algunas palabras; el resto va en claro. | `c1r3ñ4` → cariño | 27 y 28 |
 | **Números 12345 y 7890** | Como la anterior, y además 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
+| **Vocales y consonantes corridas** | Cada vocal se escribe con la que va dos puestos después (a → i, e → o, i → u, o → a, u → e). Cada consonante, con la que va tres puestos antes en b c d f g h j k l ll m n ñ p q r s t v x y z, donde la «ll» es una letra. Solo en algunas palabras. | `zui` → día | 33 a 44 |
+| **Alfabeto invertido** | a = z, b = y, c = x…, en un alfabeto de 25 letras sin k ni w. Casi todo el anuncio. | `zoñz` → alma | 29 y 30 |
+| **Sin descubrir** | Grupos de letras que no salen con ninguna de estas claves ni con otras sencillas que probamos. | — | 31 y 32 |
 
 ### Un ejemplo, paso a paso
 
@@ -41,25 +44,42 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 - **La «ch» era una sola letra.** Al dar la vuelta a «noche» sale `echón`, y a «dichosos», `sosochid`: la *ch* queda entera, como en el alfabeto de entonces. No siempre lo cumple: «echas» sale `sahce`.
 - **El 3 vale también por «y»**, y hay números que son números de verdad: «3 días», «8 1/2».
+- **También la «ll» era una letra.** En la clave de Radamés la «ñ» se escribe `ll` y la «ll» se escribe `j`: «señalitas» sale `pollihuqip` y «llegaré», `jociño`.
 - **Letras sueltas.** S es un lugar donde se veían: en el anuncio [21](#a21) le pide «que fueras hoy a S». C y H parecen otros lugares o casas; eso es una deducción. No sabemos qué son «2.ª», «3.ª», «primera» y «segunda».
 
 <a id="todos"></a>
 
 ## Todos los anuncios
 
+Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos y del 29 al 44, los de *Nuevo Mundo*, que vinieron después.
+
 | N.º | Fecha | Periódico | Firma | De qué trata | Palabras | Qué se lee |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
+| 29 | 6&nbsp;jun&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Alegría al saber de él, todo en clave](#a29) | 15 | Entero |
+| 30 | 4&nbsp;jul&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Que no vuelva a enfadarse](#a30) | 17 | Casi&nbsp;entero |
+| 31 | 9&nbsp;ene&nbsp;1908 | *Nuevo&nbsp;Mundo* | C. | [Sin leer: acaba «conseguiremos. Siempre»](#a31) | 15 | Sin&nbsp;leer |
 | 1 | 10&nbsp;ene&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Se despide de alguien que le parece indiferente](#a1) | 41 | Entero |
+| 32 | 23&nbsp;ene&nbsp;1908 | *Nuevo&nbsp;Mundo* | — | [Sin leer: quince grupos de letras](#a32) | 15 | Sin&nbsp;leer |
+| 33 | 23&nbsp;ene&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Llegaré el día veinticinco](#a33) | 66 | Entero |
+| 34 | 30&nbsp;ene&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Tantos pisotones, aunque muy debilitos](#a34) | 67 | Entero |
+| 35 | 27&nbsp;feb&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Desde la cama: que le mande señalitas](#a35) | 105 | Entero |
+| 36 | 19&nbsp;mar&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Llegaré el día veintisiete](#a36) | 97 | Entero |
 | 2 | 21&nbsp;mar&nbsp;1908 | *ABC* | — | [Declaración de amor (solo se conoce un trozo)](#a2) | — | Un&nbsp;trozo |
+| 37 | 30&nbsp;abr&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [«Aplica clave igual como te advertí»](#a37) | 86 | Entero |
 | 3 | 16&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Tres días sin verse, y nota frialdad](#a3) | 27 | Casi&nbsp;entero |
 | 4 | 19&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un siglo sin verse](#a4) | 46 | Casi&nbsp;entero |
 | 5 | 28&nbsp;may&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Una cita fallida, y él sigue tan constante](#a5) | 28 | Entero |
+| 38 | 28&nbsp;may&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Una señal: un punto después de «María»](#a38) | 92 | Entero |
 | 6 | 1&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Muy ocupado, salió solo para verla](#a6) | 30 | Entero |
 | 7 | 4&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Pasará temprano; que no olvide el retrato](#a7) | 24 | Entero |
 | 8 | 7&nbsp;jun&nbsp;1908 | *El&nbsp;Liberal* | — | [Volvió a pasar por si ella se asomaba](#a8) | 39 | Casi&nbsp;entero |
+| 39 | 2&nbsp;jul&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Cuatro meses lejos: una rayita cada día](#a39) | 96 | Entero |
 | 9 | 18&nbsp;jul&nbsp;1908 | *El&nbsp;Liberal* | — | [Ella está enferma y él reza por su salud](#a9) | 62 | Casi&nbsp;entero |
+| 40 | 30&nbsp;jul&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [«Creo sea reclamo del semanario»](#a40) | 93 | Entero |
 | 10 | 8&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Enfermo, se levanta solo para verla y poner el anuncio](#a10) | 79 | Casi&nbsp;entero |
+| 41 | 20&nbsp;ago&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Tampoco le manda señalitas](#a41) | 86 | Entero |
 | 11 | 24&nbsp;ago&nbsp;1908 | *El&nbsp;Liberal* | — | [Soñó con ella en la siesta](#a11) | 78 | Casi&nbsp;entero |
+| 42 | 27&nbsp;ago&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [«He sabido estabas mala»](#a42) | 92 | Entero |
 | 12 | 2&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Un alfiler y unas alhajitas](#a12) | 29 | Entero |
 | 13 | 4&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Un disgusto: una palabra puede devolverles la alegría](#a13) | 46 | Entero |
 | 14 | 7&nbsp;sep&nbsp;1908 | *El&nbsp;Liberal* | — | [Desesperado, sin ver ninguna señal](#a14) | 24 | Casi&nbsp;entero |
@@ -71,8 +91,10 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 | 20 | 16&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [¿Tendrá miedo al agua, como ayer?](#a20) | 31 | Casi&nbsp;entero |
 | 21 | 28&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Le pide verse por la mañana para hablar más](#a21) | 49 | Entero |
 | 22 | 20&nbsp;ene&nbsp;1909 | *El&nbsp;Liberal* | — | [Cómo recoger una carta a medianoche](#a22) | 48 | Casi&nbsp;entero |
+| 43 | 4&nbsp;feb&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [«Al recibirme con la cabecita torcida»](#a43) | 89 | Entero |
 | 23 | 25&nbsp;jul&nbsp;1909 | *El&nbsp;Liberal* | — | [Fue a verla y no estaba](#a23) | 39 | Casi&nbsp;entero |
 | 24 | 8&nbsp;ago&nbsp;1909 | *El&nbsp;Liberal* | — | [Un ataque al corazón, y una carta que no llega](#a24) | 62 | Entero |
+| 44 | 9&nbsp;dic&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [«Será casi seguro diez»](#a44) | 91 | Entero |
 | 25 | 22&nbsp;feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo se queja a Pura](#a25) | 21 | Casi&nbsp;entero |
 | 26 | 12&nbsp;abr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [Todo en claro, menos el beso](#a26) | 66 | Entero |
 | 27 | 21&nbsp;ago&nbsp;1913 | *El&nbsp;Liberal* | C. | [Carta por entregas a Micape: celos, quejas y un abrazo](#a27) | 194 | Casi&nbsp;entero |
@@ -84,11 +106,15 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Por tipo de mensaje
 
-**Cartas de amor: los 28.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay dos historias que se siguen de un anuncio a otro:
+**Cartas de amor: 42.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cuatro historias que se siguen de un anuncio a otro:
 
 - **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo 7 de los 22 van firmados, y los 7, por «H. de S.».
 - **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
+- **C., en *Nuevo Mundo*, 1907** ([29](#a29) y [30](#a30)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los dos van justo debajo de una carta de Radamés. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después.
+- **Radamés, en *Nuevo Mundo*, 1908-1909** ([33](#a33) a [44](#a44)). Son 12 cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909. Aquí van solo las 12 que tienen clave y hemos visto en la página.
 - **Los otros cuatro van sueltos:** [1](#a1), [2](#a2), [25](#a25) y [26](#a26).
+
+**Sin leer: 2.** Uno de C. de 1908 ([31](#a31)), que solo termina en claro («conseguiremos. Siempre»), y quince grupos de letras sin firma ([32](#a32)).
 
 **Otros mensajes: ninguno.** Solo hay una [noticia de 1896](#otros) que prueba que existieron.
 
@@ -96,7 +122,7 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Uno a uno, del más antiguo al más reciente
 
-Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra. En las palabras de cada anuncio se cuenta también la firma.
+Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En la lectura, [palabra] la ponemos nosotros, [?palabra] es dudosa, [...] no se puede leer y [... 3] son tres palabras sin leer. La puntuación es nuestra. En las palabras de cada anuncio se cuenta también la firma. En las cartas de Radamés, que van casi en claro, las palabras en clave van en negrita.
 
 <a id="otros"></a>
 
@@ -108,6 +134,87 @@ Cómo leer las fichas: en la copia, (?) marca lo que se ve mal o es dudoso. En l
 [*La Correspondencia de España*](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb0d3c09-3889-49fc-a4a4-b981e34e790c&page=3) contó cómo se entendían unos estafadores de Madrid con sus cómplices, presos en Inglaterra: ponían en periódicos madrileños «anuncios convenidos entre ellos», y les contestaban con otros en *The Times*. Otra trama usaba números de lotería que en realidad eran nombres propios. [*El Nacional*](https://hemerotecadigital.bne.es/hd/es/viewer?id=14d746d8-6377-4cd7-9874-66fbc1f33f87&page=3) dio la misma noticia ese día. No hemos localizado los anuncios.
 
 [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a29"></a>
+
+### 29 · 6 de junio de 1907 · Alegría al saber de él, todo en clave
+
+**Nuevo Mundo**, Madrid, p. 27 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: C. · Mensaje de amor · Clave: alfabeto invertido · 15 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=bd6cebce-3405-45e4-842b-becdbc812c35&amp;page=27"><img src="docs/img/29_1907-06-06.png" alt="Recorte del anuncio en Nuevo Mundo, 6 de junio de 1907"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 6 de junio de 1907, p. 27, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+Zoushqz qnvuxqyou zo gzyuh vufq, ñqdqvz qsezo
+ieuhqunvlfu con llvzoz(?) duruñunxqz vuñq zoñz
+unzñlhzvz.—C.
+```
+
+**Qué dice**
+
+> Alegría indecible al saber de ti, mi vida, igual queriéndote con toda la vehemencia de mi alma enamorada. C.
+
+Va justo debajo de una carta de Radamés. Todo está en clave menos «con» y la firma. «De ti», «mi vida» y «de mi» van escritos juntos. Donde copiamos «llvzoz» la clave daría «oodala»; si la primera letra es una «f», da «toda la», que es lo que pide la frase. En la página no se distingue bien. Escribe en femenino («enamorada»).
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bd6cebce-3405-45e4-842b-becdbc812c35&page=27) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a30"></a>
+
+### 30 · 4 de julio de 1907 · Que no vuelva a enfadarse
+
+**Nuevo Mundo**, Madrid, p. 27 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: C. · Mensaje de amor · Clave: alfabeto invertido · 17 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&amp;page=27"><img src="docs/img/30_1907-07-04.png" alt="Recorte del anuncio en Nuevo Mundo, 4 de julio de 1907"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 4 de julio de 1907, p. 27, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+Oqflñql(?) no, deuodzg á untzvzhfu, nunca dí, ni
+daré motivo, causándome gran disgusto. Hun-
+zxqvz xzoñz en. C.
+```
+
+**Qué dice**
+
+> [...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
+
+Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra daría «litomio», que no dice nada, y queda sin leer. En la página la coma va después de «no». Lo demás va en claro.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a31"></a>
+
+### 31 · 9 de enero de 1908 · Sin leer: acaba «conseguiremos. Siempre»
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: C. · Sin leer · Clave: sin descubrir · 15 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&amp;page=30"><img src="docs/img/31_1908-01-09.png" alt="Recorte del anuncio en Nuevo Mundo, 9 de enero de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 9 de enero de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+Ermnñ arsizi foimr biproz dujra rsrmn iarllo,
+rñdzj pndll ñnllz ipjiz llimi conseguiremos.
+Siempre—C.
+```
+
+**Qué dice**
+
+> [... 12] conseguiremos. Siempre. C.
+
+No lo abren la clave de C. de 1907, la de Radamés ni las claves sencillas que probamos con un programa. Quizá C. cambió de clave. Queda abierto.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&page=30) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -142,6 +249,132 @@ El sentido de «aparato» no está claro: podría ser el teléfono.
 
 ---
 
+<a id="a32"></a>
+
+### 32 · 23 de enero de 1908 · Sin leer: quince grupos de letras
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Sin firma · Sin leer · Clave: sin descubrir · 15 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&amp;page=30"><img src="docs/img/32_1908-01-23.png" alt="Recorte del anuncio en Nuevo Mundo, 23 de enero de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 23 de enero de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+Rñpnr oadsi orpru jrerg izaü(?) zqdñn izifo nozdñ
+dydñl ldzrd zirñs orñnd llmra jpion xdtuc.
+```
+
+**Qué dice**
+
+> [... 15]
+
+Quince grupos de cinco letras, uno de ellos de cuatro, sin firma. No sale con ninguna de las claves de esta página ni con las sencillas que probamos. La última letra de «izaü» puede ser ü o ñ.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a33"></a>
+
+### 33 · 23 de enero de 1908 · Llegaré el día veinticinco
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 66 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&amp;page=30"><img src="docs/img/33_1908-01-23.png" alt="Recorte del anuncio en Nuevo Mundo, 23 de enero de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 23 de enero de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora á nada comparable. Voy siempre tranvía pensando lo que también estará pasando por tí y **ñoyuxukuolqa**. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto **jociño**, **zui**, **roulquyulya**. Te quiere con idolatría, con toda su alma tu—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora a nada comparable. Voy siempre tranvía pensando lo que también estará pasando por ti y recibimiento. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto: llegaré, día veinticinco. Te quiere con idolatría, con toda su alma tu Radamés.
+
+Es la primera carta de Radamés que tiene palabras en clave. Escribe como en un telegrama: «ir paseo», «voy siempre tranvía».
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1bfdede-d348-4c2b-af0e-d7f4eeeb4654&page=30) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a34"></a>
+
+### 34 · 30 de enero de 1908 · Tantos pisotones, aunque muy debilitos
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 67 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=ce464f52-b450-4285-a77e-62c0c04572f8&amp;page=30"><img src="docs/img/34_1908-01-30.png" alt="Recorte del anuncio en Nuevo Mundo, 30 de enero de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 30 de enero de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas ésto, estaré loquísimo porque me habrás mandado ya tantos **mupaqalop** aunque muy **zoxuhuqap**. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas esto, estaré loquísimo porque me habrás mandado ya tantos pisotones, aunque muy debilitos. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo, Radamés.
+
+En la página, «Me encanta lo que haces cuando» va en cursiva.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ce464f52-b450-4285-a77e-62c0c04572f8&page=30) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a35"></a>
+
+### 35 · 27 de febrero de 1908 · Desde la cama: que le mande señalitas
+
+**Nuevo Mundo**, Madrid, p. 26 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 105 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=f1f7ace1-0746-4dcc-884d-be0a35672cd6&amp;page=26"><img src="docs/img/35_1908-02-27.png" alt="Recorte del anuncio en Nuevo Mundo, 27 de febrero de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 27 de febrero de 1908, p. 26, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Llego en este momento de la **yiki**, donde como sabrás he estado un día, y lo primero es salir á llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día en que no ví á mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosin que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, ó bien solamente **pollihuqip**; pues ¡me pondría tan contento! Tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Llego en este momento de la cama, donde como sabrás he estado un día, y lo primero es salir a llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día, en que no vi a mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosín que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, o bien solamente señalitas; pues ¡me pondría tan contento! Tuyísimo, Radamés.
+
+Pide «señalitas»: por las cartas siguientes, son señales que ella pone en sus propios anuncios. Es una deducción.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1f7ace1-0746-4dcc-884d-be0a35672cd6&page=26) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a36"></a>
+
+### 36 · 19 de marzo de 1908 · Llegaré el día veintisiete
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 97 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=3a046d08-9a75-408e-8cf8-99ce9ea4a2ef&amp;page=30"><img src="docs/img/36_1908-03-19.png" alt="Recorte del anuncio en Nuevo Mundo, 19 de marzo de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 19 de marzo de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una **pollihuqi** tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste qué **jociño** **zui** **roulqupuogo**? ¡Qué alegría te dará! pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una señalita tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste que llegaré día veintisiete? ¡Qué alegría te dará!, pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo, Radamés.
+
+«roulqupuogo» lleva una g donde la clave pide una q: con la g daría «veintisieke». Vista ampliada, la g está impresa así. La tomamos por errata.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3a046d08-9a75-408e-8cf8-99ce9ea4a2ef&page=30) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a2"></a>
 
 ### 2 · 21 de marzo de 1908 · Declaración de amor (solo se conoce un trozo)
@@ -156,6 +389,31 @@ El sentido de «aparato» no está claro: podría ser el teléfono.
 **No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés.
 
 [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a37"></a>
+
+### 37 · 30 de abril de 1908 · «Aplica clave igual como te advertí»
+
+**Nuevo Mundo**, Madrid, p. 34 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 86 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=f0ec597a-a0d7-4e00-88c2-b678ca9e42d0&amp;page=34"><img src="docs/img/37_1908-04-30.png" alt="Recorte del anuncio en Nuevo Mundo, 30 de abril de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 30 de abril de 1908, p. 34, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Decididamente iré saludarte día que por telegrama sabrás. **Poñi**, **zui** **puoqo**. Cuenta conque iré paseo desde casa B., donde iré á las **zui** **yeiqña**. Si es así ó hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme á tu lado por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Decididamente iré saludarte día que por telegrama sabrás. Será día siete. Cuenta con que iré paseo desde casa B., donde iré a las… día cuatro. Si es así o hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme a tu lado, por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo, Radamés.
+
+Aquí dice él mismo «aplica clave igual como te advertí». «A las… día cuatro» es así en la página: quizá falta la hora. La carta sigue al pie de la columna de al lado, donde va la firma.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f0ec597a-a0d7-4e00-88c2-b678ca9e42d0&page=34) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -250,6 +508,31 @@ La hoja está muy mal conservada.
 
 ---
 
+<a id="a38"></a>
+
+### 38 · 28 de mayo de 1908 · Una señal: un punto después de «María»
+
+**Nuevo Mundo**, Madrid, p. 34 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 92 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=ca77de5f-d27e-4676-8aa5-2d425e0430ac&amp;page=34"><img src="docs/img/38_1908-05-28.png" alt="Recorte del anuncio en Nuevo Mundo, 28 de mayo de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 28 de mayo de 1908, p. 34, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Dudo si ir casa B dos horas antes que á la tuya ó desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner **pollihuqip** un **melqa** después del **kiñui** de la **buñki** imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?
+
+</details>
+
+**Qué dice**
+
+> Dudo si ir casa B dos horas antes que a la tuya o desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría, porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente, como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner señalitas: un punto después del María de la firma, imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?
+
+«Punto», «María» y «firma» son del trozo que apartamos y salieron con la clave ya cerrada. Le pide que ponga en la firma de sus anuncios un punto después de «María», como señal. Que «la general» sea la sección general de anuncios es una deducción. No se intenta saber quién es María.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ca77de5f-d27e-4676-8aa5-2d425e0430ac&page=34) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a6"></a>
 
 ### 6 · 1 de junio de 1908 · Muy ocupado, salió solo para verla
@@ -336,6 +619,31 @@ Las dos palabras dudosas parecen impresas «otreuf» y «s3n4».
 
 ---
 
+<a id="a39"></a>
+
+### 39 · 2 de julio de 1908 · Cuatro meses lejos: una rayita cada día
+
+**Nuevo Mundo**, Madrid, p. 34 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 96 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=471b4b5f-1dd6-43fc-adfa-6b1ddd34c2d7&amp;page=34"><img src="docs/img/39_1908-07-02.png" alt="Recorte del anuncio en Nuevo Mundo, 2 de julio de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 2 de julio de 1908, p. 34, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de tí y aun á la mitad de lo que estaré y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar á tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar que serán de **kopop** **yeiqña**, cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mi quieras y necesites. Tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de ti y aun a la mitad de lo que estaré, y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar a tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar, que serán de meses cuatro: cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mí quieras y necesites. Tuyísimo, Radamés.
+
+«De meses cuatro» va así, en ese orden.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=471b4b5f-1dd6-43fc-adfa-6b1ddd34c2d7&page=34) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a9"></a>
 
 ### 9 · 18 de julio de 1908 · Ella está enferma y él reza por su salud
@@ -369,6 +677,31 @@ r4t4.
 La «p.» que está «caída» podría ser una persiana, pero es solo una idea. «2.ª», «3.ª» y «segunda» vuelven a salir en otros anuncios y no sabemos qué cuentan.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=621bc4c3-39ec-44af-9a9f-c634ca1774d5&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a40"></a>
+
+### 40 · 30 de julio de 1908 · «Creo sea reclamo del semanario»
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 93 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=86220e7e-cd6d-474a-8763-8c6617754938&amp;page=30"><img src="docs/img/40_1908-07-30.png" alt="Recorte del anuncio en Nuevo Mundo, 30 de julio de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 30 de julio de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Imposible comprendas lo que pasa por mí cuando veo **pollihuqip**. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas cuando esperaba contestación á mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior ¿qué he de decirte? Creo sea **ñoyhika** del **pokiliñua**, ¿no opina igual? Todo tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Imposible comprendas lo que pasa por mí cuando veo señalitas. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas, cuando esperaba contestación a mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior, ¿qué he de decirte? Creo sea reclamo del semanario, ¿no opina igual? Todo tuyísimo, Radamés.
+
+«Reclamo» y «semanario» son del trozo que apartamos y salieron con la clave ya cerrada. «Reclamo» es aquí un anuncio de propaganda: es una deducción.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=86220e7e-cd6d-474a-8763-8c6617754938&page=30) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -409,6 +742,29 @@ c2m4r nis, ll4g14 c15nt2 ne.
 
 ---
 
+<a id="a41"></a>
+
+### 41 · 20 de agosto de 1908 · Tampoco le manda señalitas
+
+**Nuevo Mundo**, Madrid, p. 30 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 86 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=e4e8040b-659a-4b52-b5aa-80a5674a951a&amp;page=30"><img src="docs/img/41_1908-08-20.png" alt="Recorte del anuncio en Nuevo Mundo, 20 de agosto de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 20 de agosto de 1908, p. 30, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente á cambio de **pollihuqip** que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero, te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente a cambio de señalitas, que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo, Radamés.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e4e8040b-659a-4b52-b5aa-80a5674a951a&page=30) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a11"></a>
 
 ### 11 · 24 de agosto de 1908 · Soñó con ella en la siesta
@@ -443,6 +799,29 @@ q14 3nd1d5bl4 se.
 > Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1be41d13-d5e8-492d-a0d9-e0fc6f4fa9ec&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a42"></a>
+
+### 42 · 27 de agosto de 1908 · «He sabido estabas mala»
+
+**Nuevo Mundo**, Madrid, p. 34 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 92 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=6529eb61-08bc-4fd5-b2c2-60126ef65b46&amp;page=34"><img src="docs/img/42_1908-08-27.png" alt="Recorte del anuncio en Nuevo Mundo, 27 de agosto de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 27 de agosto de 1908, p. 34, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora que he sabido **opqixip** **kihi**. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance é importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora, que he sabido estabas mala. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance e importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar, y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu Radamés.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=6529eb61-08bc-4fd5-b2c2-60126ef65b46&page=34) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -783,6 +1162,31 @@ Aquí solo va en clave lo comprometido: la hora, el lugar y el modo de tirar la 
 
 ---
 
+<a id="a43"></a>
+
+### 43 · 4 de febrero de 1909 · «Al recibirme con la cabecita torcida»
+
+**Nuevo Mundo**, Madrid, p. 36 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 89 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=dcf1abb9-75b3-4236-af34-ce4392fc8eb0&amp;page=36"><img src="docs/img/43_1909-02-04.png" alt="Recorte del anuncio en Nuevo Mundo, 4 de febrero de 1909"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 4 de febrero de 1909, p. 36, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> Te escribo(?) ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos du encontrarme. ¿Qué sería si verdaderamente comprendieras lo que **lilzul** **kukapul** te quiere, la felicidad que en tí tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la **yixoyuqi**, **qañyuzi**. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu—Radamés.
+
+</details>
+
+**Qué dice**
+
+> Te escribo ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos de encontrarme. ¿Qué sería si verdaderamente comprendieras lo que Nandín mimosín te quiere, la felicidad que en ti tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la cabecita torcida. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu Radamés.
+
+«Nandín» parece un apodo; no se intenta saber de quién. «Mimosín» lo usa él en claro el 27 de febrero de 1908 («lo mimosin que soy»). Donde leemos «escribo» la r parece una l en la página, y «du» está impreso así.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=dcf1abb9-75b3-4236-af34-ce4392fc8eb0&page=36) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a23"></a>
 
 ### 23 · 25 de julio de 1909 · Fue a verla y no estaba
@@ -846,6 +1250,31 @@ t5rd4 reya.
 «L. C.» es probablemente la Lista de Correos: es una deducción.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a44"></a>
+
+### 44 · 9 de diciembre de 1909 · «Será casi seguro diez»
+
+**Nuevo Mundo**, Madrid, p. 38 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: Radamés · Mensaje de amor · Clave: vocales y consonantes corridas · 91 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&amp;page=38"><img src="docs/img/44_1909-12-09.png" alt="Recorte del anuncio en Nuevo Mundo, 9 de diciembre de 1909"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 9 de diciembre de 1909, p. 38, CC BY 4.0; recortada.</sub></p>
+
+<details><summary><b>Cómo salió impreso</b></summary>
+
+> En el abatimiento que tengo por razón que sabes, al encontrarme **pollihuquip** cuando y donde menos podía esperarlas me dió verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar á estar junto á tí, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes **boydi**. Será casi seguro **zuov**. Tuyísimo—Radamés.
+
+</details>
+
+**Qué dice**
+
+> En el abatimiento que tengo por razón que sabes, al encontrarme señalitas cuando y donde menos podía esperarlas me dio verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar a estar junto a ti, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes fecha. Será casi seguro diez. Tuyísimo, Radamés.
+
+«pollihuquip» lleva una u de más: la clave da «señalitias». Es la última carta de Radamés con clave que hemos visto.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -1039,6 +1468,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | Noticia de 1896 | 1859‑1925 | Informativa, monárquica, sin partido | Centro |
 | *El Nacional* | Noticia de 1896 | 1894‑1934 | No hemos encontrado fuente | Sin datos |
+| *Nuevo Mundo* | 16 | 1895‑1933 | Revista gráfica de actualidad y entretenimiento; la ficha no le da línea política | Sin datos |
 | *El Liberal* | 25 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
 | *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
@@ -1046,6 +1476,8 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 **La Correspondencia de España.** Fue el gran diario de noticias del siglo XIX, fundado por Manuel María de Santa Ana. Presumía de no ser de ningún partido; la BNE habla de «neutralidad monárquica». En 1896 lo dirigía Andrés Mellado. Desapareció en 1925. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/issn/1137-1188).
 
 **El Nacional.** Según su ficha en la BNE, salió de 1894 a 1934. La [ficha](https://hemerotecadigital.bne.es/hd/es/issn/2387-0583) no dice nada de su línea política y en dos búsquedas no hemos encontrado otra fuente. Preferimos dejarlo sin clasificar.
+
+**Nuevo Mundo.** Semanario ilustrado de Madrid, fundado en 1894 por José del Perojo. La BNE lo pone entre las revistas de información general: actualidad con fotografía, para entretener más que para instruir. Llegó a 266.000 ejemplares en 1909, con un reportaje sobre el Barranco del Lobo, y en 1913 lo compró *Mundo Gráfico*. Tenía una «Sección de anuncios telegráficos» que mezclaba comercios y mensajes personales, por orden alfabético. La ficha no le atribuye línea política y no hemos encontrado otra fuente que lo haga, así que lo dejamos sin clasificar. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=570e5b95-6263-465a-ad29-59002db00b3b).
 
 **El Liberal.** Salió el 31 de mayo de 1879, fundado por redactores que dejaron *El Imparcial*. La BNE lo describe como republicano moderado, leído sobre todo por las capas obreras, y dice que fue el que introdujo y afianzó en España los anuncios por palabras. Eso ayuda a entender por qué casi todos los anuncios en clave están ahí. Desde 1906 era de la Sociedad Editorial de España, el llamado «Trust», que presidía Miguel Moya. Desde 1907 lo dirigía Alfredo Vicenti. Hacía oposición a Maura y veía bien al Partido Liberal de Moret y Canalejas. Se vendió a los hermanos Busquets en 1923 y dejó de salir en marzo de 1939, incautado. [Fuente: ficha de la BNE](https://hemerotecadigital.bne.es/hd/es/card?sid=ffc97910-eb5d-4002-a605-568b9a18499f).
 
@@ -1057,12 +1489,13 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los 27 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.439 palabras impresas, 16 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
-- **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 12 palabras dudosas, marcadas con [?].
-- **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
+- **Comprobado.** Los 43 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 2.520 palabras impresas, 17 están sin leer y 23 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Las dos claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma»; la quinta queda sin leer. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
+- **Entero o casi.** 27 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 12 palabras dudosas, marcadas con [?].
+- **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.
-- **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Puede haber estudios que no conozcamos.
+- **Publicados antes.** En tres búsquedas en la web y una en [Cyphersolver](https://cyphersolver.com/) no hemos encontrado estos anuncios. Los de *Nuevo Mundo* solo los hemos buscado en Cyphersolver. Puede haber estudios que no conozcamos.
 - **Las claves eran fáciles.** Lo que tiene interés aquí no es la clave, sino los mensajes: qué se escondía y de quién.
 
 ## De dónde salen

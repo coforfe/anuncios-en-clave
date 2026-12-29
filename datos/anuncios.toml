@@ -9,9 +9,68 @@
 #   [palabra]   la ponemos nosotros: no está en el anuncio
 #   [?palabra]  lectura dudosa
 #   [...]       no se puede leer una palabra; [... 3], tres
+# sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
+#   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer
+# n: número fijo (1-28 los primeros, 29-44 los de Nuevo Mundo); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
+
+[[anuncio]]
+n = 29
+fecha = "1907-06-06"
+periodico = "Nuevo Mundo"
+pagina = 27
+id = "bd6cebce-3405-45e4-842b-becdbc812c35"
+sistema = "invertido"
+modo = "normal"
+grupo = "c-nm"
+firma = "C."
+asunto_es = "Alegría al saber de él, todo en clave"
+asunto_en = "Joy at hearing from him, all in cipher"
+texto = '''Zoushqz qnvuxqyou zo gzyuh vufq, ñqdqvz qsezo / ieuhqunvlfu <<con>> llvzoz~ duruñunxqz vuñq zoñz / unzñlhzvz.<<—C.>>'''
+lectura = '''Alegría indecible al saber de ti, mi vida, igual queriéndote con toda la vehemencia de mi alma enamorada. C.'''
+lectura_en = '''Unspeakable joy at hearing from you, my life, loving you just the same with all the vehemence of my soul in love. C.'''
+erratas = { "llvzoz~" = "toda la" }
+nota_es = "Va justo debajo de una carta de Radamés. Todo está en clave menos «con» y la firma. «De ti», «mi vida» y «de mi» van escritos juntos. Donde copiamos «llvzoz» la clave daría «oodala»; si la primera letra es una «f», da «toda la», que es lo que pide la frase. En la página no se distingue bien. Escribe en femenino («enamorada»)."
+nota_en = "It sits just below a letter from Radamés. Everything is in cipher except *con* (with) and the signature. *De ti*, *mi vida* and *de mi* are written as single words. Where we copied “llvzoz” the key would give “oodala”; if the first letter is an “f”, it gives *toda la* (all the), which is what the sentence needs. It cannot be made out clearly on the page. The writer uses the feminine (*enamorada*, in love)."
+
+[[anuncio]]
+n = 30
+fecha = "1907-07-04"
+periodico = "Nuevo Mundo"
+pagina = 27
+id = "9a0577ef-c016-4fd2-922a-8b897734ec16"
+sistema = "invertido"
+modo = "normal"
+grupo = "c-nm"
+firma = "C."
+asunto_es = "Que no vuelva a enfadarse"
+asunto_en = "Asking him not to get angry again"
+texto = '''Oqflñql~ <<no,>> deuodzg <<á>> untzvzhfu<<, nunca dí, ni / daré motivo, causándome gran disgusto.>> Hun- / zxqvz xzoñz <<en. C.>>'''
+lectura = '''[...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.'''
+lectura_en = '''[...] do not get angry again; I never gave, nor will I give, any cause, and it grieves me greatly. Calm reborn in[...]. C.'''
+sin_leer = ["Oqflñql"]
+nota_es = "Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra daría «litomio», que no dice nada, y queda sin leer. En la página la coma va después de «no». Lo demás va en claro."
+nota_en = "It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word would give “litomio”, which means nothing, and it stays unread. On the page the comma comes after *no*. The rest is in clear."
+
+[[anuncio]]
+n = 31
+fecha = "1908-01-09"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "532fc843-2a2c-45f0-9e38-78c030341561"
+sistema = "desconocida"
+modo = "normal"
+grupo = "c-nm"
+firma = "C."
+asunto_es = "Sin leer: acaba «conseguiremos. Siempre»"
+asunto_en = "Unread: it ends “conseguiremos. Siempre” (we shall manage it. Always)"
+texto = '''Ermnñ arsizi foimr biproz dujra rsrmn iarllo, / rñdzj pndll ñnllz ipjiz llimi <<conseguiremos. / Siempre—C.>>'''
+lectura = '''[... 12] conseguiremos. Siempre. C.'''
+lectura_en = '''[... 12] we shall manage it. Always. C.'''
+nota_es = "No lo abren la clave de C. de 1907, la de Radamés ni las claves sencillas que probamos con un programa. Quizá C. cambió de clave. Queda abierto."
+nota_en = "It is not opened by C.'s key of 1907, by Radamés's key, or by the simple keys we tried with a program. Perhaps C. changed key. It remains open."
 
 [[anuncio]]
 n = 1
@@ -32,6 +91,97 @@ nota_es = "El sentido de «aparato» no está claro: podría ser el teléfono."
 nota_en = "It is not clear what “aparato” (apparatus) means here; it could be the telephone."
 
 [[anuncio]]
+n = 32
+fecha = "1908-01-23"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "f1bfdede-d348-4c2b-af0e-d7f4eeeb4654"
+sistema = "desconocida"
+modo = "normal"
+grupo = "suelto"
+firma = ""
+asunto_es = "Sin leer: quince grupos de letras"
+asunto_en = "Unread: fifteen groups of letters"
+texto = '''Rñpnr oadsi orpru jrerg izaü~ zqdñn izifo nozdñ / dydñl ldzrd zirñs orñnd llmra jpion xdtuc.'''
+lectura = '''[... 15]'''
+lectura_en = '''[... 15]'''
+nota_es = "Quince grupos de cinco letras, uno de ellos de cuatro, sin firma. No sale con ninguna de las claves de esta página ni con las sencillas que probamos. La última letra de «izaü» puede ser ü o ñ."
+nota_en = "Fifteen groups of five letters, one of them of four, unsigned. It does not come out with any of the keys on this page or with the simple ones we tried. The last letter of “izaü” may be ü or ñ."
+
+[[anuncio]]
+n = 33
+fecha = "1908-01-23"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "f1bfdede-d348-4c2b-af0e-d7f4eeeb4654"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Llegaré el día veinticinco"
+asunto_en = "I shall arrive on the twenty-fifth"
+texto = '''<<Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora á nada comparable. Voy siempre tranvía pensando lo que también estará pasando por tí y>> ñoyuxukuolqa<<. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto>> jociño, zui, roulquyulya<<. Te quiere con idolatría, con toda su alma tu—Radamés.>>'''
+lectura = '''Como pronto concluiré trabajos y podré ir paseo, ya estoy con esa alegría enloquecedora a nada comparable. Voy siempre tranvía pensando lo que también estará pasando por ti y recibimiento. No sabes lo que me gustas, la felicidad que me das y lo que eres para mí. Por medio que sabes habrás visto: llegaré, día veinticinco. Te quiere con idolatría, con toda su alma tu Radamés.'''
+lectura_en = '''As I shall soon finish my work and be able to go to the promenade, I am already filled with that maddening joy, comparable to nothing. I always ride the tram thinking of what you too will be going through, and of the welcome. You do not know how much I like you, the happiness you give me and what you are to me. By the means you know you will have seen: I shall arrive, day twenty-five. He loves you with idolatry, with all his soul, your Radamés.'''
+nota_es = "Es la primera carta de Radamés que tiene palabras en clave. Escribe como en un telegrama: «ir paseo», «voy siempre tranvía»."
+nota_en = "The first letter from Radamés with words in cipher. He writes as in a telegram, leaving out short words."
+
+[[anuncio]]
+n = 34
+fecha = "1908-01-30"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "ce464f52-b450-4285-a77e-62c0c04572f8"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Tantos pisotones, aunque muy debilitos"
+asunto_en = "So many treads on the foot, though very feeble ones"
+texto = '''<<Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas ésto, estaré loquísimo porque me habrás mandado ya tantos>> mupaqalop <<aunque muy>> zoxuhuqap<<. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo—Radamés.>>'''
+lectura = '''Te escribo inquieto, dudando poder ir paseo día anunciado por asunto imprevisto. Serían dos después; de todos modos cuando leas esto, estaré loquísimo porque me habrás mandado ya tantos pisotones, aunque muy debilitos. Es el colmo de mi felicidad. Me encanta lo que haces cuando finjo que me despido y retiro. Imposible figurarse un gustar y querer tanto, que como me gustas y te quiero. Tuyo, Radamés.'''
+lectura_en = '''I write to you uneasy, doubting I can go to the promenade on the day announced, because of an unforeseen matter. It would be two days later; in any case, when you read this I shall be wild with joy, because you will already have sent me so many treads on the foot, though very feeble ones. It is the height of my happiness. I love what you do when I pretend to take my leave and withdraw. Impossible to imagine liking and loving so much as I like and love you. Yours, Radamés.'''
+nota_es = "En la página, «Me encanta lo que haces cuando» va en cursiva."
+nota_en = "On the page, “Me encanta lo que haces cuando” (I love what you do when) is in italics."
+
+[[anuncio]]
+n = 35
+fecha = "1908-02-27"
+periodico = "Nuevo Mundo"
+pagina = 26
+id = "f1f7ace1-0746-4dcc-884d-be0a35672cd6"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Desde la cama: que le mande señalitas"
+asunto_en = "From his sickbed: send me little signals"
+texto = '''<<Llego en este momento de la>> yiki<<, donde como sabrás he estado un día, y lo primero es salir á llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día en que no ví á mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosin que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, ó bien solamente>> pollihuqip<<; pues ¡me pondría tan contento! Tuyísimo—Radamés.>>'''
+lectura = '''Llego en este momento de la cama, donde como sabrás he estado un día, y lo primero es salir a llevar, para que no te falten, estos renglones. Estoy tristísimo. Ya viste lo mal que se arregló último y sobre todo penúltimo día, en que no vi a mi gusto lo que me es indispensablemente necesario. Bien me conoces y sabes lo mimosín que soy (después de todo como tú quieres y gusta que sea) y mi locura y ambición en lo que es la vida de mi vida. Envíame, te ruego, dos letras, o bien solamente señalitas; pues ¡me pondría tan contento! Tuyísimo, Radamés.'''
+lectura_en = '''I have just got out of bed, where as you will know I have spent a day, and the first thing is to go out and take these lines, so that you do not go without them. I am terribly sad. You saw how badly things went on the last and above all the last day but one, when I did not see as I wished what is indispensably necessary to me. You know me well and you know how affectionate I am (after all, as you want and like me to be), and my madness and ambition in what is the life of my life. Send me, I beg you, two lines, or else just little signals; it would make me so happy! Ever yours, Radamés.'''
+nota_es = "Pide «señalitas»: por las cartas siguientes, son señales que ella pone en sus propios anuncios. Es una deducción."
+nota_en = "He asks for *señalitas*, little signals: from the later letters, they are signs she puts in her own notices. That is a deduction."
+
+[[anuncio]]
+n = 36
+fecha = "1908-03-19"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "3a046d08-9a75-408e-8cf8-99ce9ea4a2ef"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Llegaré el día veintisiete"
+asunto_en = "I shall arrive on the twenty-seventh"
+texto = '''<<Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una>> pollihuqi <<tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste qué>> jociño zui roulqupuogo<<? ¡Qué alegría te dará! pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo—Radamés.>>'''
+lectura = '''Me tiene ya frenética la idea de verte en paseo y en tu palco. ¡Eso es felicidad! ¡Qué daría porque vieras cómo voy pensando en encontrarte y recibimiento cariñoso! No me has mandado ni una señalita tan suplicada y deseada. ¿Por qué, ángel mío? Ya te contaré mi pena. Serán, me parece, últimos renglones estos, pues los del próximo día no podré enviártelos por razón que adivinarás. ¿Entendiste que llegaré día veintisiete? ¡Qué alegría te dará!, pero no la que tendrías si supieras todo lo que te quiere. Es que me trastornas y enloqueces. Tuyísimo esclavo, Radamés.'''
+lectura_en = '''The idea of seeing you on the promenade and in your box already has me frantic. That is happiness! What I would give for you to see how I go about thinking of meeting you and of an affectionate welcome! You have not sent me a single little signal, so begged for and longed for. Why, my angel? I will tell you my sorrow. These will be, I think, the last lines, for those of the next day I shall not be able to send you, for a reason you will guess. Did you understand that I shall arrive on the twenty-seventh? What joy it will give you! but not the joy you would have if you knew how much he loves you. It is that you unsettle me and drive me mad. Your most devoted slave, Radamés.'''
+erratas = { roulqupuogo = "veintisiete" }
+nota_es = "«roulqupuogo» lleva una g donde la clave pide una q: con la g daría «veintisieke». Vista ampliada, la g está impresa así. La tomamos por errata."
+nota_en = "“roulqupuogo” has a g where the key needs a q: with the g it would give “veintisieke”. Enlarged, the g is printed like that. We take it as a misprint."
+
+[[anuncio]]
 n = 2
 fecha = "1908-03-21"
 periodico = "ABC"
@@ -48,6 +198,24 @@ lectura = '''[...] te quiero con toda mi alma y necesito todito lo que [...]'''
 lectura_en = '''[...] I love you with all my soul and I need every bit of what [...]'''
 nota_es = "**No lo hemos visto.** La página solo se puede consultar en los ordenadores de la BNE. Este trozo sale del extracto que enseña el buscador, que lo da escrito al revés."
 nota_en = "**We have not seen it.** The page can only be consulted on the computers inside the library. This fragment comes from the search engine's snippet, which shows it written backwards."
+
+[[anuncio]]
+n = 37
+fecha = "1908-04-30"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "f0ec597a-a0d7-4e00-88c2-b678ca9e42d0"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Aplica clave igual como te advertí»"
+asunto_en = "“Apply the key the same as I warned you”"
+texto = '''<<Decididamente iré saludarte día que por telegrama sabrás.>> Poñi, zui puoqo<<. Cuenta conque iré paseo desde casa B., donde iré á las>> zui yeiqña<<. Si es así ó hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme á tu lado por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo—Radamés.>>'''
+lectura = '''Decididamente iré saludarte día que por telegrama sabrás. Será día siete. Cuenta con que iré paseo desde casa B., donde iré a las… día cuatro. Si es así o hubiera variación te lo avisaré por telegrama, quizás como mejor en el de tu hermanito. Estarás al cuidado y aplica clave igual como te advertí. Consumido como nunca por verme a tu lado, por lo que comprenderás. Angustiadísimo sin noticias tuyas cuando tan desesperadamente las deseaba y necesitaba. ¿Ves cómo no comprendes lo que te quiero? Tuyísimo, Radamés.'''
+lectura_en = '''I shall definitely go to greet you on the day you will learn by telegram. It will be day seven. Count on my going to the promenade from house B., where I shall go at the… day four. If so, or if there were a change, I will let you know by telegram, perhaps best in your little brother's. You will be on the lookout, and apply the key the same as I warned you. Consumed as never before to see myself at your side, for what you will understand. Most anguished without news of you when I so desperately wished for and needed it. Do you see how you do not understand how much I love you? Ever yours, Radamés.'''
+nota_es = "Aquí dice él mismo «aplica clave igual como te advertí». «A las… día cuatro» es así en la página: quizá falta la hora. La carta sigue al pie de la columna de al lado, donde va la firma."
+nota_en = "Here he says himself “apply the key the same as I warned you”. “At the… day four” is as printed: perhaps the hour is missing. The letter runs on at the foot of the next column, where the signature is."
 
 [[anuncio]]
 n = 3
@@ -107,6 +275,24 @@ nota_es = "La hoja está muy mal conservada."
 nota_en = "The sheet is in very poor condition."
 
 [[anuncio]]
+n = 38
+fecha = "1908-05-28"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "ca77de5f-d27e-4676-8aa5-2d425e0430ac"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Una señal: un punto después de «María»"
+asunto_en = "A signal: a dot after “María”"
+texto = '''<<Dudo si ir casa B dos horas antes que á la tuya ó desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner>> pollihuqip <<un>> melqa <<después del>> kiñui <<de la>> buñki <<imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?>>'''
+lectura = '''Dudo si ir casa B dos horas antes que a la tuya o desde ella pero volviendo. Duda es porque quisiera quedarme en la tuya hasta cierta fecha; al ir antes no podría, porque alargaría más y chocaría largo paseo. ¿Qué preferirías? Podías decírmelo si me escribieras directamente, como me enloquecería y merece mi sin igual de inmenso y leal cariño. Además no dejes en la general de poner señalitas: un punto después del María de la firma, imposible de chocar. ¿Tú no ves que cada día te quiere más tu Radamés?'''
+lectura_en = '''I am not sure whether to go to house B two hours before going to yours, or from it but on the way back. The doubt is because I would like to stay in yours until a certain time; going earlier I could not, because it would drag on and the long walk would attract notice. Which would you prefer? You could tell me if you wrote to me directly, as would drive me mad and as my matchless, immense and loyal affection deserves. Also, do not fail to put little signals in the general section: a dot after the María of the signature, impossible to notice. Do you not see that every day your Radamés loves you more?'''
+nota_es = "«Punto», «María» y «firma» son del trozo que apartamos y salieron con la clave ya cerrada. Le pide que ponga en la firma de sus anuncios un punto después de «María», como señal. Que «la general» sea la sección general de anuncios es una deducción. No se intenta saber quién es María."
+nota_en = "*Punto*, *María* and *firma* belong to the part we set aside and came out with the key already fixed. He asks her to put a dot after “María” in the signature of her notices, as a signal. That “la general” is the general section of notices is a deduction. No attempt is made to find out who María was."
+
+[[anuncio]]
 n = 6
 fecha = "1908-06-01"
 periodico = "El Liberal"
@@ -158,6 +344,24 @@ nota_es = "Las dos palabras dudosas parecen impresas «otreuf» y «s3n4»."
 nota_en = "The two doubtful words seem to be printed “otreuf” and “s3n4”."
 
 [[anuncio]]
+n = 39
+fecha = "1908-07-02"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "471b4b5f-1dd6-43fc-adfa-6b1ddd34c2d7"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Cuatro meses lejos: una rayita cada día"
+asunto_en = "Four months apart: a little stroke for each day"
+texto = '''<<No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de tí y aun á la mitad de lo que estaré y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar á tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar que serán de>> kopop yeiqña<<, cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mi quieras y necesites. Tuyísimo—Radamés.>>'''
+lectura = '''No puedo vencer tristeza que por más que disimulo me la conocen. Me destroza completamente verme tan lejos de ti y aun a la mitad de lo que estaré, y peor todavía la tan larga ausencia que nos separa, cuando como nunca deliro por estar a tu lado. Creo hallar consuelo haciendo una rayita cada día de los que han de pasar, que serán de meses cuatro: cuéntalos. Que pienses mucho en el cariño que tienes en mí, dispuesto siempre hasta con mi vida para servirte en lo que de mí quieras y necesites. Tuyísimo, Radamés.'''
+lectura_en = '''I cannot overcome a sadness which, however much I hide it, people notice. It utterly destroys me to find myself so far from you, and not even halfway through what I shall be, and worse still the so long absence that separates us, when more than ever I am delirious to be at your side. I think I find comfort in making a little stroke for each of the days that have to pass, which will be four months' worth: count them. May you think a lot about the affection you have in me, ready always, even with my life, to serve you in whatever you want and need of me. Ever yours, Radamés.'''
+nota_es = "«De meses cuatro» va así, en ese orden."
+nota_en = "“De meses cuatro” (of months four) is in that order."
+
+[[anuncio]]
 n = 9
 fecha = "1908-07-18"
 periodico = "El Liberal"
@@ -178,6 +382,24 @@ nota_es = "La «p.» que está «caída» podría ser una persiana, pero es solo
 nota_en = "The “p.” that is “down” might be a blind (*persiana*), but that is only a guess. “2nd”, “3rd” and “second” come back in other notices, and we do not know what they count."
 
 [[anuncio]]
+n = 40
+fecha = "1908-07-30"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "86220e7e-cd6d-474a-8763-8c6617754938"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Creo sea reclamo del semanario»"
+asunto_en = "“I think it is an advertisement of the weekly”"
+texto = '''<<Imposible comprendas lo que pasa por mí cuando veo>> pollihuqip<<. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas cuando esperaba contestación á mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior ¿qué he de decirte? Creo sea>> ñoyhika <<del>> pokiliñua<<, ¿no opina igual? Todo tuyísimo—Radamés.>>'''
+lectura = '''Imposible comprendas lo que pasa por mí cuando veo señalitas. No sabes, ángel mío, el bien que me haces y alegría que me proporcionas. Así ha sido al verlas en penúltima de tu hermano y además fecha visita, que por cierto ha ido más tarde, lo que me preocupa. En última recibida nada me mandas, cuando esperaba contestación a mi ruego. Supongo no has podido, ¿verdad, encanto de mi vida? Sobre pregunta que me haces en la anterior, ¿qué he de decirte? Creo sea reclamo del semanario, ¿no opina igual? Todo tuyísimo, Radamés.'''
+lectura_en = '''You cannot imagine what I go through when I see little signals. You do not know, my angel, the good you do me and the joy you give me. So it was on seeing them in your brother's last but one, and also the date of the visit, which by the way has moved later, which worries me. In the last one received you send me nothing, when I was expecting an answer to my request. I suppose you have not been able to, have you, delight of my life? As to the question you ask me in the previous one, what am I to tell you? I think it is an advertisement of the weekly; do you not think so too? All ever yours, Radamés.'''
+nota_es = "«Reclamo» y «semanario» son del trozo que apartamos y salieron con la clave ya cerrada. «Reclamo» es aquí un anuncio de propaganda: es una deducción."
+nota_en = "*Reclamo* and *semanario* belong to the part we set aside and came out with the key already fixed. *Reclamo* here means an advertisement; that is a deduction."
+
+[[anuncio]]
 n = 10
 fecha = "1908-08-08"
 periodico = "El Liberal"
@@ -192,6 +414,22 @@ asunto_en = "Ill, he gets up only to see her and place the notice"
 texto = '''D4l3r32 noc oroda t4, 4sp4r5 / em n2ch4 q14, d4s4sp4r5d2 / 4st23; sojel d4 olos v34nd2t4 / d35s {3} 2tr2s p5s4n q14 q134r2 / n2, 5nt4s c2m2 q134r5s em q14 / l5b32s sut d4 23r, odunema / m13 v4rt4 n4c4s3t2, S v4s~ / D2m3ng2 p14d4s s3, f3s3c5 q14 / m2r5l sam se 4nf4rm4d5d im, / litúni oerc ol orep m4d3c5m4- / nt2 1n ramot 5 h23 4mp4z5d2 / h4; tr3st4 m13 3 olam yotse; / 4st2 p2n4r 3 etrev p2r otnavel / em olos, amac ne ítem m4 / c2m4r nis, ll4g14 c15nt2 ne.'''
 lectura = '''En cuanto llegué, sin comer, me metí en cama; solo me levanto por verte y poner esto; estoy malo y muy triste; he empezado hoy a tomar un medicamento, pero lo creo inútil, mi enfermedad es más moral que física; si puedes, domingo [?ves] S; necesito verte muy a menudo, oír de tus labios que me quieras como antes; no quiero que pasen otros 3 días viéndote solo de lejos; estoy desesperado; qué noche me espera; te adoro con delirio.'''
 lectura_en = '''As soon as I arrived, without eating, I went to bed; I get up only to see you and to place this; I am ill and very sad; today I have begun to take a medicine, but I think it useless, my illness is more of the spirit than of the body; if you can, on Sunday [?go to] S; I need to see you very often, to hear from your lips that you love me as before; I do not want another 3 days to go by seeing you only from afar; I am desperate; what a night awaits me; I adore you with delirium.'''
+
+[[anuncio]]
+n = 41
+fecha = "1908-08-20"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "e4e8040b-659a-4b52-b5aa-80a5674a951a"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Tampoco le manda señalitas"
+asunto_en = "No little signals from her either"
+texto = '''<<Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente á cambio de>> pollihuqip <<que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero, te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo—Radamés.>>'''
+lectura = '''Como nunca pierdo esperanza tan deseadísima de que me escribas, tuve malísimo rato y me causa pena muy grande ver no ha sido así. Lo esperaba doblemente a cambio de señalitas, que tampoco envías. En fin, que ya no quieres darme esa tan inmensa alegría que hoy la tengo, pero loca, por motivo que sabrás. ¡Cuánto disfruté al anunciártelo pensando en tu impresión! Aún es inseguro. Por mensajero te precisaré tarde que vaya teatro, pero tomaré otro palco y después iré al tuyo. Todo tuyísimo, Radamés.'''
+lectura_en = '''As I never lose the so longed-for hope that you will write to me, I had a very bad time, and it grieves me greatly to see it has not been so. I was expecting it doubly, in exchange for little signals, which you do not send either. Well, you no longer want to give me that so immense joy, which today I have, and madly, for a reason you will know. How I enjoyed announcing it to you, thinking of your reaction! It is still uncertain. By messenger I will tell you exactly the evening I go to the theatre, but I shall take another box and afterwards go to yours. All ever yours, Radamés.'''
 
 [[anuncio]]
 n = 11
@@ -209,6 +447,22 @@ texto = '''Odazortsed abatse, c5b5ll2 / 5m3~ ne rilas p1d4 on. C2lm2 / le se y5,
 lectura = '''Es indudable que cuanto más te veo más te quiero; se une más todo mi ser con el tuyo ideal; eres mi vida, mi alma, la mujer más adorada. Si tardamos S, no te olvides [?paseín]; necesito verte para poder vivir; no me olvides ni [un] instante, nena mía. Mira que eres dueña del cariño más extraordinario que imaginarte puedes. En la siesta de ayer soñé contigo; ya es el colmo. No pude salir en [?mi] caballo, estaba destrozado.'''
 lectura_en = '''There is no doubt that the more I see you the more I love you; my whole being becomes more one with your ideal self; you are my life, my soul, the most adored of women. If we are late at S, do not forget the [?little walk]; I need to see you in order to live; do not forget me for [an] instant, my girl. See, you are mistress of the most extraordinary affection you can imagine. In yesterday's siesta I dreamed of you; that beats everything. I could not go out on [?my] horse, it was worn out.'''
 erratas = { 5m3 = "mi", 1nst5nt4 = "instante" }
+
+[[anuncio]]
+n = 42
+fecha = "1908-08-27"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "6529eb61-08bc-4fd5-b2c2-60126ef65b46"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«He sabido estabas mala»"
+asunto_en = "“I have learnt you were ill”"
+texto = '''<<Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora que he sabido>> opqixip kihi<<. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance é importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu—Radamés.>>'''
+lectura = '''Si solo el hecho de lo que supondrás me refiero me causa siempre alegría incomparable, no puedo decirte consuelo además de ahora, que he sabido estabas mala. ¡Parece increíble cómo se ha arreglado! De no haber sido así muchísimo hubiera sufrido, pues como no me fío exactitud detalles que recibo, no puedo juzgar alcance e importancia asunto y mi cabeza es una loquera. Sin embargo aún hoy nada puedo asegurar, y si no resulta factible, entonces será sufrir y tristeza. Que me quieras casi tanto como te idolatra y devora tu Radamés.'''
+lectura_en = '''If the mere fact I mean, which you will guess, always gives me incomparable joy, I cannot tell you the comfort, besides, now that I have learnt you were ill. It seems incredible how it has worked out! Had it not been so I would have suffered very much, for as I do not trust the accuracy of the details I receive, I cannot judge the scope and importance of the matter, and my head is in a whirl. Even so, today I can still promise nothing, and if it does not prove feasible, then it will be suffering and sadness. May you love me almost as much as your Radamés idolises and devours you.'''
 
 [[anuncio]]
 n = 12
@@ -407,6 +661,25 @@ nota_es = "Aquí solo va en clave lo comprometido: la hora, el lugar y el modo d
 nota_en = "Here only the risky part is hidden: the hour, the place and how to throw the letter. We suppose the sand was there to give it weight."
 
 [[anuncio]]
+n = 43
+fecha = "1909-02-04"
+periodico = "Nuevo Mundo"
+pagina = 36
+id = "dcf1abb9-75b3-4236-af34-ce4392fc8eb0"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Al recibirme con la cabecita torcida»"
+asunto_en = "“When you greet me with your little head tilted”"
+texto = '''<<Te escribo~ ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos du encontrarme. ¿Qué sería si verdaderamente comprendieras lo que>> lilzul kukapul <<te quiere, la felicidad que en tí tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la>> yixoyuqi, qañyuzi<<. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu—Radamés.>>'''
+lectura = '''Te escribo ya hoy en el colmo de mi felicidad única. Voy en el tranvía rebosando alegría y pensando en la tuya y lo que estarás también pensando y contando minutos de encontrarme. ¿Qué sería si verdaderamente comprendieras lo que Nandín mimosín te quiere, la felicidad que en ti tiene y lo que con frenesí horrible le gustas? En fin, imposible delirio semejante bajo todos esos conceptos. Que estés en tu palco, pues sabes mi ilusión al recibirme con la cabecita torcida. ¡Cuánto me quieres! ¿Verdad? Tuyísimo tu Radamés.'''
+lectura_en = '''I write to you today at the height of my unique happiness. I am on the tram, overflowing with joy and thinking of yours and of what you too will be thinking, counting the minutes until we meet. What would it be if you truly understood how much fond Nandín loves you, the happiness he has in you and how frenziedly he likes you? Well, such delirium is impossible in every respect. Be in your box, for you know my delight when you greet me with your little head tilted. How you love me! Don't you? Ever your own Radamés.'''
+erratas = { du = "de" }
+nota_es = "«Nandín» parece un apodo; no se intenta saber de quién. «Mimosín» lo usa él en claro el 27 de febrero de 1908 («lo mimosin que soy»). Donde leemos «escribo» la r parece una l en la página, y «du» está impreso así."
+nota_en = "*Nandín* looks like a nickname; no attempt is made to find out whose. He uses *mimosín* (fond, cuddly) in clear on 27 February 1908. Where we read *escribo* the r looks like an l on the page, and *du* is printed like that."
+
+[[anuncio]]
 n = 23
 fecha = "1909-07-25"
 periodico = "El Liberal"
@@ -441,6 +714,25 @@ lectura = '''Aún no está en mi poder por no haber llegado L. C.; espero será 
 lectura_en = '''It is not yet in my hands because it has not reached L. C.; I hope it will be today; unlucky even in this; for I long for it with mad impatience. Yesterday afternoon I had a heart attack, I was suffocating by the moment, and up to the time of placing this, 6 in the afternoon, I am not well, although better. Do not forget me for a moment; see how I adore you with the most delirious affection.'''
 nota_es = "«L. C.» es probablemente la Lista de Correos: es una deducción."
 nota_en = "“L. C.” is probably *Lista de Correos* (poste restante); that is a deduction."
+
+[[anuncio]]
+n = 44
+fecha = "1909-12-09"
+periodico = "Nuevo Mundo"
+pagina = 38
+id = "a3757012-5726-4773-9b40-b3414a1096f3"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Será casi seguro diez»"
+asunto_en = "“It will almost certainly be the tenth”"
+texto = '''<<En el abatimiento que tengo por razón que sabes, al encontrarme>> pollihuquip <<cuando y donde menos podía esperarlas me dió verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar á estar junto á tí, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes>> boydi<<. Será casi seguro>> zuov<<. Tuyísimo—Radamés.>>'''
+lectura = '''En el abatimiento que tengo por razón que sabes, al encontrarme señalitas cuando y donde menos podía esperarlas me dio verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar a estar junto a ti, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes fecha. Será casi seguro diez. Tuyísimo, Radamés.'''
+lectura_en = '''In the dejection I am in for the reason you know, finding little signals when and where I could least expect them filled me with real delirium, for what I feel when I see any token of your affection is beyond measure. Afterwards I wondered whether they were by chance. I shall go mad with joy from house C. at the happiness of being next to you, but with the sorrow of no longer seeing what made me so very happy a year ago now, which was maddeningly as never before. I will tell you the date, exactly, where you know. It will almost certainly be the tenth. Ever yours, Radamés.'''
+erratas = { pollihuquip = "señalitas" }
+nota_es = "«pollihuquip» lleva una u de más: la clave da «señalitias». Es la última carta de Radamés con clave que hemos visto."
+nota_en = "“pollihuquip” has one u too many: the key gives “señalitias”. It is the last letter from Radamés with cipher words that we have seen."
 
 [[anuncio]]
 n = 25

@@ -10,7 +10,24 @@ CLAVE = {
     "A":  dict(zip("12345", "aeiou")),
     "A+": dict(zip("123457890", "aeiou" "rstn")),
     "reves": {},
+    "radames": {},
+    "invertido": {},
+    "desconocida": {},
 }
+VOC = ["a", "e", "i", "o", "u"]
+CONS = ["b", "c", "d", "f", "g", "h", "j", "k", "l", "ll", "m", "n", "ñ", "p", "q", "r", "s", "t", "v", "x", "y", "z"]
+INV25 = list("abcdefghijlmnñopqrstuvxyz")
+
+def radames(p):
+    """Radamés (Nuevo Mundo, 1908-1909): vocal dos puestos atrás, consonante tres adelante, con «ll» como letra."""
+    out = []
+    for t in re.findall(r"ll|.", p):
+        out.append(VOC[(VOC.index(t) - 2) % 5] if t in VOC else CONS[(CONS.index(t) + 3) % 22] if t in CONS else t)
+    return "".join(out)
+
+def invertido(p):
+    """C. (Nuevo Mundo, 1907): a = z, b = y… en un alfabeto de 25 letras sin k ni w."""
+    return "".join(INV25[24 - INV25.index(c)] if c in INV25 else c for c in p)
 
 def llano(p):
     p = unicodedata.normalize("NFD", p.lower().replace("ñ", "\0"))
@@ -19,6 +36,10 @@ def llano(p):
 
 def palabra(p, a, clave):
     """Lo que da la clave para una palabra impresa (ya sin puntuación)."""
+    if a["sistema"] == "radames":
+        return radames(p)
+    if a["sistema"] == "invertido":
+        return invertido(p)
     if any(c in clave for c in p):
         return "".join(clave.get(c, c) for c in p)
     if a["modo"] == "normal":
@@ -75,11 +96,14 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert [a["n"] for a in datos] == list(range(1, 29)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 45)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:
             print(f"{a['n']:>2} {a['fecha']}  sin texto: no se ha visto la página")
+            continue
+        if a["sistema"] == "desconocida":
+            print(f"{a['n']:>2} {a['fecha']}  sin leer: no se conoce la clave")
             continue
         d = descifrar(a)
         da = [suena(llano(x)) for _, x, e in d if x is not None and llano(x)]
@@ -89,7 +113,9 @@ def main():
             s = re.sub(r"\bpor que\b", "porque", s).replace("a pesar", "apesar")
             v[:] = s.split()
         h, e = sum(x[2] == "sin leer" for x in d), sum(x[2] == "errata" for x in d)
-        difs = [(da[i:j], dice[k:l]) for o, i, j, k, l in difflib.SequenceMatcher(None, da, dice, False).get_opcodes() if o != "equal"]
+        # una diferencia que solo es de espacios («deti» / «de ti») no cuenta: las letras son las mismas
+        difs = [(da[i:j], dice[k:l]) for o, i, j, k, l in difflib.SequenceMatcher(None, da, dice, False).get_opcodes()
+                if o != "equal" and "".join(da[i:j]) != "".join(dice[k:l])]
         tot += len(d); huecos += h; erratas += e; malos += len(difs)
         print(f"{a['n']:>2} {a['fecha']}  {len(d):>3} palabras, {h} sin leer, {e} erratas  {'BIEN' if not difs else 'REVISAR ' + str(difs)}")
         if "--todo" in sys.argv:
