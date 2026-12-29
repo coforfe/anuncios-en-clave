@@ -361,13 +361,12 @@ grupo = "serie"
 firma = "H. de S."
 asunto_es = "¿Tendrá miedo al agua, como ayer?"
 asunto_en = "Is she afraid of the rain, as yesterday?"
-texto = '''Oroda et y2 q14 ol c2mpr4n~- / d4r5s j5m5s, n1nc5; rey5~ / c2m2 5g15 la odeim t34n4s ...~ / h23 q14 se is etrev d4 4sp4r5n~- / z5 al noc h3c4 q14 ol 4xpl3c5- / t4.—<<H. de S.>>'''
-lectura = '''Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.'''
-lectura_en = '''Understand what I did in the hope of seeing you, if today [...] you are afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.'''
+texto = '''Oroda et y2 q14 ol c2mpr4n~- / d4r5s j5m5s, n1nc5; rey5~ / c2m2 5g15 la odeim t34n4s on~ / h23 q14 se is etrev d4 4sp4r5n~- / z5 al noc h3c4 q14 ol 4xpl3c5- / t4.—<<H. de S.>>'''
+lectura = '''Explícate lo que hice con la esperanza de verte, si es que hoy [?no] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.'''
+lectura_en = '''Understand what I did in the hope of seeing you, if today you are [?not] afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.'''
 erratas = { rey5 = "ayer" }
-sin_leer = ["..."]
-nota_es = "La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros."
-nota_en = "The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us."
+nota_es = "La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros. Del «no» solo se ve media «o» de `on`: es probable por el hueco y por el sentido, pero no seguro."
+nota_en = "The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us. Of the word “no” (not) only half the “o” of `on` can be seen: it is likely from the gap and the sense, but not certain."
 
 [[anuncio]]
 n = 21

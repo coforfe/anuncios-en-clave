@@ -359,17 +359,17 @@ c5s3. 4scr3b4m4.
 ```text
 Oroda et y2 q14 ol c2mpr4n(?)-
 d4r5s j5m5s, n1nc5; rey5(?)
-c2m2 5g15 la odeim t34n4s ...(?)
+c2m2 5g15 la odeim t34n4s on(?)
 h23 q14 se is etrev d4 4sp4r5n(?)-
 z5 al noc h3c4 q14 ol 4xpl3c5-
 t4.—H. de S.
 ```
 
-**Lectura.** Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
+**Lectura.** Explícate lo que hice con la esperanza de verte, si es que hoy [?no] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
 
 Leído como errata o con otra grafía: `rey5` → «ayer».
 
-La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros.
+La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros. Del «no» solo se ve media «o» de `on`: es probable por el hueco y por el sentido, pero no seguro.
 
 ## 21. 1908-12-28, *El Liberal*, p. 6
 

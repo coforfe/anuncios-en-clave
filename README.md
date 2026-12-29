@@ -68,7 +68,7 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 | 17 | 4&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He asks why she is sad](#a17) | 26 | All |
 | 18 | 9&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Happy are those who can talk every day](#a18) | 39 | All |
 | 19 | 24&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He looked for her most of the afternoon](#a19) | 42 | All |
-| 20 | 16&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Is she afraid of the rain, as yesterday?](#a20) | 30 | Almost&nbsp;all |
+| 20 | 16&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Is she afraid of the rain, as yesterday?](#a20) | 31 | Almost&nbsp;all |
 | 21 | 28&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [He asks to meet in the morning, to talk longer](#a21) | 49 | All |
 | 22 | 20&nbsp;Jan&nbsp;1909 | *El&nbsp;Liberal* | — | [How to pick up a letter at midnight](#a22) | 48 | Almost&nbsp;all |
 | 23 | 25&nbsp;Jul&nbsp;1909 | *El&nbsp;Liberal* | — | [He went to see her and she was not there](#a23) | 39 | Almost&nbsp;all |
@@ -731,7 +731,7 @@ c5s3. 4scr3b4m4.
 ### 20 · 16 December 1908 · Is she afraid of the rain, as yesterday?
 
 **El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
-*Signed: H. de S. · Love message · Key: 54321, backwards · 30 words*
+*Signed: H. de S. · Love message · Key: 54321, backwards · 31 words*
 
 <p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&amp;page=4"><img src="docs/img/20_1908-12-16.png" alt="Clipping of the notice in El Liberal, 16 December 1908"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 16 December 1908, p. 4, CC BY 4.0; cropped.</sub></p>
 
@@ -740,7 +740,7 @@ c5s3. 4scr3b4m4.
 ```text
 Oroda et y2 q14 ol c2mpr4n(?)-
 d4r5s j5m5s, n1nc5; rey5(?)
-c2m2 5g15 la odeim t34n4s ...(?)
+c2m2 5g15 la odeim t34n4s on(?)
 h23 q14 se is etrev d4 4sp4r5n(?)-
 z5 al noc h3c4 q14 ol 4xpl3c5-
 t4.—H. de S.
@@ -748,11 +748,11 @@ t4.—H. de S.
 
 **What it says**
 
-> Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
+> Explícate lo que hice con la esperanza de verte, si es que hoy [?no] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
 >
-> *Understand what I did in the hope of seeing you, if today [...] you are afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.*
+> *Understand what I did in the hope of seeing you, if today you are [?not] afraid of the water as yesterday; never, never will you understand how I adore you. H. de S.*
 
-The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us.
+The library's image is cut off on the right and some line endings are missing; the letters at those points are supplied by us. Of the word “no” (not) only half the “o” of `on` can be seen: it is likely from the gap and the sense, but not certain.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4) · [↑ All the notices](#todos)
 
@@ -1145,8 +1145,8 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 27 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 1,438 printed words, 17 are unread and 19 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **All or almost.** 14 notices are read in full. The others have some gap or one of the 13 doubtful words, marked with [?].
+- **Checked.** The 27 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 1,438 printed words, 16 are unread and 19 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **All or almost.** 14 notices are read in full. The others have some gap or one of the 14 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched](#despues)). Few keys were tried, all of them simple.

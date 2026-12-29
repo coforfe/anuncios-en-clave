@@ -68,7 +68,7 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 | 17 | 4&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Le pregunta por qué está triste](#a17) | 26 | Entero |
 | 18 | 9&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Dichosos los que pueden hablar todos los días](#a18) | 39 | Entero |
 | 19 | 24&nbsp;oct&nbsp;1908 | *El&nbsp;Liberal* | — | [La buscó casi toda la tarde](#a19) | 42 | Entero |
-| 20 | 16&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [¿Tendrá miedo al agua, como ayer?](#a20) | 30 | Casi&nbsp;entero |
+| 20 | 16&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [¿Tendrá miedo al agua, como ayer?](#a20) | 31 | Casi&nbsp;entero |
 | 21 | 28&nbsp;dic&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Le pide verse por la mañana para hablar más](#a21) | 49 | Entero |
 | 22 | 20&nbsp;ene&nbsp;1909 | *El&nbsp;Liberal* | — | [Cómo recoger una carta a medianoche](#a22) | 48 | Casi&nbsp;entero |
 | 23 | 25&nbsp;jul&nbsp;1909 | *El&nbsp;Liberal* | — | [Fue a verla y no estaba](#a23) | 39 | Casi&nbsp;entero |
@@ -693,7 +693,7 @@ c5s3. 4scr3b4m4.
 ### 20 · 16 de diciembre de 1908 · ¿Tendrá miedo al agua, como ayer?
 
 **El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
-*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 30 palabras*
+*Firma: H. de S. · Mensaje de amor · Clave: 54321 y revés · 31 palabras*
 
 <p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&amp;page=4"><img src="docs/img/20_1908-12-16.png" alt="Recorte del anuncio en El Liberal, 16 de diciembre de 1908"></a><br><sub>Foto: Biblioteca Nacional de España, El Liberal, 16 de diciembre de 1908, p. 4, CC BY 4.0; recortada.</sub></p>
 
@@ -702,7 +702,7 @@ c5s3. 4scr3b4m4.
 ```text
 Oroda et y2 q14 ol c2mpr4n(?)-
 d4r5s j5m5s, n1nc5; rey5(?)
-c2m2 5g15 la odeim t34n4s ...(?)
+c2m2 5g15 la odeim t34n4s on(?)
 h23 q14 se is etrev d4 4sp4r5n(?)-
 z5 al noc h3c4 q14 ol 4xpl3c5-
 t4.—H. de S.
@@ -710,9 +710,9 @@ t4.—H. de S.
 
 **Qué dice**
 
-> Explícate lo que hice con la esperanza de verte, si es que hoy [...] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
+> Explícate lo que hice con la esperanza de verte, si es que hoy [?no] tienes miedo al agua como ayer; nunca, jamás comprenderás lo que yo te adoro. H. de S.
 
-La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros.
+La imagen de la BNE está cortada por la derecha y falta el final de algunos renglones; las letras de esos finales las ponemos nosotros. Del «no» solo se ve media «o» de `on`: es probable por el hueco y por el sentido, pero no seguro.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4) · [↑ Todos los anuncios](#todos)
 
@@ -1057,8 +1057,8 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los 27 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.438 palabras impresas, 17 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
-- **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 13 palabras dudosas, marcadas con [?].
+- **Comprobado.** Los 27 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 1.438 palabras impresas, 16 están sin leer y 19 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Entero o casi.** 14 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 14 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H.
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado](#despues)). Se probaron pocas claves, todas sencillas.
