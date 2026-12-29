@@ -4,7 +4,7 @@
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **44 notices in cipher** we have found in the Spanish press before the Civil War: 42 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **48 notices in cipher** we have found in the Spanish press before the Civil War: 46 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 
@@ -14,7 +14,7 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at 43 of the 44 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at 47 of the 48 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
@@ -28,7 +28,7 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 54321, backwards** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Words with numbers run forwards; words without numbers run backwards. And the message is read starting from the end. | `c2m2 erpmeis` → siempre como | 4 to 24 |
 | **Numbers 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Only in some words; the rest is in clear. | `c1r3ñ4` → cariño | 27 and 28 |
 | **Numbers 12345 and 7890** | As above, plus 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
-| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 44 |
+| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 |
 | **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29 and 30 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
@@ -51,7 +51,7 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 44 are those in *Nuevo Mundo*, which came later.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 48 are those in *Nuevo Mundo*, which came later.
 
 | No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
@@ -63,6 +63,7 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 33 | 23&nbsp;Jan&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [I shall arrive on the twenty-fifth](#a33) | 66 | All |
 | 34 | 30&nbsp;Jan&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [So many treads on the foot, though very feeble ones](#a34) | 67 | All |
 | 35 | 27&nbsp;Feb&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [From his sickbed: send me little signals](#a35) | 105 | All |
+| 45 | 5&nbsp;Mar&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [“On day twenty-seven I shall come”](#a45) | 98 | All |
 | 36 | 19&nbsp;Mar&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [I shall arrive on the twenty-seventh](#a36) | 97 | All |
 | 2 | 21&nbsp;Mar&nbsp;1908 | *ABC* | — | [A declaration of love (only a fragment is known)](#a2) | — | A&nbsp;fragment |
 | 37 | 30&nbsp;Apr&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [“Apply the key the same as I warned you”](#a37) | 86 | All |
@@ -88,12 +89,15 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 17 | 4&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He asks why she is sad](#a17) | 26 | All |
 | 18 | 9&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [Happy are those who can talk every day](#a18) | 39 | All |
 | 19 | 24&nbsp;Oct&nbsp;1908 | *El&nbsp;Liberal* | — | [He looked for her most of the afternoon](#a19) | 42 | All |
+| 46 | 26&nbsp;Nov&nbsp;1908 | *Nuevo&nbsp;Mundo* | Radamés | [Let the tread on the foot be an enormous one](#a46) | 54 | All |
 | 20 | 16&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [Is she afraid of the rain, as yesterday?](#a20) | 31 | Almost&nbsp;all |
 | 21 | 28&nbsp;Dec&nbsp;1908 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;S. | [He asks to meet in the morning, to talk longer](#a21) | 49 | All |
 | 22 | 20&nbsp;Jan&nbsp;1909 | *El&nbsp;Liberal* | — | [How to pick up a letter at midnight](#a22) | 48 | Almost&nbsp;all |
 | 43 | 4&nbsp;Feb&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“When you greet me with your little head tilted”](#a43) | 89 | All |
 | 23 | 25&nbsp;Jul&nbsp;1909 | *El&nbsp;Liberal* | — | [He went to see her and she was not there](#a23) | 39 | Almost&nbsp;all |
+| 47 | 5&nbsp;Aug&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [An anonymous telegram](#a47) | 88 | All |
 | 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 62 | All |
+| 48 | 21&nbsp;Oct&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“The ever feeble tread on the foot”](#a48) | 50 | All |
 | 44 | 9&nbsp;Dec&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“It will almost certainly be the tenth”](#a44) | 91 | All |
 | 25 | 22&nbsp;Feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo complains to Pura](#a25) | 21 | Almost&nbsp;all |
 | 26 | 12&nbsp;Apr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [All in clear except the kiss](#a26) | 66 | All |
@@ -106,12 +110,12 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: 42.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
+**Love letters: 46.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
 - **C., in *Nuevo Mundo*, 1907** ([29](#a29) and [30](#a30)). Notices almost wholly in cipher, signed “C.” and written in the feminine. Both sit just below a letter from Radamés. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later.
-- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [44](#a44)). 12 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the 12 that have words in cipher and that we have seen on the page.
+- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [48](#a48)). 16 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the 16 that have words in cipher and that we have seen on the page.
 - **The other four stand alone:** [1](#a1), [2](#a2), [25](#a25) and [26](#a26).
 
 **Unread: 2.** One from C. in 1908 ([31](#a31)), which only ends in clear (“conseguiremos. Siempre”, we shall manage it. Always), and fifteen unsigned groups of letters ([32](#a32)).
@@ -369,6 +373,35 @@ On the page, “Me encanta lo que haces cuando” (I love what you do when) is i
 He asks for *señalitas*, little signals: from the later letters, they are signs she puts in her own notices. That is a deduction.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f1f7ace1-0746-4dcc-884d-be0a35672cd6&page=26) · [↑ All the notices](#todos)
+
+---
+
+<a id="a45"></a>
+
+### 45 · 5 March 1908 · “On day twenty-seven I shall come”
+
+**Nuevo Mundo**, Madrid, p. 30 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 98 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=2a8ecb05-8179-4f33-944b-ed3ca3dd40bb&amp;page=30"><img src="docs/img/45_1908-03-05.png" alt="Clipping of the notice in Nuevo Mundo, 5 March 1908"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 5 March 1908, p. 30, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento. **Zui** **roulqupuoqo** **uño**. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo—Radamés.
+
+</details>
+
+**What it says**
+
+> Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy, como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento. Día veintisiete iré. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo, Radamés.
+
+**In English**
+
+> *As my whole life is set on giving you every satisfaction I can, some days ago I planned and announced to you the day on which I count on seeing you on the promenade. I long for it, if that were possible, more than other times, for I am, as I have told you, very sad: you know why. How much I crave and need your affection cannot be measured, but to what degree! You would see it, like what my love was and the madness of my happiness and of being in love. On day twenty-seven I shall come. In case you do not understand it, I will tell you where you know. Ever yours, Radamés.*
+
+We saw it on the page after the key was fixed, like numbers 46 to 48. *Iré* (I shall come) is a new word and came out with the key unchanged. Here “roulqupuoqo” is printed correctly, with a q, and gives *veintisiete*; in number 36 the same word has a g.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=2a8ecb05-8179-4f33-944b-ed3ca3dd40bb&page=30) · [↑ All the notices](#todos)
 
 ---
 
@@ -1153,6 +1186,35 @@ c5s3. 4scr3b4m4.
 
 ---
 
+<a id="a46"></a>
+
+### 46 · 26 November 1908 · Let the tread on the foot be an enormous one
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 54 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=32ab6c40-b6fd-401e-af53-9a2e13f41c9c&amp;page=34"><img src="docs/img/46_1908-11-26.png" alt="Clipping of the notice in Nuevo Mundo, 26 November 1908"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 26 November 1908, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Cuando leas estas líneas podrás aún enviarme el **mupaqal**, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo—Radamés.
+
+</details>
+
+**What it says**
+
+> Cuando leas estas líneas podrás aún enviarme el pisotón, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo, Radamés.
+
+**In English**
+
+> *When you read these lines you will still be able to send me the tread on the foot, but let it be an enormous one, for I shall be very sad again for the reason you can understand, and your affection and its memory, when I do not see you, are the only comfort of my life. Is it not true that you know the delirium and madness with which I love you? Ever yours, Radamés.*
+
+The only word in cipher, *pisotón* (tread on the foot), already appeared in number 34, so it does not test the key. On the page the signature has a short hyphen: “Tuyísimo-Radamés”.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=32ab6c40-b6fd-401e-af53-9a2e13f41c9c&page=34) · [↑ All the notices](#todos)
+
+---
+
 <a id="a20"></a>
 
 ### 20 · 16 December 1908 · Is she afraid of the rain, as yesterday?
@@ -1315,6 +1377,35 @@ yotse
 
 ---
 
+<a id="a47"></a>
+
+### 47 · 5 August 1909 · An anonymous telegram
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 88 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=19112696-8af3-4e6a-8369-baf49d69089e&amp;page=34"><img src="docs/img/47_1909-08-05.png" alt="Clipping of the notice in Nuevo Mundo, 5 August 1909"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 5 August 1909, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Me causó impresión grandísima telegrama **ilaluka**. Quedó disgustadísimo y con duda si lo vió ó ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente á **yolqñih(?)** creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta y como no veo ni **pollihuqip** me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por tí, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu—Radamés.
+
+</details>
+
+**What it says**
+
+> Me causó impresión grandísima telegrama anónimo. Quedó disgustadísimo y con duda si lo vio o ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente a central creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta, y como no veo ni señalitas me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por ti, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu Radamés.
+
+**In English**
+
+> *An anonymous telegram made a very great impression on me. He was most displeased, and in doubt whether your uncle saw it or does not know of it. Its origin is beyond doubt. Your uncle had warned him of it since what happened. I have gone to the central office more often, thinking that because of this I would have what I have always so hoped for, and was most grieved at its absence; and as I do not see even little signals, I go mad wondering whether it will be continued coldness towards one who every day strives more for you, loving you with more rapture, delirium and sincerity. Very much yours, my little angel, your Radamés will always be.*
+
+*Anónimo* (anonymous) and *central* are new words and came out with the key unchanged. “ilaluka” and “pollihuqip” are split across two lines; after “ilalu” there is a raised mark instead of a hyphen. In “yolqñih” the fourth letter looks like a q, but the scan is coarse; with a g it would give “cenkral”. That it means the Central Telegraph Office, because of the telegram in the previous sentence, is a deduction.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=19112696-8af3-4e6a-8369-baf49d69089e&page=34) · [↑ All the notices](#todos)
+
+---
+
 <a id="a24"></a>
 
 ### 24 · 8 August 1909 · A heart attack, and a letter that does not arrive
@@ -1350,6 +1441,35 @@ t5rd4 reya.
 “L. C.” is probably *Lista de Correos* (poste restante); that is a deduction.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6) · [↑ All the notices](#todos)
+
+---
+
+<a id="a48"></a>
+
+### 48 · 21 October 1909 · “The ever feeble tread on the foot”
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 50 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=f04ff78b-f850-42f2-80f8-44c6ffa620e8&amp;page=34"><img src="docs/img/48_1909-10-21.png" alt="Clipping of the notice in Nuevo Mundo, 21 October 1909"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 21 October 1909, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme al leer estos renglones el siempre débil **mupaqal** para el fuertísimo que ambiciono. Tú no puedes ambicionar nada pues tienes á rebosamiento cuanto puedes desear de tu enamoradísimo—Radamés.
+
+</details>
+
+**What it says**
+
+> Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme, al leer estos renglones, el siempre débil pisotón para el fuertísimo que ambiciono. Tú no puedes ambicionar nada, pues tienes a rebosamiento cuanto puedes desear de tu enamoradísimo Radamés.
+
+**In English**
+
+> *I write to you with joy for the reason you know, but which you cannot measure because you have not felt it. I think that on reading these lines you can now send me the ever feeble tread on the foot, for the very strong one I long for. You can long for nothing, for you have in abundance all you can wish for from your most loving Radamés.*
+
+As in number 46, the only word in cipher is *pisotón*, which was already known.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f04ff78b-f850-42f2-80f8-44c6ffa620e8&page=34) · [↑ All the notices](#todos)
 
 ---
 
@@ -1612,7 +1732,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
-| *Nuevo Mundo* | 16 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
+| *Nuevo Mundo* | 20 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
 | *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
@@ -1633,9 +1753,9 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 43 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,520 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
-- **All or almost.** 27 notices are read in full. The others have some gap or one of the 12 doubtful words, marked with [?].
+- **Checked.** The 47 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,806 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
+- **All or almost.** 31 notices are read in full. The others have some gap or one of the 12 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.

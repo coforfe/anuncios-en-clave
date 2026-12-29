@@ -115,6 +115,18 @@ Llego en este momento de la yiki, donde como sabrás he estado un día, y lo pri
 
 Pide «señalitas»: por las cartas siguientes, son señales que ella pone en sus propios anuncios. Es una deducción.
 
+## 45. 1908-03-05, *Nuevo Mundo*, p. 30
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=2a8ecb05-8179-4f33-944b-ed3ca3dd40bb&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento. Zui roulqupuoqo uño. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo—Radamés.
+```
+
+**Lectura.** Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy, como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento. Día veintisiete iré. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo, Radamés.
+
+La vimos en la imagen después de cerrar la clave, como las fichas 46 a 48. «Iré» es una palabra nueva y salió con la clave sin tocar. Aquí «roulqupuoqo» está bien impreso, con q, y da «veintisiete»; en la ficha 36 la misma palabra lleva una g.
+
 ## 36. 1908-03-19, *Nuevo Mundo*, p. 30
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=3a046d08-9a75-408e-8cf8-99ce9ea4a2ef&page=30) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
@@ -527,6 +539,18 @@ c5s3. 4scr3b4m4.
 
 **Lectura.** Buen día ayer, no sé si resistiré muchos así. A pesar de que me aseguraste que no irías C, estuve de 6 1/4 a 7. ¿No pudiste 2.ª? Escríbeme. Casi toda [la] tarde buscándote; muy disgustado; te adoro con el delirio de siempre.
 
+## 46. 1908-11-26, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=32ab6c40-b6fd-401e-af53-9a2e13f41c9c&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Cuando leas estas líneas podrás aún enviarme el mupaqal, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo—Radamés.
+```
+
+**Lectura.** Cuando leas estas líneas podrás aún enviarme el pisotón, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo, Radamés.
+
+La única palabra en clave, «pisotón», ya salía en la ficha 34: no sirve para probar la clave. En la página la firma va con guion corto: «Tuyísimo-Radamés».
+
 ## 20. 1908-12-16, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9eb8ce6a-6fce-4401-831f-e90020162de5&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Firma: H. de S.
@@ -620,6 +644,18 @@ yotse
 
 Leído como errata o con otra grafía: `verele` → «verla».
 
+## 47. 1909-08-05, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=19112696-8af3-4e6a-8369-baf49d69089e&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Me causó impresión grandísima telegrama ilaluka. Quedó disgustadísimo y con duda si lo vió ó ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente á yolqñih(?) creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta y como no veo ni pollihuqip me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por tí, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu—Radamés.
+```
+
+**Lectura.** Me causó impresión grandísima telegrama anónimo. Quedó disgustadísimo y con duda si lo vio o ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente a central creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta, y como no veo ni señalitas me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por ti, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu Radamés.
+
+«Anónimo» y «central» son palabras nuevas y salieron con la clave sin tocar. «ilaluka» y «pollihuqip» van partidas entre dos renglones; detrás de «ilalu» hay una marca alta en lugar del guion. En «yolqñih» la cuarta letra parece una q, pero la imagen es basta; con g daría «cenkral». Que sea la Central de Telégrafos, por el telegrama de la frase anterior, es una deducción.
+
 ## 24. 1909-08-08, *El Liberal*, p. 6
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d847c6b2-4369-48f5-8f04-646b7c10b3cb&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u, y al revés · Sin firma
@@ -642,6 +678,18 @@ t5rd4 reya.
 **Lectura.** Aún no está en mi poder por no haber llegado L. C.; espero será hoy; hasta en esto desgracia; pues deseo con loca impaciencia. Ayer tarde me dio un ataque al corazón, me ahogaba por instantes, y hasta ponerte esto, 6 tarde, no estoy bien, aunque mejor. No me olvides ni un momento; mira que te adoro con el más delirante cariño.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
+
+## 48. 1909-10-21, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f04ff78b-f850-42f2-80f8-44c6ffa620e8&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme al leer estos renglones el siempre débil mupaqal para el fuertísimo que ambiciono. Tú no puedes ambicionar nada pues tienes á rebosamiento cuanto puedes desear de tu enamoradísimo—Radamés.
+```
+
+**Lectura.** Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme, al leer estos renglones, el siempre débil pisotón para el fuertísimo que ambiciono. Tú no puedes ambicionar nada, pues tienes a rebosamiento cuanto puedes desear de tu enamoradísimo Radamés.
+
+Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conocía.
 
 ## 44. 1909-12-09, *Nuevo Mundo*, p. 38
 

@@ -130,7 +130,7 @@ nm = sum(a["periodico"] == "Nuevo Mundo" for a in A)
 sinleer = [a for a in A if a["sistema"] == "desconocida"]
 amor = len(A) - len(sinleer)
 rad = [a for a in A if a["grupo"] == "radames"]
-assert (len(A), vistos, len(serie), nm, len(sinleer), len(rad)) == (44, 43, 22, 16, 2, 12)
+assert (len(A), vistos, len(serie), nm, len(sinleer), len(rad)) == (48, 47, 22, 20, 2, 16)
 
 ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (hasta julio de 1936)
 
@@ -162,7 +162,7 @@ Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que
 | **Números 54321, y al revés** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Las palabras con números van hacia delante; las que no llevan números, al revés. Y el mensaje se lee empezando por el final. | `c2m2 erpmeis` → siempre como | 4 a 24 |
 | **Números 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Solo en algunas palabras; el resto va en claro. | `c1r3ñ4` → cariño | 27 y 28 |
 | **Números 12345 y 7890** | Como la anterior, y además 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
-| **Vocales y consonantes corridas** | Cada vocal se escribe con la que va dos puestos después (a → i, e → o, i → u, o → a, u → e). Cada consonante, con la que va tres puestos antes en b c d f g h j k l ll m n ñ p q r s t v x y z, donde la «ll» es una letra. Solo en algunas palabras. | `zui` → día | 33 a 44 |
+| **Vocales y consonantes corridas** | Cada vocal se escribe con la que va dos puestos después (a → i, e → o, i → u, o → a, u → e). Cada consonante, con la que va tres puestos antes en b c d f g h j k l ll m n ñ p q r s t v x y z, donde la «ll» es una letra. Solo en algunas palabras. | `zui` → día | 33 a 48 |
 | **Alfabeto invertido** | a = z, b = y, c = x…, en un alfabeto de 25 letras sin k ni w. Casi todo el anuncio. | `zoñz` → alma | 29 y 30 |
 | **Sin descubrir** | Grupos de letras que no salen con ninguna de estas claves ni con otras sencillas que probamos. | — | 31 y 32 |
 
@@ -185,7 +185,7 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 ## Todos los anuncios
 
-Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos y del 29 al 44, los de *Nuevo Mundo*, que vinieron después.
+Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos y del 29 al 48, los de *Nuevo Mundo*, que vinieron después.
 
 {tabla("es")}
 
@@ -200,7 +200,7 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 - **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo {firmados} de los 22 van firmados, y los {firmados}, por «H. de S.».
 - **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
 - **C., en *Nuevo Mundo*, 1907** ([29](#a29) y [30](#a30)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los dos van justo debajo de una carta de Radamés. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después.
-- **Radamés, en *Nuevo Mundo*, 1908-1909** ([33](#a33) a [44](#a44)). Son {len(rad)} cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909. Aquí van solo las {len(rad)} que tienen clave y hemos visto en la página.
+- **Radamés, en *Nuevo Mundo*, 1908-1909** ([33](#a33) a [48](#a48)). Son {len(rad)} cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909. Aquí van solo las {len(rad)} que tienen clave y hemos visto en la página.
 - **Los otros cuatro van sueltos:** [1](#a1), [2](#a2), [25](#a25) y [26](#a26).
 
 **Sin leer: {len(sinleer)}.** Uno de C. de 1908 ([31](#a31)), que solo termina en claro («conseguiremos. Siempre»), y quince grupos de letras sin firma ([32](#a32)).
@@ -285,8 +285,8 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los {vistos} anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 2.520 palabras impresas, 17 están sin leer y 23 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
-- **Las dos claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma»; la quinta queda sin leer. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
+- **Comprobado.** Los {vistos} anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 2.806 palabras impresas, 17 están sin leer y 23 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Las dos claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Cuatro cartas más, que solo miramos en la imagen después, dieron con la misma clave «iré», «anónimo» y «central». Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma»; la quinta queda sin leer. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
 - **Entero o casi.** {enteros} anuncios se leen enteros. En los demás hay algún hueco o alguna de las {dud} palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
@@ -333,7 +333,7 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 54321, backwards** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Words with numbers run forwards; words without numbers run backwards. And the message is read starting from the end. | `c2m2 erpmeis` → siempre como | 4 to 24 |
 | **Numbers 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Only in some words; the rest is in clear. | `c1r3ñ4` → cariño | 27 and 28 |
 | **Numbers 12345 and 7890** | As above, plus 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
-| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 44 |
+| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 |
 | **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29 and 30 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
@@ -356,7 +356,7 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 44 are those in *Nuevo Mundo*, which came later.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 48 are those in *Nuevo Mundo*, which came later.
 
 {tabla("en")}
 
@@ -371,7 +371,7 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only {firmados} of the 22 are signed, and all {firmados} by “H. de S.”.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
 - **C., in *Nuevo Mundo*, 1907** ([29](#a29) and [30](#a30)). Notices almost wholly in cipher, signed “C.” and written in the feminine. Both sit just below a letter from Radamés. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later.
-- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [44](#a44)). {len(rad)} letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the {len(rad)} that have words in cipher and that we have seen on the page.
+- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [48](#a48)). {len(rad)} letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the {len(rad)} that have words in cipher and that we have seen on the page.
 - **The other four stand alone:** [1](#a1), [2](#a2), [25](#a25) and [26](#a26).
 
 **Unread: {len(sinleer)}.** One from C. in 1908 ([31](#a31)), which only ends in clear (“conseguiremos. Siempre”, we shall manage it. Always), and fifteen unsigned groups of letters ([32](#a32)).
@@ -456,8 +456,8 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The {vistos} notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,520 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
+- **Checked.** The {vistos} notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,806 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
 - **All or almost.** {enteros} notices are read in full. The others have some gap or one of the {dud} doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.

@@ -11,7 +11,7 @@
 #   [...]       no se puede leer una palabra; [... 3], tres
 # sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
 #   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer
-# n: número fijo (1-28 los primeros, 29-44 los de Nuevo Mundo); el archivo va por fecha
+# n: número fijo (1-28 los primeros, 29-48 los de Nuevo Mundo); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
@@ -161,6 +161,24 @@ lectura = '''Llego en este momento de la cama, donde como sabrás he estado un d
 lectura_en = '''I have just got out of bed, where as you will know I have spent a day, and the first thing is to go out and take these lines, so that you do not go without them. I am terribly sad. You saw how badly things went on the last and above all the last day but one, when I did not see as I wished what is indispensably necessary to me. You know me well and you know how affectionate I am (after all, as you want and like me to be), and my madness and ambition in what is the life of my life. Send me, I beg you, two lines, or else just little signals; it would make me so happy! Ever yours, Radamés.'''
 nota_es = "Pide «señalitas»: por las cartas siguientes, son señales que ella pone en sus propios anuncios. Es una deducción."
 nota_en = "He asks for *señalitas*, little signals: from the later letters, they are signs she puts in her own notices. That is a deduction."
+
+[[anuncio]]
+n = 45
+fecha = "1908-03-05"
+periodico = "Nuevo Mundo"
+pagina = 30
+id = "2a8ecb05-8179-4f33-944b-ed3ca3dd40bb"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Día veintisiete iré»"
+asunto_en = "“On day twenty-seven I shall come”"
+texto = '''<<Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento.>> Zui roulqupuoqo uño<<. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo—Radamés.>>'''
+lectura = '''Como toda mi vida cifro en ver de proporcionarte cuantas satisfacciones pueda, ya hace días proyecté y te anuncié en el que cuento verte en paseo. Lo deseo, si esto fuera posible, más que otras veces, pues estoy, como te he dicho, con una tristeza muy grande: ya sabes por qué. No se puede calcular lo que ambiciono y necesito tu cariño, pero ¡en qué grado! Tú lo verías, como lo que era mi querer y la locura de mi felicidad y enamoramiento. Día veintisiete iré. Por si no lo entiendes te lo comunicaré donde sabes. Tuyísimo, Radamés.'''
+lectura_en = '''As my whole life is set on giving you every satisfaction I can, some days ago I planned and announced to you the day on which I count on seeing you on the promenade. I long for it, if that were possible, more than other times, for I am, as I have told you, very sad: you know why. How much I crave and need your affection cannot be measured, but to what degree! You would see it, like what my love was and the madness of my happiness and of being in love. On day twenty-seven I shall come. In case you do not understand it, I will tell you where you know. Ever yours, Radamés.'''
+nota_es = "La vimos en la imagen después de cerrar la clave, como las fichas 46 a 48. «Iré» es una palabra nueva y salió con la clave sin tocar. Aquí «roulqupuoqo» está bien impreso, con q, y da «veintisiete»; en la ficha 36 la misma palabra lleva una g."
+nota_en = "We saw it on the page after the key was fixed, like numbers 46 to 48. *Iré* (I shall come) is a new word and came out with the key unchanged. Here “roulqupuoqo” is printed correctly, with a q, and gives *veintisiete*; in number 36 the same word has a g."
 
 [[anuncio]]
 n = 36
@@ -604,6 +622,24 @@ lectura = '''Buen día ayer, no sé si resistiré muchos así. A pesar de que me
 lectura_en = '''A fine day yesterday, I do not know if I can stand many like it. Although you assured me that you would not go to C, I was there from a quarter past 6 to 7. Could you not manage the 2nd? Write to me. Almost all afternoon looking for you; very upset; I adore you with the same delirium as ever.'''
 
 [[anuncio]]
+n = 46
+fecha = "1908-11-26"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "32ab6c40-b6fd-401e-af53-9a2e13f41c9c"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Que el pisotón sea enorme"
+asunto_en = "Let the tread on the foot be an enormous one"
+texto = '''<<Cuando leas estas líneas podrás aún enviarme el>> mupaqal<<, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo—Radamés.>>'''
+lectura = '''Cuando leas estas líneas podrás aún enviarme el pisotón, pero que sea enorme, pues estaré bien triste otra vez por lo que puedes comprender, y tu cariño y su recuerdo, cuando no te veo, es el solo consuelo de mi vida. ¿Verdad que conoces el delirio y locura con que te quiero? Tuyísimo, Radamés.'''
+lectura_en = '''When you read these lines you will still be able to send me the tread on the foot, but let it be an enormous one, for I shall be very sad again for the reason you can understand, and your affection and its memory, when I do not see you, are the only comfort of my life. Is it not true that you know the delirium and madness with which I love you? Ever yours, Radamés.'''
+nota_es = "La única palabra en clave, «pisotón», ya salía en la ficha 34: no sirve para probar la clave. En la página la firma va con guion corto: «Tuyísimo-Radamés»."
+nota_en = "The only word in cipher, *pisotón* (tread on the foot), already appeared in number 34, so it does not test the key. On the page the signature has a short hyphen: “Tuyísimo-Radamés”."
+
+[[anuncio]]
 n = 20
 fecha = "1908-12-16"
 periodico = "El Liberal"
@@ -698,6 +734,24 @@ erratas = { verele = "verla" }
 sin_leer = ["aga", "2", "v"]
 
 [[anuncio]]
+n = 47
+fecha = "1909-08-05"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "19112696-8af3-4e6a-8369-baf49d69089e"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "Un telegrama anónimo"
+asunto_en = "An anonymous telegram"
+texto = '''<<Me causó impresión grandísima telegrama>> ilaluka<<. Quedó disgustadísimo y con duda si lo vió ó ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente á>> yolqñih~ <<creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta y como no veo ni>> pollihuqip <<me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por tí, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu—Radamés.>>'''
+lectura = '''Me causó impresión grandísima telegrama anónimo. Quedó disgustadísimo y con duda si lo vio o ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente a central creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta, y como no veo ni señalitas me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por ti, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu Radamés.'''
+lectura_en = '''An anonymous telegram made a very great impression on me. He was most displeased, and in doubt whether your uncle saw it or does not know of it. Its origin is beyond doubt. Your uncle had warned him of it since what happened. I have gone to the central office more often, thinking that because of this I would have what I have always so hoped for, and was most grieved at its absence; and as I do not see even little signals, I go mad wondering whether it will be continued coldness towards one who every day strives more for you, loving you with more rapture, delirium and sincerity. Very much yours, my little angel, your Radamés will always be.'''
+nota_es = "«Anónimo» y «central» son palabras nuevas y salieron con la clave sin tocar. «ilaluka» y «pollihuqip» van partidas entre dos renglones; detrás de «ilalu» hay una marca alta en lugar del guion. En «yolqñih» la cuarta letra parece una q, pero la imagen es basta; con g daría «cenkral». Que sea la Central de Telégrafos, por el telegrama de la frase anterior, es una deducción."
+nota_en = "*Anónimo* (anonymous) and *central* are new words and came out with the key unchanged. “ilaluka” and “pollihuqip” are split across two lines; after “ilalu” there is a raised mark instead of a hyphen. In “yolqñih” the fourth letter looks like a q, but the scan is coarse; with a g it would give “cenkral”. That it means the Central Telegraph Office, because of the telegram in the previous sentence, is a deduction."
+
+[[anuncio]]
 n = 24
 fecha = "1909-08-08"
 periodico = "El Liberal"
@@ -714,6 +768,24 @@ lectura = '''Aún no está en mi poder por no haber llegado L. C.; espero será 
 lectura_en = '''It is not yet in my hands because it has not reached L. C.; I hope it will be today; unlucky even in this; for I long for it with mad impatience. Yesterday afternoon I had a heart attack, I was suffocating by the moment, and up to the time of placing this, 6 in the afternoon, I am not well, although better. Do not forget me for a moment; see how I adore you with the most delirious affection.'''
 nota_es = "«L. C.» es probablemente la Lista de Correos: es una deducción."
 nota_en = "“L. C.” is probably *Lista de Correos* (poste restante); that is a deduction."
+
+[[anuncio]]
+n = 48
+fecha = "1909-10-21"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "f04ff78b-f850-42f2-80f8-44c6ffa620e8"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«El siempre débil pisotón»"
+asunto_en = "“The ever feeble tread on the foot”"
+texto = '''<<Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme al leer estos renglones el siempre débil>> mupaqal <<para el fuertísimo que ambiciono. Tú no puedes ambicionar nada pues tienes á rebosamiento cuanto puedes desear de tu enamoradísimo—Radamés.>>'''
+lectura = '''Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme, al leer estos renglones, el siempre débil pisotón para el fuertísimo que ambiciono. Tú no puedes ambicionar nada, pues tienes a rebosamiento cuanto puedes desear de tu enamoradísimo Radamés.'''
+lectura_en = '''I write to you with joy for the reason you know, but which you cannot measure because you have not felt it. I think that on reading these lines you can now send me the ever feeble tread on the foot, for the very strong one I long for. You can long for nothing, for you have in abundance all you can wish for from your most loving Radamés.'''
+nota_es = "Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conocía."
+nota_en = "As in number 46, the only word in cipher is *pisotón*, which was already known."
 
 [[anuncio]]
 n = 44
