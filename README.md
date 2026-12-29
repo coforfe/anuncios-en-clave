@@ -189,11 +189,11 @@ zxqvz xzoñz en. C.
 
 **What it says**
 
-> [...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
+> [?Lito mío], no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
 >
-> *[...] do not get angry again; I never gave, nor will I give, any cause, and it grieves me greatly. Calm reborn in[...]. C.*
+> *[?Lito mío] (my Lito), do not get angry again; I never gave, nor will I give, any cause, and it grieves me greatly. Calm reborn in[...]. C.*
 
-It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word would give “litomio”, which means nothing, and it stays unread. On the page the comma comes after *no*. The rest is in clear.
+It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · [↑ All the notices](#todos)
 
@@ -1753,9 +1753,9 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 47 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,806 printed words, 17 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*; the fifth stays unread. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
-- **All or almost.** 31 notices are read in full. The others have some gap or one of the 12 doubtful words, marked with [?].
+- **Checked.** The 47 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,806 printed words, 16 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
+- **All or almost.** 31 notices are read in full. The others have some gap or one of the 13 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.

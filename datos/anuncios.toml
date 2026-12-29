@@ -48,11 +48,10 @@ firma = "C."
 asunto_es = "Que no vuelva a enfadarse"
 asunto_en = "Asking him not to get angry again"
 texto = '''Oqflñql~ <<no,>> deuodzg <<á>> untzvzhfu<<, nunca dí, ni / daré motivo, causándome gran disgusto.>> Hun- / zxqvz xzoñz <<en. C.>>'''
-lectura = '''[...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.'''
-lectura_en = '''[...] do not get angry again; I never gave, nor will I give, any cause, and it grieves me greatly. Calm reborn in[...]. C.'''
-sin_leer = ["Oqflñql"]
-nota_es = "Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra daría «litomio», que no dice nada, y queda sin leer. En la página la coma va después de «no». Lo demás va en claro."
-nota_en = "It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word would give “litomio”, which means nothing, and it stays unread. On the page the comma comes after *no*. The rest is in clear."
+lectura = '''[?Lito mío], no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.'''
+lectura_en = '''[?Lito mío] (my Lito), do not get angry again; I never gave, nor will I give, any cause, and it grieves me greatly. Calm reborn in[...]. C.'''
+nota_es = "Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra da «litomio». Cyphersolver propuso leerla «Lito mío», un apelativo cariñoso, porque C. escribe juntas otras palabras, como «mivida» y «demi» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). La ponemos como dudosa, y no cuenta en la prueba de la clave: la idea llegó después y es suya. En la página la coma va después de «no». Lo demás va en claro."
+nota_en = "It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear."
 
 [[anuncio]]
 n = 31

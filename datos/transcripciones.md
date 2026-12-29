@@ -30,9 +30,9 @@ daré motivo, causándome gran disgusto. Hun-
 zxqvz xzoñz en. C.
 ```
 
-**Lectura.** [...] no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
+**Lectura.** [?Lito mío], no vuelvas a enfadarte; nunca di ni daré motivo, causándome gran disgusto. Renacida calma en[...]. C.
 
-Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra daría «litomio», que no dice nada, y queda sin leer. En la página la coma va después de «no». Lo demás va en claro.
+Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra da «litomio». Cyphersolver propuso leerla «Lito mío», un apelativo cariñoso, porque C. escribe juntas otras palabras, como «mivida» y «demi» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). La ponemos como dudosa, y no cuenta en la prueba de la clave: la idea llegó después y es suya. En la página la coma va después de «no». Lo demás va en claro.
 
 ## 31. 1908-01-09, *Nuevo Mundo*, p. 30
 
