@@ -12,10 +12,11 @@ with open(R / "datos/guerra_ejemplares.csv", encoding="utf-8") as f:
 def n(p, a, c=False):
     return sum(e["periodico"] == p and e["fecha"][:4] in a and (not c or e["mensajes_personales"] == "sí") for e in E)
 def filas(y):
-    T = [("El Liberal", "1936"), ("El Liberal", "1937"), ("El Liberal", "1938‑1939"), ("La Libertad", f"1936 {y} 1938"), ("La Voz", f"1936 {y} 1937"), ("Ahora", "1936")]
+    T = [("El Liberal", "1936"), ("El Liberal", "1937"), ("El Liberal", "1938‑1939"), ("La Libertad", f"1936 {y} 1938"), ("La Voz", f"1936 {y} 1937"), ("Ahora", "1936"), ("La Unión (Sevilla)", "1936")]
     A = [(p, t, re.findall(r"\d{4}", t)) for p, t in T]
     assert sum(n(p, a) for p, _, a in A) == len(E)
     return "\n".join(f"| *{p}* | {t} | {n(p, a)} | {n(p, a, True)} |" for p, t, a in A)
+tarde = sum(e["fecha"] >= "1938" for e in E)
 total, con = len(E), sum(e["mensajes_personales"] == "sí" for e in E)
 AH, LB = V.format("74e241e0-6670-4741-b7aa-b3ba10d6a583", 21), V.format("d93cccee-6744-475c-bce4-8bc97b56e12e", 8)
 M1, M2 = V.format("c1e9a309-1a3d-46c4-afa9-c0d03d5de208", 8), V.format("e4f2551e-6cc1-4a0e-a228-a963d2a9b701", 8)
@@ -27,40 +28,31 @@ G = [V.format("055db433-8f79-4fd2-a1f4-e4b0a55e0622", 8), V.format("b3941eec-c41
 P1, P2, P3 = V.format("ad0bee81-bf74-42f2-8608-eba81b6d62f8", 8), V.format("62bb1083-5e4c-4b2a-a2a3-8feb146adbc5", 8), V.format("54ccc4ef-1b94-4e77-821f-05760aa02dd8", 10)
 FA, FL, FV, FC, FN = (C + x for x in ("16ab251c-7eca-416c-9244-3428d55cc3fb", "3d6409e9-5d21-48ec-9239-f9c134dda9a1",
     "476b6379-60ba-4e36-a472-de364fd10d49", "0b7bf6d3-2a7f-411c-971e-067d2887ea55", "65a25dde-bb9e-4e08-9fb7-4df24b2a6625"))
+UN = C + "5d136b1a-6884-40f1-9ad1-25f918ab3893"
 LI = C + "ffc97910-eb5d-4002-a605-568b9a18499f"
 
 ES = f'''# Mensajes en la prensa durante la Guerra Civil (1936-1939)
 
 [English](guerra.md) · **Español** · [← Antes de la guerra](README.es.md)
 
-Segunda etapa del [estudio](README.es.md), del 18 de julio de 1936 al 1 de abril de 1939. **No hemos encontrado ningún anuncio en clave como los de 1908-1913.** Sí hay tres cosas que contar: una pareja que se escribía con nombres que parecen supuestos, un telegrama cifrado de Franco que los periódicos dieron ya traducido, y un reportaje que explica cómo usaban los espías los anuncios por palabras.
+Segunda etapa del [estudio](README.es.md), del 18 de julio de 1936 al 1 de abril de 1939.
 
-**Ir a:** [Uno a uno, por fecha](#uno) · [Los demás mensajes](#demas) · [Qué hemos mirado](#mirado) · [Los periódicos](#periodicos) · [Límites](#limites)
+> **Mensajes cifrados encontrados: ninguno.**
+>
+> Hemos mirado {total} ejemplares y no ha salido ningún anuncio en clave como [los 28 de 1908-1913](README.es.md#todos).
 
-<a id="uno"></a>
+Lo que hay en esta página es otra cosa, en dos partes:
 
-## Uno a uno, por fecha
+1. **[Mensajes personales sin cifrar](#mensajes)**, que cualquiera podía leer.
+2. **[Noticias que hablan de cifra](#noticias)**, pero que no traen el texto cifrado.
 
-### 25 de julio de 1936 · Un telegrama cifrado, publicado ya traducido
+**Ir a:** [Mensajes sin cifrar](#mensajes) · [Noticias sobre cifra](#noticias) · [Qué hemos mirado](#mirado) · [Los periódicos](#periodicos) · [Límites](#limites)
 
-**Ahora**, Madrid, p. 21, y **La Libertad**, Madrid, p. 8  
-*Noticia, no anuncio · El texto cifrado no se publicó*
+<a id="mensajes"></a>
 
-![Recorte de Ahora: la nota sobre el dinero para la revuelta](docs/img/guerra_1936-07-25_ahora.png)
+## 1. Mensajes personales, sin cifrar
 
-![Recorte de La Libertad con la misma nota](docs/img/guerra_1936-07-25_libertad.png)
-
-Una semana después del golpe, el Ministerio de la Gobernación dio por radio una nota contra el banquero Juan March, a quien acusaba de pagar la sublevación. Decía haber captado «un radio del general Franco al jefe de la Comandancia de Baleares»:
-
-> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
-
-Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.»
-
-**Qué se puede decir.** Es la versión de un Gobierno en guerra. Como no se publicó el texto cifrado, no podemos comprobar la traducción. Se envió ya empezada la guerra, así que tampoco prueba que antes hubiera mensajes ocultos en los anuncios.
-
-[Ver *Ahora* en la BNE]({AH}) · [Ver *La Libertad* en la BNE]({LB})
-
----
+Casi todos salieron en el apartado «Correspondencia» de *El Liberal*. Cualquiera podía leerlos: no están en clave.
 
 ### De octubre de 1936 a mayo de 1937 · «Rafael Bilbao» y «Matilde Zaragoza»
 
@@ -82,6 +74,43 @@ Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por element
 Cinco días después del cuarto mensaje, alguien que firma R. B. les pide que cambien de nombre, porque coincide con el suyo.
 
 **Qué se deduce, y no está probado:** que «Bilbao» y «Zaragoza» eran nombres convenidos y que los cuatro mensajes son de las mismas dos personas. Por el tono parecen una pareja. Nada indica que hablaran de la guerra ni de política. No intentamos averiguar quiénes eran.
+
+---
+
+### Otros mensajes: cortos y en claro
+
+La gente siguió escribiéndose por el periódico. Lo nuevo es que ahora muchos dicen, antes que nada, que siguen bien:
+
+- [4 de agosto de 1936]({P1}): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.»
+- [18 de octubre de 1936]({P2}): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» Lo de «dos y cinco» quizá sean días; no está claro.
+- «Rubito» escribe tres veces a «Cotorra» o «Cotorrita»: el [30 de agosto]({G[0]}), el [20 de septiembre]({G[1]}) y el [14 de noviembre de 1936]({G[2]}). La última: «Cotorra, recoje carta y déjame la tuya en continental.»
+
+En [*Ahora*]({P3}), el 1 de septiembre de 1936, varios soldados «solicitan madrina de guerra», una mujer que les escribiera al frente.
+
+<a id="noticias"></a>
+
+## 2. Noticias que hablan de cifra
+
+Son contexto, no hallazgos: **ninguna trae impreso el texto cifrado**. Van por fecha.
+
+### 25 de julio de 1936 · Un telegrama cifrado, publicado ya traducido
+
+**Ahora**, Madrid, p. 21, y **La Libertad**, Madrid, p. 8  
+*Noticia, no anuncio · El texto cifrado no se publicó*
+
+![Recorte de Ahora: la nota sobre el dinero para la revuelta](docs/img/guerra_1936-07-25_ahora.png)
+
+![Recorte de La Libertad con la misma nota](docs/img/guerra_1936-07-25_libertad.png)
+
+Una semana después del golpe, el Ministerio de la Gobernación dio por radio una nota contra el banquero Juan March, a quien acusaba de pagar la sublevación. Decía haber captado «un radio del general Franco al jefe de la Comandancia de Baleares»:
+
+> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
+
+Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.»
+
+**Qué se puede decir.** Es la versión de un Gobierno en guerra. Como no se publicó el texto cifrado, no podemos comprobar la traducción. Se envió ya empezada la guerra, así que tampoco prueba que antes hubiera mensajes ocultos en los anuncios.
+
+[Ver *Ahora* en la BNE]({AH}) · [Ver *La Libertad* en la BNE]({LB})
 
 ---
 
@@ -139,18 +168,6 @@ Había «Gabinetes de Cifra y Clave». Se libraba de ir a filas su «personal t�
 
 [Ver la página en la BNE]({NO})
 
-<a id="demas"></a>
-
-## Los demás mensajes: cortos y en claro
-
-La gente siguió escribiéndose por el periódico. Lo nuevo es que ahora muchos dicen, antes que nada, que siguen bien:
-
-- [4 de agosto de 1936]({P1}): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.»
-- [18 de octubre de 1936]({P2}): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» Lo de «dos y cinco» quizá sean días; no está claro.
-- «Rubito» escribe tres veces a «Cotorra» o «Cotorrita»: el [30 de agosto]({G[0]}), el [20 de septiembre]({G[1]}) y el [14 de noviembre de 1936]({G[2]}). La última: «Cotorra, recoje carta y déjame la tuya en continental.»
-
-En [*Ahora*]({P3}), el 1 de septiembre de 1936, varios soldados «solicitan madrina de guerra», una mujer que les escribiera al frente.
-
 <a id="mirado"></a>
 
 ## Qué hemos mirado
@@ -160,7 +177,7 @@ En [*Ahora*]({P3}), el 1 de septiembre de 1936, varios soldados «solicitan madr
 {filas("y")}
 | **Total** | | **{total}** | **{con}** |
 
-Todos se han visto en la imagen; en algunos, solo una parte de la página de anuncios. «Con mensajes personales» quiere decir que se vio el apartado «Correspondencia». Las noticias de más arriba salieron buscando «cifrado», «clave» y palabras parecidas.
+Todos se han visto en la imagen; en algunos, solo una parte de la página de anuncios. «Con mensajes personales» quiere decir que se vio el apartado «Correspondencia». En lo visto de 1938 y 1939 ese apartado ya no aparece. De *La Unión* se vio una página de cada número, y en ninguna había anuncios por palabras. Las noticias de más arriba salieron buscando «cifrado», «clave» y palabras parecidas.
 
 A 15 de los mensajes, copiados a mano de la página, les pasamos además un programa que prueba claves sencillas. No encontró ninguna: están en claro.
 
@@ -170,7 +187,7 @@ A 15 de los mensajes, copiados a mano de la página, les pasamos además un prog
 
 ## Los periódicos
 
-Todos son de la zona republicana.
+Todos son de la zona republicana menos *La Unión*, que salía en la zona sublevada.
 
 | Periódico | Ciudad | Años de vida | Línea política |
 |:---:|:---:|:---:|:---|
@@ -180,6 +197,7 @@ Todos son de la zona republicana.
 | [*Crónica*]({FC}) | Madrid | 1929‑1938 | Revista gráfica, liberal y republicana |
 | [*Ahora*]({FA}) | Madrid | 1930‑1938 | La ficha no la describe; cita como colaboradoras a las Juventudes Socialistas Unificadas |
 | [*La Noche*]({FN}) | Barcelona | 1929‑1937, lo digitalizado | La ficha no la describe |
+| [*La Unión*]({UN}) | Sevilla | Desde 1918; la BNE tiene de julio a diciembre de 1936 | Carlista, de la derecha tradicionalista |
 
 Fuente: la ficha de cada uno en la Biblioteca Nacional de España.
 
@@ -188,8 +206,8 @@ Fuente: la ficha de cada uno en la Biblioteca Nacional de España.
 ## Límites
 
 - **Es una primera cala.** Son {total} ejemplares para casi tres años. Que no haya salido ninguna clave no prueba que no las hubiera.
-- **Falta la otra zona.** No hemos visto ningún anuncio de la zona sublevada: casi toda esa prensa solo se consulta en los ordenadores de la BNE.
-- **De 1938 y 1939 hay muy poco**: siete días, y casi siempre en parte.
+- **De la otra zona hay muy poco.** Solo cuatro páginas de *La Unión*, de octubre de 1936. Casi toda la prensa sublevada solo se consulta en los ordenadores de la BNE.
+- **De 1938 y 1939 hay poco**: {tarde} ejemplares, y varios vistos solo en parte.
 - **Las noticias son de parte.** La prensa pasaba censura y cada lado contaba su versión.
 - **Sin revisar.** Las copias son de un modelo de Claude y falta que las mire una persona experta.
 - **Los mensajes militares cifrados** irán en un capítulo aparte.
@@ -201,36 +219,24 @@ EN = f'''# Messages in the press during the Spanish Civil War (1936-1939)
 
 **English** · [Español](guerra.es.md) · [← Before the war](README.md)
 
-Second stage of the [study](README.md), from 18 July 1936 to 1 April 1939. **We have found no notice in cipher like those of 1908-1913.** There are three things to tell: a couple who wrote to each other under what look like assumed names, an enciphered telegram from Franco that the papers printed already translated, and a feature explaining how spies used classified notices.
+Second stage of the [study](README.md), from 18 July 1936 to 1 April 1939.
 
-**Go to:** [One by one, by date](#uno) · [The other messages](#demas) · [What we have searched](#mirado) · [The newspapers](#periodicos) · [Limits](#limites)
-
-<a id="uno"></a>
-
-## One by one, by date
-
-### 25 July 1936 · An enciphered telegram, printed already translated
-
-**Ahora**, Madrid, p. 21, and **La Libertad**, Madrid, p. 8  
-*News item, not a notice · The enciphered text was not printed*
-
-![Clipping from Ahora: the statement on the money for the revolt](docs/img/guerra_1936-07-25_ahora.png)
-
-![Clipping from La Libertad with the same statement](docs/img/guerra_1936-07-25_libertad.png)
-
-A week after the coup, the Ministry of the Interior broadcast a statement against the banker Juan March, whom it accused of paying for the rising. It claimed to have intercepted «un radio del general Franco al jefe de la Comandancia de Baleares» (a radio message from General Franco to the head of the Balearic command):
-
-> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
+> **Messages in cipher found: none.**
 >
-> *Ask the Banca March in Palma de Mallorca for Juan March's address in Biarritz and send it urgently.*
+> We have looked at {total} issues and no notice in cipher has turned up like [the 28 of 1908-1913](README.md#todos).
 
-It added: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.» (The telegram is in cipher and was translated in Madrid a few minutes ago by loyal technical staff.)
+What this page holds is something else, in two parts:
 
-**What can be said.** This is the version of a government at war. As the enciphered text was not printed, we cannot check the translation. It was sent once the war had begun, so it does not prove either that there had been hidden messages in the notices before.
+1. **[Personal messages, not in cipher](#mensajes)**, which anyone could read.
+2. **[News items about ciphers](#noticias)**, which do not give the enciphered text.
 
-[See *Ahora* at the BNE]({AH}) · [See *La Libertad* at the BNE]({LB})
+**Go to:** [Messages not in cipher](#mensajes) · [News about ciphers](#noticias) · [What we have searched](#mirado) · [The newspapers](#periodicos) · [Limits](#limites)
 
----
+<a id="mensajes"></a>
+
+## 1. Personal messages, not in cipher
+
+Nearly all came out in the “Correspondencia” section of *El Liberal*. Anyone could read them: they are not in cipher.
 
 ### October 1936 to May 1937 · “Rafael Bilbao” and “Matilde Zaragoza”
 
@@ -252,6 +258,45 @@ It added: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos
 Five days after the fourth message, someone signing R. B. asks them to change names, because one of them is the same as their own.
 
 **What we infer, and is not proven:** that “Bilbao” and “Zaragoza” were agreed names and that the four messages are by the same two people. From the tone they seem to be a couple. Nothing suggests that they were talking about the war or politics. We make no attempt to find out who they were.
+
+---
+
+### Other messages: short and in plain Spanish
+
+People went on writing to each other through the newspaper. What is new is that many now say, before anything else, that they are still well:
+
+- [4 August 1936]({P1}): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.» (I waited yesterday. I expect you tomorrow at six. I am well. I hope you are all safe.)
+- [18 October 1936]({P2}): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» (I am well. I wait “two and five”, at half past three if you can. Loves you, Your life. The “two and five” may be dates; it is not clear.)
+- “Rubito” (Blondie) writes three times to “Cotorra” or “Cotorrita” (Parrot): on [30 August]({G[0]}), [20 September]({G[1]}) and [14 November 1936]({G[2]}). The last one: «Cotorra, recoje carta y déjame la tuya en continental.» (Collect letter and leave me yours at the «continental», probably a messenger office.)
+
+In [*Ahora*]({P3}), on 1 September 1936, several soldiers «solicitan madrina de guerra»: they ask for a “war godmother”, a woman who would write to them at the front.
+
+<a id="noticias"></a>
+
+## 2. News items about ciphers
+
+They are background, not finds: **none of them prints the enciphered text**. In date order.
+
+### 25 July 1936 · An enciphered telegram, printed already translated
+
+**Ahora**, Madrid, p. 21, and **La Libertad**, Madrid, p. 8  
+*News item, not a notice · The enciphered text was not printed*
+
+![Clipping from Ahora: the statement on the money for the revolt](docs/img/guerra_1936-07-25_ahora.png)
+
+![Clipping from La Libertad with the same statement](docs/img/guerra_1936-07-25_libertad.png)
+
+A week after the coup, the Ministry of the Interior broadcast a statement against the banker Juan March, whom it accused of paying for the rising. It claimed to have intercepted «un radio del general Franco al jefe de la Comandancia de Baleares» (a radio message from General Franco to the head of the Balearic command):
+
+> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
+>
+> *Ask the Banca March in Palma de Mallorca for Juan March's address in Biarritz and send it urgently.*
+
+It added: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.» (The telegram is in cipher and was translated in Madrid a few minutes ago by loyal technical staff.)
+
+**What can be said.** This is the version of a government at war. As the enciphered text was not printed, we cannot check the translation. It was sent once the war had begun, so it does not prove either that there had been hidden messages in the notices before.
+
+[See *Ahora* at the BNE]({AH}) · [See *La Libertad* at the BNE]({LB})
 
 ---
 
@@ -311,18 +356,6 @@ There were «Gabinetes de Cifra y Clave» (Cipher and Key Offices). Exemption fr
 
 [See the page at the BNE]({NO})
 
-<a id="demas"></a>
-
-## The other messages: short and in plain Spanish
-
-People went on writing to each other through the newspaper. What is new is that many now say, before anything else, that they are still well:
-
-- [4 August 1936]({P1}): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.» (I waited yesterday. I expect you tomorrow at six. I am well. I hope you are all safe.)
-- [18 October 1936]({P2}): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» (I am well. I wait “two and five”, at half past three if you can. Loves you, Your life. The “two and five” may be dates; it is not clear.)
-- “Rubito” (Blondie) writes three times to “Cotorra” or “Cotorrita” (Parrot): on [30 August]({G[0]}), [20 September]({G[1]}) and [14 November 1936]({G[2]}). The last one: «Cotorra, recoje carta y déjame la tuya en continental.» (Collect letter and leave me yours at the «continental», probably a messenger office.)
-
-In [*Ahora*]({P3}), on 1 September 1936, several soldiers «solicitan madrina de guerra»: they ask for a “war godmother”, a woman who would write to them at the front.
-
 <a id="mirado"></a>
 
 ## What we have searched
@@ -332,7 +365,7 @@ In [*Ahora*]({P3}), on 1 September 1936, several soldiers «solicitan madrina de
 {filas("and")}
 | **Total** | | **{total}** | **{con}** |
 
-All were seen on the image; in some, only part of the page of notices. “With personal messages” means that the “Correspondencia” section was seen. The news items above came from searching for «cifrado», «clave» and similar words.
+All were seen on the image; in some, only part of the page of notices. “With personal messages” means that the “Correspondencia” section was seen. In what we saw of 1938 and 1939 that section no longer appears. Of *La Unión* we saw one page of each issue, and none had classified notices. The news items above came from searching for «cifrado», «clave» and similar words.
 
 We also ran 15 of the messages, copied by hand from the page, through a program that tries simple keys. It found none: they are in plain Spanish.
 
@@ -342,7 +375,7 @@ We also ran 15 of the messages, copied by hand from the page, through a program 
 
 ## The newspapers
 
-All are from the Republican zone.
+All are from the Republican zone except *La Unión*, which was published in the rebel zone.
 
 | Newspaper | City | Years | Politics |
 |:---:|:---:|:---:|:---|
@@ -352,6 +385,7 @@ All are from the Republican zone.
 | [*Crónica*]({FC}) | Madrid | 1929‑1938 | Illustrated magazine, liberal and republican |
 | [*Ahora*]({FA}) | Madrid | 1930‑1938 | Not described in its entry, which lists the Juventudes Socialistas Unificadas (Unified Socialist Youth) as a contributor |
 | [*La Noche*]({FN}) | Barcelona | 1929‑1937, as digitised | Not described in its entry |
+| [*La Unión*]({UN}) | Seville | From 1918; the BNE holds July to December 1936 | Carlist, of the traditionalist right |
 
 Source: the entry for each one at the Biblioteca Nacional de España.
 
@@ -360,8 +394,8 @@ Source: the entry for each one at the Biblioteca Nacional de España.
 ## Limits
 
 - **It is a first sample.** {total} issues for almost three years. That no key has turned up does not prove there were none.
-- **The other zone is missing.** We have seen no notice from the rebel zone: almost all of that press can only be consulted on the BNE's own computers.
-- **There is very little from 1938 and 1939**: seven days, and nearly always in part.
+- **There is very little from the other zone.** Only four pages of *La Unión*, from October 1936. Almost all of the rebel press can only be consulted on the BNE's own computers.
+- **There is little from 1938 and 1939**: {tarde} issues, several of them seen only in part.
 - **The news items take sides.** The press was censored and each side told its own version.
 - **Not reviewed.** The copies are by a Claude model and have yet to be checked by an expert.
 - **Enciphered military messages** will go in a separate chapter.

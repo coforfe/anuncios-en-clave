@@ -11,7 +11,7 @@ From what they say, the writers could not meet or talk freely. They had one way 
 **The study, in three stages.** This page is the first. The second [has been started](guerra.md) and the third is still to be done.
 
 1. **Before the war**, up to 17 July 1936: what you find here. We have found none yet between 1914 and 1936: see [what we have searched](#despues).
-2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press. Military messages in cipher will go in a separate chapter.
+2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
 > **How reliable they are.** We have looked at 27 of the 28 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.

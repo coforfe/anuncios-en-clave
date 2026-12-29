@@ -11,7 +11,7 @@ Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les que
 **El estudio, en tres etapas.** Esta página es la primera. La segunda [ya está empezada](guerra.es.md) y la tercera está por hacer.
 
 1. **Antes de la guerra**, hasta el 17 de julio de 1936: es lo que hay aquí. Entre 1914 y 1936 aún no hemos encontrado ninguno: contamos [qué hemos mirado](#despues).
-2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa. En un capítulo aparte irán los mensajes militares en cifra.
+2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa, sin ningún mensaje cifrado por ahora. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
 > **Qué fiabilidad tienen.** Hemos mirado 27 de los 28 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.

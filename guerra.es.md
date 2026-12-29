@@ -2,34 +2,24 @@
 
 [English](guerra.md) · **Español** · [← Antes de la guerra](README.es.md)
 
-Segunda etapa del [estudio](README.es.md), del 18 de julio de 1936 al 1 de abril de 1939. **No hemos encontrado ningún anuncio en clave como los de 1908-1913.** Sí hay tres cosas que contar: una pareja que se escribía con nombres que parecen supuestos, un telegrama cifrado de Franco que los periódicos dieron ya traducido, y un reportaje que explica cómo usaban los espías los anuncios por palabras.
+Segunda etapa del [estudio](README.es.md), del 18 de julio de 1936 al 1 de abril de 1939.
 
-**Ir a:** [Uno a uno, por fecha](#uno) · [Los demás mensajes](#demas) · [Qué hemos mirado](#mirado) · [Los periódicos](#periodicos) · [Límites](#limites)
+> **Mensajes cifrados encontrados: ninguno.**
+>
+> Hemos mirado 57 ejemplares y no ha salido ningún anuncio en clave como [los 28 de 1908-1913](README.es.md#todos).
 
-<a id="uno"></a>
+Lo que hay en esta página es otra cosa, en dos partes:
 
-## Uno a uno, por fecha
+1. **[Mensajes personales sin cifrar](#mensajes)**, que cualquiera podía leer.
+2. **[Noticias que hablan de cifra](#noticias)**, pero que no traen el texto cifrado.
 
-### 25 de julio de 1936 · Un telegrama cifrado, publicado ya traducido
+**Ir a:** [Mensajes sin cifrar](#mensajes) · [Noticias sobre cifra](#noticias) · [Qué hemos mirado](#mirado) · [Los periódicos](#periodicos) · [Límites](#limites)
 
-**Ahora**, Madrid, p. 21, y **La Libertad**, Madrid, p. 8  
-*Noticia, no anuncio · El texto cifrado no se publicó*
+<a id="mensajes"></a>
 
-![Recorte de Ahora: la nota sobre el dinero para la revuelta](docs/img/guerra_1936-07-25_ahora.png)
+## 1. Mensajes personales, sin cifrar
 
-![Recorte de La Libertad con la misma nota](docs/img/guerra_1936-07-25_libertad.png)
-
-Una semana después del golpe, el Ministerio de la Gobernación dio por radio una nota contra el banquero Juan March, a quien acusaba de pagar la sublevación. Decía haber captado «un radio del general Franco al jefe de la Comandancia de Baleares»:
-
-> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
-
-Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.»
-
-**Qué se puede decir.** Es la versión de un Gobierno en guerra. Como no se publicó el texto cifrado, no podemos comprobar la traducción. Se envió ya empezada la guerra, así que tampoco prueba que antes hubiera mensajes ocultos en los anuncios.
-
-[Ver *Ahora* en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=74e241e0-6670-4741-b7aa-b3ba10d6a583&page=21) · [Ver *La Libertad* en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d93cccee-6744-475c-bce4-8bc97b56e12e&page=8)
-
----
+Casi todos salieron en el apartado «Correspondencia» de *El Liberal*. Cualquiera podía leerlos: no están en clave.
 
 ### De octubre de 1936 a mayo de 1937 · «Rafael Bilbao» y «Matilde Zaragoza»
 
@@ -51,6 +41,43 @@ Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por element
 Cinco días después del cuarto mensaje, alguien que firma R. B. les pide que cambien de nombre, porque coincide con el suyo.
 
 **Qué se deduce, y no está probado:** que «Bilbao» y «Zaragoza» eran nombres convenidos y que los cuatro mensajes son de las mismas dos personas. Por el tono parecen una pareja. Nada indica que hablaran de la guerra ni de política. No intentamos averiguar quiénes eran.
+
+---
+
+### Otros mensajes: cortos y en claro
+
+La gente siguió escribiéndose por el periódico. Lo nuevo es que ahora muchos dicen, antes que nada, que siguen bien:
+
+- [4 de agosto de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=ad0bee81-bf74-42f2-8608-eba81b6d62f8&page=8): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.»
+- [18 de octubre de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=62bb1083-5e4c-4b2a-a2a3-8feb146adbc5&page=8): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» Lo de «dos y cinco» quizá sean días; no está claro.
+- «Rubito» escribe tres veces a «Cotorra» o «Cotorrita»: el [30 de agosto](https://hemerotecadigital.bne.es/hd/es/viewer?id=055db433-8f79-4fd2-a1f4-e4b0a55e0622&page=8), el [20 de septiembre](https://hemerotecadigital.bne.es/hd/es/viewer?id=b3941eec-c419-48e2-956e-d75989e0e61c&page=8) y el [14 de noviembre de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=a912a840-b679-46b8-902e-4fd62c8a7cf1&page=4). La última: «Cotorra, recoje carta y déjame la tuya en continental.»
+
+En [*Ahora*](https://hemerotecadigital.bne.es/hd/es/viewer?id=54ccc4ef-1b94-4e77-821f-05760aa02dd8&page=10), el 1 de septiembre de 1936, varios soldados «solicitan madrina de guerra», una mujer que les escribiera al frente.
+
+<a id="noticias"></a>
+
+## 2. Noticias que hablan de cifra
+
+Son contexto, no hallazgos: **ninguna trae impreso el texto cifrado**. Van por fecha.
+
+### 25 de julio de 1936 · Un telegrama cifrado, publicado ya traducido
+
+**Ahora**, Madrid, p. 21, y **La Libertad**, Madrid, p. 8  
+*Noticia, no anuncio · El texto cifrado no se publicó*
+
+![Recorte de Ahora: la nota sobre el dinero para la revuelta](docs/img/guerra_1936-07-25_ahora.png)
+
+![Recorte de La Libertad con la misma nota](docs/img/guerra_1936-07-25_libertad.png)
+
+Una semana después del golpe, el Ministerio de la Gobernación dio por radio una nota contra el banquero Juan March, a quien acusaba de pagar la sublevación. Decía haber captado «un radio del general Franco al jefe de la Comandancia de Baleares»:
+
+> «Preguntad a Palma de Mallorca a la Banca March las señas de Juan March en Biarritz y comunicarlas urgentemente.»
+
+Y añadía: «El telegrama va cifrado, y ha sido traducido en Madrid por elementos técnicos afectos hace unos minutos.»
+
+**Qué se puede decir.** Es la versión de un Gobierno en guerra. Como no se publicó el texto cifrado, no podemos comprobar la traducción. Se envió ya empezada la guerra, así que tampoco prueba que antes hubiera mensajes ocultos en los anuncios.
+
+[Ver *Ahora* en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=74e241e0-6670-4741-b7aa-b3ba10d6a583&page=21) · [Ver *La Libertad* en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d93cccee-6744-475c-bce4-8bc97b56e12e&page=8)
 
 ---
 
@@ -108,18 +135,6 @@ Había «Gabinetes de Cifra y Clave». Se libraba de ir a filas su «personal t�
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=8c3634aa-1798-4d56-be8d-a1d7b4a45ec5&page=2)
 
-<a id="demas"></a>
-
-## Los demás mensajes: cortos y en claro
-
-La gente siguió escribiéndose por el periódico. Lo nuevo es que ahora muchos dicen, antes que nada, que siguen bien:
-
-- [4 de agosto de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=ad0bee81-bf74-42f2-8608-eba81b6d62f8&page=8): «Ayer aguardé. Espérote mañana seis tarde. Estoy bien. Deseo estéis sin novedad. Plata.»
-- [18 de octubre de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=62bb1083-5e4c-4b2a-a2a3-8feb146adbc5&page=8): «Gloria. Estoy bien. Espero dos y cinco, a las tres y media si puedes. Te quiere, Tu vida.» Lo de «dos y cinco» quizá sean días; no está claro.
-- «Rubito» escribe tres veces a «Cotorra» o «Cotorrita»: el [30 de agosto](https://hemerotecadigital.bne.es/hd/es/viewer?id=055db433-8f79-4fd2-a1f4-e4b0a55e0622&page=8), el [20 de septiembre](https://hemerotecadigital.bne.es/hd/es/viewer?id=b3941eec-c419-48e2-956e-d75989e0e61c&page=8) y el [14 de noviembre de 1936](https://hemerotecadigital.bne.es/hd/es/viewer?id=a912a840-b679-46b8-902e-4fd62c8a7cf1&page=4). La última: «Cotorra, recoje carta y déjame la tuya en continental.»
-
-En [*Ahora*](https://hemerotecadigital.bne.es/hd/es/viewer?id=54ccc4ef-1b94-4e77-821f-05760aa02dd8&page=10), el 1 de septiembre de 1936, varios soldados «solicitan madrina de guerra», una mujer que les escribiera al frente.
-
 <a id="mirado"></a>
 
 ## Qué hemos mirado
@@ -128,23 +143,24 @@ En [*Ahora*](https://hemerotecadigital.bne.es/hd/es/viewer?id=54ccc4ef-1b94-4e77
 |:---:|:---:|:---:|:---:|
 | *El Liberal* | 1936 | 25 | 10 |
 | *El Liberal* | 1937 | 9 | 2 |
-| *El Liberal* | 1938‑1939 | 7 | 0 |
-| *La Libertad* | 1936 y 1938 | 3 | 0 |
+| *El Liberal* | 1938‑1939 | 11 | 0 |
+| *La Libertad* | 1936 y 1938 | 5 | 0 |
 | *La Voz* | 1936 y 1937 | 2 | 0 |
 | *Ahora* | 1936 | 1 | 0 |
-| **Total** | | **47** | **12** |
+| *La Unión (Sevilla)* | 1936 | 4 | 0 |
+| **Total** | | **57** | **12** |
 
-Todos se han visto en la imagen; en algunos, solo una parte de la página de anuncios. «Con mensajes personales» quiere decir que se vio el apartado «Correspondencia». Las noticias de más arriba salieron buscando «cifrado», «clave» y palabras parecidas.
+Todos se han visto en la imagen; en algunos, solo una parte de la página de anuncios. «Con mensajes personales» quiere decir que se vio el apartado «Correspondencia». En lo visto de 1938 y 1939 ese apartado ya no aparece. De *La Unión* se vio una página de cada número, y en ninguna había anuncios por palabras. Las noticias de más arriba salieron buscando «cifrado», «clave» y palabras parecidas.
 
 A 15 de los mensajes, copiados a mano de la página, les pasamos además un programa que prueba claves sencillas. No encontró ninguna: están en claro.
 
-[Lista de los 47 ejemplares, con su página e identificador en la BNE](datos/guerra_ejemplares.csv).
+[Lista de los 57 ejemplares, con su página e identificador en la BNE](datos/guerra_ejemplares.csv).
 
 <a id="periodicos"></a>
 
 ## Los periódicos
 
-Todos son de la zona republicana.
+Todos son de la zona republicana menos *La Unión*, que salía en la zona sublevada.
 
 | Periódico | Ciudad | Años de vida | Línea política |
 |:---:|:---:|:---:|:---|
@@ -154,6 +170,7 @@ Todos son de la zona republicana.
 | [*Crónica*](https://hemerotecadigital.bne.es/hd/es/card?sid=0b7bf6d3-2a7f-411c-971e-067d2887ea55) | Madrid | 1929‑1938 | Revista gráfica, liberal y republicana |
 | [*Ahora*](https://hemerotecadigital.bne.es/hd/es/card?sid=16ab251c-7eca-416c-9244-3428d55cc3fb) | Madrid | 1930‑1938 | La ficha no la describe; cita como colaboradoras a las Juventudes Socialistas Unificadas |
 | [*La Noche*](https://hemerotecadigital.bne.es/hd/es/card?sid=65a25dde-bb9e-4e08-9fb7-4df24b2a6625) | Barcelona | 1929‑1937, lo digitalizado | La ficha no la describe |
+| [*La Unión*](https://hemerotecadigital.bne.es/hd/es/card?sid=5d136b1a-6884-40f1-9ad1-25f918ab3893) | Sevilla | Desde 1918; la BNE tiene de julio a diciembre de 1936 | Carlista, de la derecha tradicionalista |
 
 Fuente: la ficha de cada uno en la Biblioteca Nacional de España.
 
@@ -161,9 +178,9 @@ Fuente: la ficha de cada uno en la Biblioteca Nacional de España.
 
 ## Límites
 
-- **Es una primera cala.** Son 47 ejemplares para casi tres años. Que no haya salido ninguna clave no prueba que no las hubiera.
-- **Falta la otra zona.** No hemos visto ningún anuncio de la zona sublevada: casi toda esa prensa solo se consulta en los ordenadores de la BNE.
-- **De 1938 y 1939 hay muy poco**: siete días, y casi siempre en parte.
+- **Es una primera cala.** Son 57 ejemplares para casi tres años. Que no haya salido ninguna clave no prueba que no las hubiera.
+- **De la otra zona hay muy poco.** Solo cuatro páginas de *La Unión*, de octubre de 1936. Casi toda la prensa sublevada solo se consulta en los ordenadores de la BNE.
+- **De 1938 y 1939 hay poco**: 15 ejemplares, y varios vistos solo en parte.
 - **Las noticias son de parte.** La prensa pasaba censura y cada lado contaba su versión.
 - **Sin revisar.** Las copias son de un modelo de Claude y falta que las mire una persona experta.
 - **Los mensajes militares cifrados** irán en un capítulo aparte.

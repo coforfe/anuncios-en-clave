@@ -15,9 +15,13 @@ fecha,periodico,pagina,id,mensajes_personales,visto
 1936-09-20,El Liberal,8,b3941eec-c419-48e2-956e-d75989e0e61c,sí,página de anuncios
 1936-10-06,El Liberal,8,1993fdf6-00e4-46a7-a1d8-9b8f15defea9,no,página de anuncios
 1936-10-11,El Liberal,8,c1e9a309-1a3d-46c4-afa9-c0d03d5de208,sí,página de anuncios
+1936-10-12,La Unión (Sevilla),15,df53a1b6-e916-4c67-899f-019cc2a95854,no,"una página, sin anuncios por palabras"
 1936-10-14,El Liberal,8,25a59f66-ea57-40df-92a0-65b70e7e6aaf,no,parte de la página
+1936-10-14,La Unión (Sevilla),18,dc5a7b46-aee1-4c11-980e-ce3cdb1ae8d9,no,"una página, sin anuncios por palabras"
 1936-10-16,El Liberal,8,e4f2551e-6cc1-4a0e-a228-a963d2a9b701,sí,página de anuncios
 1936-10-18,El Liberal,8,62bb1083-5e4c-4b2a-a2a3-8feb146adbc5,sí,página de anuncios
+1936-10-26,La Unión (Sevilla),18,0f2f3ef3-46b8-4c7a-8366-f7c0ab0db0ec,no,"una página, sin anuncios por palabras"
+1936-10-27,La Unión (Sevilla),14,48ce818d-6785-4d40-8f42-03b78fa98630,no,"una página, sin anuncios por palabras"
 1936-10-31,El Liberal,8,3669f206-faee-4ce8-a6eb-31fca05cf27c,no,página de anuncios
 1936-11-02,El Liberal,8,f2f3a0bc-f74d-4fa3-9f38-7ada6eef67cc,no,página de anuncios
 1936-11-08,El Liberal,8,2c667685-7ccd-46bf-a726-1f53c2593457,no,página de anuncios
@@ -39,10 +43,16 @@ fecha,periodico,pagina,id,mensajes_personales,visto
 1937-05-23,El Liberal,4,9052d5bf-95ad-47f3-8da9-fa070609dc48,no,página de anuncios
 1938-02-08,La Libertad,2,fdcfc354-6be4-4341-b3f5-51fbf2dd5ed5,no,página de anuncios
 1938-02-16,La Libertad,2,ce2aa5c9-b4cb-4bee-8927-c3a1695ffece,no,página de anuncios
+1938-08-15,El Liberal,4,89602cdb-7eeb-4229-96b2-1f5e83add48f,no,página de anuncios
+1938-11-03,La Libertad,2,416f5517-028f-4e77-9961-5eb8a32196dd,no,página de anuncios
 1938-11-04,El Liberal,2,9449ea74-3595-4848-93ba-744ac1f8d0f3,no,parte de la página
+1938-11-12,La Libertad,2,5fa8a248-d3bb-412b-ad4b-04a1175d8033,no,página de anuncios
 1938-12-03,El Liberal,3,b2319c8b-b638-4585-b18a-1bf1bf5fdb34,no,página de anuncios
+1938-12-04,El Liberal,4,58c47f1e-4c5b-4012-a30e-392d6f074f6e,no,página de anuncios
+1938-12-06,El Liberal,4,3bc7b3d3-f966-4983-b9ce-28111b229f46,no,página de anuncios
 1939-01-15,El Liberal,4,ab4491bf-e852-41ff-98b5-0a8c9f5a7379,no,página de anuncios
 1939-01-26,El Liberal,3,812edb00-3d64-4101-956f-dcc3da8cd0f2,no,parte de la página
+1939-02-01,El Liberal,2,2e4c3c43-2975-4427-aefe-1d2153ef7942,no,página de anuncios
 1939-02-05,El Liberal,2,0ff6af48-d6e5-4dc8-856e-3c43f2a3bac4,no,parte de la página
 1939-02-25,El Liberal,2,430a6408-dca5-4ff4-87c7-83831e9b414c,no,parte de la página
 1939-03-01,El Liberal,2,7f4f660b-f0d8-47be-9da7-ed9b8cc31be1,no,parte de la página
