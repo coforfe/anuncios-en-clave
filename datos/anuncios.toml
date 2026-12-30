@@ -54,6 +54,25 @@ nota_es = "Va debajo de una carta de Radamés. Es el trozo que apartamos para pr
 nota_en = "It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear."
 
 [[anuncio]]
+n = 49
+fecha = "1907-10-24"
+periodico = "Nuevo Mundo"
+pagina = 31
+id = "14b67c42-f4b8-46c0-bb50-def32a385b91"
+sistema = "nulas"
+modo = "normal"
+grupo = "suelto"
+firma = "Zaragoza"
+asunto_es = "«Tu retrato, ideal»"
+asunto_en = "“Your portrait, ideal”"
+texto = '''R6c7b72 23c5rt5 45y62r<<, que deseaba con toda el / >>315l3m5<<, pues me tenía>> p1r68c9p5d8<<, tanto tiem- / po sin>> 326l2l5<<. Tu>> 4r6t2r5t8<<,>> 72d65l<<, estoy>> 4l8c28<<, / con>> 2346l<<, porque>> 6s2t531 6nc5nt25d84r5<<. Sigo>> 7n- / v5r75bl2l6 <<en todo, menos en>> 996r6rt26 <<que eso au- / menta por momentos, como el>> d6s628 <<de>> 42v6r1t6<<. / ¿Lo conseguiremos pronto? ¡Qué>> d7c2h5<<! Espero / con ansia el día que me digas>> 42v63n<<. Estoy algo / >>5c5t5r2r5d48<<; no es nada. Está aquí Miss>> 42d9t2t8n<<. / Tuyo—Zaragoza.>>'''
+lectura = '''Recibí carta ayer, que deseaba con toda el alma, pues me tenía preocupado tanto tiempo sin ella. Tu retrato, ideal; estoy loco con él, porque está encantadora. Sigo invariable en todo, menos en quererte, que eso aumenta por momentos, como el deseo de verte. ¿Lo conseguiremos pronto? ¡Qué dicha! Espero con ansia el día que me digas «ven». Estoy algo acatarrado; no es nada. Está aquí Miss Dutton. Tuyo, Zaragoza.'''
+lectura_en = '''I received your letter yesterday, which I had longed for with all my soul, for it had me worried, so long without it. Your portrait: ideal; I am mad about it, because you look enchanting. I remain unchanged in everything except in loving you, which grows by the moment, like the wish to see you. Shall we manage it soon? What bliss! I wait eagerly for the day you tell me “come”. I have a slight cold; it is nothing. Miss Dutton is here. Yours, Zaragoza.'''
+erratas = { "7nv5r75bl2l6" = "invariable", "996r6rt26" = "quererte" }
+nota_es = "Clave nueva: las vocales van en números del 5 al 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) y los números 1, 2, 3 y 4 no valen nada: están de relleno, para despistar. Lo demás va en claro. De 20 palabras en clave, 18 salen letra a letra. En dos hay que cambiar un signo: «7nv5r75bl2l6» da «invariablle» (en esta letra el 1 y la l casi no se distinguen, y una de las dos tiene que ser un 1) y «996r6rt26» empieza con lo que parece un 9 donde hace falta una q («quererte»). Firma «Zaragoza», que puede ser un apodo o la ciudad desde la que escribe. «Miss Dutton» es un nombre; no intentamos saber quién era. Es la única carta con esta clave que hemos encontrado."
+nota_en = "A new key: the vowels are written as the numbers 5 to 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) and the numbers 1, 2, 3 and 4 stand for nothing: they are padding, to throw the reader off. The rest is in clear. Of 20 words in cipher, 18 come out letter for letter. Two need one sign changed: “7nv5r75bl2l6” gives “invariablle” (in this type the 1 and the l can hardly be told apart, and one of the two must be a 1), and “996r6rt26” begins with what looks like a 9 where a q is needed (*quererte*, loving you). It is signed “Zaragoza”, which may be a nickname or the city he writes from. “Miss Dutton” is a name; we have not tried to find out who she was. It is the only letter in this key that we have found."
+
+[[anuncio]]
 n = 31
 fecha = "1908-01-09"
 periodico = "Nuevo Mundo"
@@ -802,8 +821,137 @@ texto = '''<<En el abatimiento que tengo por razón que sabes, al encontrarme>> 
 lectura = '''En el abatimiento que tengo por razón que sabes, al encontrarme señalitas cuando y donde menos podía esperarlas me dio verdadero delirio, pues es incalculable lo que me pasa cuando veo cualquier demostración de tu cariño. Después dudé si serían casuales. Iré loco desde casa C. por la dicha de llegar a estar junto a ti, pero con la pena de no ver ya lo que me hacía tan felicísimo como ahora un año, que era enloquecedoramente como nunca. Te diré fijamente donde sabes fecha. Será casi seguro diez. Tuyísimo, Radamés.'''
 lectura_en = '''In the dejection I am in for the reason you know, finding little signals when and where I could least expect them filled me with real delirium, for what I feel when I see any token of your affection is beyond measure. Afterwards I wondered whether they were by chance. I shall go mad with joy from house C. at the happiness of being next to you, but with the sorrow of no longer seeing what made me so very happy a year ago now, which was maddeningly as never before. I will tell you the date, exactly, where you know. It will almost certainly be the tenth. Ever yours, Radamés.'''
 erratas = { pollihuquip = "señalitas" }
-nota_es = "«pollihuquip» lleva una u de más: la clave da «señalitias». Es la última carta de Radamés con clave que hemos visto."
-nota_en = "“pollihuquip” has one u too many: the key gives “señalitias”. It is the last letter from Radamés with cipher words that we have seen."
+nota_es = "«pollihuquip» lleva una u de más: la clave da «señalitias»."
+nota_en = "“pollihuquip” has one u too many: the key gives “señalitias”."
+
+[[anuncio]]
+n = 50
+fecha = "1910-01-13"
+periodico = "Nuevo Mundo"
+pagina = 38
+id = "82b15ea0-fcfe-4d94-9bf3-e5ca63d46882"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Una postal con rayitas»"
+asunto_en = "“A postcard with little lines”"
+texto = '''<<Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado y puede que todavía lo reciba, aunque sólo sea una postal con>> ñituqip <<como el año pasado, pero por ahora ya la había recibido, y empiezo por eso á desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como si lo piensas comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida tu—Radamés.>>'''
+lectura = '''Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado, y puede que todavía lo reciba, aunque solo sea una postal con rayitas como el año pasado; pero por ahora ya la había recibido, y empiezo por eso a desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como, si lo piensas, comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida, tu Radamés.'''
+lectura_en = '''My sadness grows these days for lack of your greeting. True, they have not yet passed, and I may still receive it, even if only a postcard with little lines like last year; but by now I had already received it, and so I begin to lose faith. With a love like mine, it causes much grief, as you will understand if you think about it, and my mind wanders off into reverie and torment over what is most feared. Ever yours with all his life, your Radamés.'''
+nota_es = "La única palabra en clave es «rayitas». Es la primera de las cartas de 1910 y 1911, que encontramos después de las demás y no usamos para sacar la clave."
+nota_en = "The only word in cipher is *rayitas* (little lines). It is the first of the letters of 1910 and 1911, which we found after the others and did not use to work out the key."
+
+[[anuncio]]
+n = 51
+fecha = "1910-03-31"
+periodico = "Nuevo Mundo"
+pagina = 32
+id = "8c5a70ee-5cd6-435e-8235-6c81b6370f1a"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Será fecha cinco»"
+asunto_en = "“It will be the fifth”"
+texto = '''<<Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será>> boydi yulya <<pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B por asunto que sabrás. Tengo por fin (ya era tiempo)>> yeolqi Rofoñ <<y te llevaré tu>> hu-n~cuziyual <<de los tres años pasados. Te diré lo que creo debes hacer y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy>> yohapul<<—Radamés.>>'''
+lectura = '''Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será fecha cinco, pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B. por asunto que sabrás. Tengo por fin (ya era tiempo) cuenta Vejer, y te llevaré tu liquidación de los tres años pasados. Te diré lo que creo debes hacer, y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy celosín, Radamés.'''
+lectura_en = '''I beg you to do all you can (for you know how I like it) to be in front of the box when I arrive. It will be the fifth, but you will take care to look in the usual place in case there is a change. It would be because I have to go to B.'s house on a matter you will learn of. At last (it was about time) I have the Vejer account, and I will bring you your settlement for the past three years. I will tell you what I think you should do, and from now on. How happy I am when I deal with something of yours and it turns out well! Your very jealous one loves you with all his soul, Radamés.'''
+erratas = { "hu-ncuziyual~" = "liquidación" }
+nota_es = "Cinco palabras en clave. «Cinco» lo confirma la carta del 23 de enero de 1908, donde «roulquyulya» es «veinticinco». «Rofoñ» da «Vejer», con mayúscula: parece el nombre de un lugar o de una persona, y no lo investigamos. En «hu-n(?)cuziyual» la clave da «liqgidacion»: con una e en lugar de la c daría «liquidación»; en la página la letra se ve como una c. «B» es solo una inicial."
+nota_en = "Five words in cipher. *Cinco* (five) is confirmed by the letter of 23 January 1908, where “roulquyulya” is *veinticinco* (twenty-five). “Rofoñ” gives *Vejer*, with a capital: it looks like the name of a place or a person, and we have not looked into it. In “hu-n(?)cuziyual” the key gives “liqgidacion”: with an e instead of the c it would give *liquidación* (settlement); on the page the letter looks like a c. “B” is just an initial."
+
+[[anuncio]]
+n = 52
+fecha = "1910-05-05"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Contestar casi vuelta correo»"
+asunto_en = "“Answer almost by return of post”"
+texto = '''<<Procura contestar casi vuelta correo>> bohuyuqi-yul <<para tener~ alegría recibir noticias directas tuyas antes salir viaje viendo>> pollihuquip <<que son mi vida. Que lo deseo mucho y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte>> kukul <<de lo que eres para~ mí y lo que me enamoras y te quiero desenfrenadamente cada día más. Tuyísimo muy celoso hoy tu—Radamés.>>'''
+lectura = '''Procura contestar casi vuelta correo felicitación, para tener alegría recibir noticias directas tuyas antes salir viaje, viendo señalitas, que son mi vida. Que lo deseo mucho, y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte [?mimín] de lo que eres para mí y lo que me enamoras, y te quiero desenfrenadamente cada día más. Tuyísimo, muy celoso hoy, tu Radamés.'''
+lectura_en = '''Try to answer almost by return of post with congratulations, so that I may have the joy of receiving news straight from you before leaving on my journey, seeing little signals, which are my life. For I wish it very much, and they ease the sadness of the fear which, as you know, has made me suffer so much for some time. I must not fail to add, to tell you, [?my darling], what you are to me and how you make me fall in love, and I love you more wildly every day. Ever yours, very jealous today, your Radamés.'''
+erratas = { "bohuyuqi-yul" = "felicitación", "pollihuquip" = "señalitas" }
+nota_es = "Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, como en la carta 44. «Kukul» da «mimín», que no conocemos; puede ser de la familia de «mimosín», que usa en otras cartas. La damos como dudosa. En lo que va en claro, «tener» y «para» tienen una letra que no se ve."
+nota_en = "Three words in cipher. “bohuyuqi-yul” is missing an a: the key gives “felicita-cin”, and with “yual” it would give *felicitación* (congratulations); the page reads “yul”. “pollihuquip” has one u too many, as in letter 44. “kukul” gives “mimín”, a word we do not know; it may belong with *mimosín*, which he uses in other letters. We give it as doubtful. In the part in clear, *tener* and *para* each have a letter that cannot be seen."
+
+[[anuncio]]
+n = 53
+fecha = "1910-07-28"
+periodico = "Nuevo Mundo"
+pagina = 38
+id = "445dd297-8039-4162-9d53-10f0316a4a3c"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Ese silencio tan inexplicable»"
+asunto_en = "“That silence, so inexplicable”"
+texto = '''<<Nada sé de ti, más sino que vas ir paseo>> iñical <<con cuñado. Me causa tristeza ver realidad vida y que de todos menos de mi puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, ó comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo—Radamés.>>'''
+lectura = '''Nada sé de ti, más sino que vas ir paseo Aragón con cuñado. Me causa tristeza ver realidad vida, y que de todos menos de mí puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, o comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo, Radamés.'''
+lectura_en = '''I know nothing of you, except that you are to go on an outing to Aragon with your brother-in-law. It saddens me to see the reality of life, and that you can turn to everyone but me, and even more (granted this must be so) the voluntary isolation in which you keep me. Whether because you do not understand it, or understanding it you are so resolved, that silence, so inexplicable, grieves me. To one who loves you so much and so most sincerely, not to tell him anything at all, not even your impressions of all that happens around you! Ever yours, Radamés.'''
+nota_es = "La única palabra en clave es «Aragón»."
+nota_en = "The only word in cipher is *Aragón* (Aragon)."
+
+[[anuncio]]
+n = 54
+fecha = "1911-01-05"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Llegaré día cinco»"
+asunto_en = "“I shall arrive on the fifth”"
+texto = '''<<Si no ocurre algo que lo varíe>> jociño zui yu~ya<<. Que procures estar antepalco como sabes tanto deseo; decirte cómo iré nerviosísimo tranvía~ tendrías que saber lo que te quiero~ para comprenderlo. No sé donde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo~ hoy por lo que comprenderás~. Que me quieras mucho, muchísimo más, y te fijes~ y pienses bien en lo que te quiere~ y cómo te quiere tu>> kukapul <<y>> yohapul<<—Radamés.>>'''
+lectura = '''Si no ocurre algo que lo varíe, llegaré día cinco. Que procures estar antepalco, como sabes tanto deseo. Decirte cómo iré, nerviosísimo, [?tranvía], tendrías que saber lo que te quiero para comprenderlo. No sé dónde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo hoy, por lo que comprenderás. Que me quieras mucho, muchísimo más, y te fijes y pienses bien en lo que te quiere y cómo te quiere tu mimosín y celosín, Radamés.'''
+lectura_en = '''Unless something happens to change it, I shall arrive on the fifth. Do try to be in front of the box, as you know I so wish. To tell you how I shall go, most nervous, [?by tram], you would have to know how much I love you to understand it. I do not know where the love and delirium I feel for you will end. How enchanting the last two seasons have been! What peace and happiness I have like this! I tell you nothing today, for a reason you will understand. Love me much, much more, and notice and think well on how he loves you and how your pampered and jealous one loves you, Radamés.'''
+erratas = { "yuya~" = "cinco" }
+nota_es = "Cinco palabras en clave. En «yu(?)ya» la tercera letra no se ve bien; si es una l, da «cinco», como en la carta 51. «Mimosín» y «celosín» los usaba ya en 1908. En lo que va en claro hay varias letras borrosas, marcadas (?) en la copia; «tranvía» es la más dudosa."
+nota_en = "Five words in cipher. In “yu(?)ya” the third letter is unclear; if it is an l, it gives *cinco* (five), as in letter 51. He was already using *mimosín* and *celosín* in 1908. In the part in clear several letters are blurred, marked (?) in the copy; *tranvía* (tram) is the most doubtful."
+
+[[anuncio]]
+n = 55
+fecha = "1911-01-19"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "5948cf92-894c-42cb-88a3-4a0cdeb49d14"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«El verte solo así no satisface»"
+asunto_en = "“Seeing you only like that does not satisfy”"
+texto = '''<<Resulta lo que te había anunciado; hoy es último día primera~ parte temporada y no ha podido ser peor; volveré y la segunda será igual; el verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan>> kukapul<<—Radamés.>>'''
+lectura = '''Resulta lo que te había anunciado: hoy es último día primera parte temporada, y no ha podido ser peor; volveré y la segunda será igual. El verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan mimosín, Radamés.'''
+lectura_en = '''It is turning out as I had told you: today is the last day of the first part of the season, and it could not have been worse; I shall come back and the second will be the same. Seeing you only like that does not satisfy, for you know what I am and what happens to me; all from this insatiable and boundless craving for love, which you do not know what it is because... you do not know how much your so pampered one loves you, Radamés.'''
+nota_es = "La única palabra en clave es «mimosín»."
+nota_en = "The only word in cipher is *mimosín* (pampered one)."
+
+[[anuncio]]
+n = 56
+fecha = "1911-04-13"
+periodico = "Nuevo Mundo"
+pagina = 34
+id = "86a658ed-239b-4260-94ba-66f4dbb71e53"
+sistema = "radames"
+modo = "normal"
+grupo = "radames"
+firma = "Radamés"
+asunto_es = "«Tristezas que siento»"
+asunto_en = "“Sorrows that I feel”"
+texto = '''<<Primera parte temporada que acaba mañana no ha podido serme más triste, aún más que la anterior. Como todavía he de verte no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo ó me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo>> kukapul<<—Radamés.>>'''
+lectura = '''Primera parte temporada, que acaba mañana, no ha podido serme más triste, aún más que la anterior. Como todavía he de verte, no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo o me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo mimosín, Radamés.'''
+lectura_en = '''The first part of the season, which ends tomorrow, could not have been sadder for me, even more than the last. As I have still to see you, I do not want to write to you today of the sorrows I feel, for perhaps I shall receive comfort before my absence; I leave it, then, for another day. Such is my longing for your love that if I do not see it, or it seems uncertain to me, I suffer horribly. Above that craving is the need I have of it. Your pampered one, Radamés.'''
+nota_es = "La única palabra en clave es «mimosín». Es la última carta de Radamés con clave que hemos visto."
+nota_en = "The only word in cipher is *mimosín* (pampered one). It is the last letter from Radamés with cipher words that we have seen."
 
 [[anuncio]]
 n = 25

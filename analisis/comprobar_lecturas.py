@@ -9,6 +9,7 @@ CLAVE = {
     "B":  dict(zip("54321", "aeiou")),
     "A":  dict(zip("12345", "aeiou")),
     "A+": dict(zip("123457890", "aeiou" "rstn")),
+    "nulas": dict(zip("56789", "aeiou")) | dict.fromkeys("1234", ""),   # Zaragoza (1907): 5-9 vocales, 1-4 relleno
     "reves": {},
     "radames": {},
     "invertido": {},
@@ -96,7 +97,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 49)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 57)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:

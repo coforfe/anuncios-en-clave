@@ -34,6 +34,29 @@ zxqvz xzoñz en. C.
 
 Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra da «litomio». Cyphersolver propuso leerla «Lito mío», un apelativo cariñoso, porque C. escribe juntas otras palabras, como «mivida» y «demi» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). La ponemos como dudosa, y no cuenta en la prueba de la clave: la idea llegó después y es suya. En la página la coma va después de «no». Lo demás va en claro.
 
+## 49. 1907-10-24, *Nuevo Mundo*, p. 31
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14b67c42-f4b8-46c0-bb50-def32a385b91&page=31) · Clave: vocales 5=a 6=e 7=i 8=o 9=u; 1, 2, 3 y 4 de relleno, sin valor · Firma: Zaragoza
+
+```text
+R6c7b72 23c5rt5 45y62r, que deseaba con toda el
+315l3m5, pues me tenía p1r68c9p5d8, tanto tiem-
+po sin 326l2l5. Tu 4r6t2r5t8, 72d65l, estoy 4l8c28,
+con 2346l, porque 6s2t531 6nc5nt25d84r5. Sigo 7n-
+v5r75bl2l6 en todo, menos en 996r6rt26 que eso au-
+menta por momentos, como el d6s628 de 42v6r1t6.
+¿Lo conseguiremos pronto? ¡Qué d7c2h5! Espero
+con ansia el día que me digas 42v63n. Estoy algo
+5c5t5r2r5d48; no es nada. Está aquí Miss 42d9t2t8n.
+Tuyo—Zaragoza.
+```
+
+**Lectura.** Recibí carta ayer, que deseaba con toda el alma, pues me tenía preocupado tanto tiempo sin ella. Tu retrato, ideal; estoy loco con él, porque está encantadora. Sigo invariable en todo, menos en quererte, que eso aumenta por momentos, como el deseo de verte. ¿Lo conseguiremos pronto? ¡Qué dicha! Espero con ansia el día que me digas «ven». Estoy algo acatarrado; no es nada. Está aquí Miss Dutton. Tuyo, Zaragoza.
+
+Leído como errata o con otra grafía: `7nv5r75bl2l6` → «invariable»; `996r6rt26` → «quererte».
+
+Clave nueva: las vocales van en números del 5 al 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) y los números 1, 2, 3 y 4 no valen nada: están de relleno, para despistar. Lo demás va en claro. De 20 palabras en clave, 18 salen letra a letra. En dos hay que cambiar un signo: «7nv5r75bl2l6» da «invariablle» (en esta letra el 1 y la l casi no se distinguen, y una de las dos tiene que ser un 1) y «996r6rt26» empieza con lo que parece un 9 donde hace falta una q («quererte»). Firma «Zaragoza», que puede ser un apodo o la ciudad desde la que escribe. «Miss Dutton» es un nombre; no intentamos saber quién era. Es la única carta con esta clave que hemos encontrado.
+
 ## 31. 1908-01-09, *Nuevo Mundo*, p. 30
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=532fc843-2a2c-45f0-9e38-78c030341561&page=30) · Clave: sin descubrir · Firma: C.
@@ -703,7 +726,97 @@ En el abatimiento que tengo por razón que sabes, al encontrarme pollihuquip cua
 
 Leído como errata o con otra grafía: `pollihuquip` → «señalitas».
 
-«pollihuquip» lleva una u de más: la clave da «señalitias». Es la última carta de Radamés con clave que hemos visto.
+«pollihuquip» lleva una u de más: la clave da «señalitias».
+
+## 50. 1910-01-13, *Nuevo Mundo*, p. 38
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=82b15ea0-fcfe-4d94-9bf3-e5ca63d46882&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado y puede que todavía lo reciba, aunque sólo sea una postal con ñituqip como el año pasado, pero por ahora ya la había recibido, y empiezo por eso á desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como si lo piensas comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida tu—Radamés.
+```
+
+**Lectura.** Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado, y puede que todavía lo reciba, aunque solo sea una postal con rayitas como el año pasado; pero por ahora ya la había recibido, y empiezo por eso a desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como, si lo piensas, comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida, tu Radamés.
+
+La única palabra en clave es «rayitas». Es la primera de las cartas de 1910 y 1911, que encontramos después de las demás y no usamos para sacar la clave.
+
+## 51. 1910-03-31, *Nuevo Mundo*, p. 32
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=8c5a70ee-5cd6-435e-8235-6c81b6370f1a&page=32) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será boydi yulya pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B por asunto que sabrás. Tengo por fin (ya era tiempo) yeolqi Rofoñ y te llevaré tu hu-n(?)cuziyual de los tres años pasados. Te diré lo que creo debes hacer y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy yohapul—Radamés.
+```
+
+**Lectura.** Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será fecha cinco, pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B. por asunto que sabrás. Tengo por fin (ya era tiempo) cuenta Vejer, y te llevaré tu liquidación de los tres años pasados. Te diré lo que creo debes hacer, y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy celosín, Radamés.
+
+Leído como errata o con otra grafía: `hu-ncuziyual` → «liquidación».
+
+Cinco palabras en clave. «Cinco» lo confirma la carta del 23 de enero de 1908, donde «roulquyulya» es «veinticinco». «Rofoñ» da «Vejer», con mayúscula: parece el nombre de un lugar o de una persona, y no lo investigamos. En «hu-n(?)cuziyual» la clave da «liqgidacion»: con una e en lugar de la c daría «liquidación»; en la página la letra se ve como una c. «B» es solo una inicial.
+
+## 52. 1910-05-05, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Procura contestar casi vuelta correo bohuyuqi-yul para tener(?) alegría recibir noticias directas tuyas antes salir viaje viendo pollihuquip que son mi vida. Que lo deseo mucho y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte kukul de lo que eres para(?) mí y lo que me enamoras y te quiero desenfrenadamente cada día más. Tuyísimo muy celoso hoy tu—Radamés.
+```
+
+**Lectura.** Procura contestar casi vuelta correo felicitación, para tener alegría recibir noticias directas tuyas antes salir viaje, viendo señalitas, que son mi vida. Que lo deseo mucho, y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte [?mimín] de lo que eres para mí y lo que me enamoras, y te quiero desenfrenadamente cada día más. Tuyísimo, muy celoso hoy, tu Radamés.
+
+Leído como errata o con otra grafía: `bohuyuqi-yul` → «felicitación»; `pollihuquip` → «señalitas».
+
+Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, como en la carta 44. «Kukul» da «mimín», que no conocemos; puede ser de la familia de «mimosín», que usa en otras cartas. La damos como dudosa. En lo que va en claro, «tener» y «para» tienen una letra que no se ve.
+
+## 53. 1910-07-28, *Nuevo Mundo*, p. 38
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=445dd297-8039-4162-9d53-10f0316a4a3c&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Nada sé de ti, más sino que vas ir paseo iñical con cuñado. Me causa tristeza ver realidad vida y que de todos menos de mi puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, ó comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo—Radamés.
+```
+
+**Lectura.** Nada sé de ti, más sino que vas ir paseo Aragón con cuñado. Me causa tristeza ver realidad vida, y que de todos menos de mí puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, o comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo, Radamés.
+
+La única palabra en clave es «Aragón».
+
+## 54. 1911-01-05, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Si no ocurre algo que lo varíe jociño zui yu(?)ya. Que procures estar antepalco como sabes tanto deseo; decirte cómo iré nerviosísimo tranvía(?) tendrías que saber lo que te quiero(?) para comprenderlo. No sé donde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo(?) hoy por lo que comprenderás(?). Que me quieras mucho, muchísimo más, y te fijes(?) y pienses bien en lo que te quiere(?) y cómo te quiere tu kukapul y yohapul—Radamés.
+```
+
+**Lectura.** Si no ocurre algo que lo varíe, llegaré día cinco. Que procures estar antepalco, como sabes tanto deseo. Decirte cómo iré, nerviosísimo, [?tranvía], tendrías que saber lo que te quiero para comprenderlo. No sé dónde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo hoy, por lo que comprenderás. Que me quieras mucho, muchísimo más, y te fijes y pienses bien en lo que te quiere y cómo te quiere tu mimosín y celosín, Radamés.
+
+Leído como errata o con otra grafía: `yuya` → «cinco».
+
+Cinco palabras en clave. En «yu(?)ya» la tercera letra no se ve bien; si es una l, da «cinco», como en la carta 51. «Mimosín» y «celosín» los usaba ya en 1908. En lo que va en claro hay varias letras borrosas, marcadas (?) en la copia; «tranvía» es la más dudosa.
+
+## 55. 1911-01-19, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5948cf92-894c-42cb-88a3-4a0cdeb49d14&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Resulta lo que te había anunciado; hoy es último día primera(?) parte temporada y no ha podido ser peor; volveré y la segunda será igual; el verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan kukapul—Radamés.
+```
+
+**Lectura.** Resulta lo que te había anunciado: hoy es último día primera parte temporada, y no ha podido ser peor; volveré y la segunda será igual. El verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan mimosín, Radamés.
+
+La única palabra en clave es «mimosín».
+
+## 56. 1911-04-13, *Nuevo Mundo*, p. 34
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=86a658ed-239b-4260-94ba-66f4dbb71e53&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
+
+```text
+Primera parte temporada que acaba mañana no ha podido serme más triste, aún más que la anterior. Como todavía he de verte no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo ó me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo kukapul—Radamés.
+```
+
+**Lectura.** Primera parte temporada, que acaba mañana, no ha podido serme más triste, aún más que la anterior. Como todavía he de verte, no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo o me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo mimosín, Radamés.
+
+La única palabra en clave es «mimosín». Es la última carta de Radamés con clave que hemos visto.
 
 ## 25. 1913-02-22, *El Gran Bufón*, n.º 10, p. 15
 

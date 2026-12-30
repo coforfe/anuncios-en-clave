@@ -4,7 +4,7 @@
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **48 notices in cipher** we have found in the Spanish press before the Civil War: 46 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **56 notices in cipher** we have found in the Spanish press before the Civil War: 54 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 
@@ -14,13 +14,13 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at 47 of the 48 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at 55 of the 56 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
 ## How they are written
 
-The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. In *El Liberal* and *El Gran Bufón* there are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**. In *Nuevo Mundo* **each letter is replaced by another**: by shifting the alphabet or turning it round.
+The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. In *El Liberal* and *El Gran Bufón* there are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**. In *Nuevo Mundo* **each letter is replaced by another**, by shifting the alphabet or turning it round; and in one letter the vowels are numbers, **padded with other numbers**.
 
 | Key | How it works | Example | Notices |
 |:---:|:---|:---:|:---:|
@@ -28,8 +28,9 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 54321, backwards** | 5 = a, 4 = e, 3 = i, 2 = o, 1 = u. Words with numbers run forwards; words without numbers run backwards. And the message is read starting from the end. | `c2m2 erpmeis` → siempre como | 4 to 24 |
 | **Numbers 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Only in some words; the rest is in clear. | `c1r3ñ4` → cariño | 27 and 28 |
 | **Numbers 12345 and 7890** | As above, plus 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
-| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 |
+| **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 and 50 to 56 |
 | **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29 and 30 |
+| **Numbers 56789, padded** | 5 = a, 6 = e, 7 = i, 8 = o, 9 = u. The numbers 1, 2, 3 and 4 stand for nothing: they are slipped between the letters to throw the reader off. Only in some words. | `42v6r1t6` → verte | 49 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
 ### An example, step by step
@@ -51,12 +52,13 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 48 are those in *Nuevo Mundo*, which came later.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 56 are those in *Nuevo Mundo*, which came later.
 
 | No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
 | 29 | 6&nbsp;Jun&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Joy at hearing from him, all in cipher](#a29) | 15 | All |
 | 30 | 4&nbsp;Jul&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Asking him not to get angry again](#a30) | 17 | Almost&nbsp;all |
+| 49 | 24&nbsp;Oct&nbsp;1907 | *Nuevo&nbsp;Mundo* | Zaragoza | [“Your portrait, ideal”](#a49) | 70 | All |
 | 31 | 9&nbsp;Jan&nbsp;1908 | *Nuevo&nbsp;Mundo* | C. | [Unread: it ends “conseguiremos. Siempre” (we shall manage it. Always)](#a31) | 15 | Unread |
 | 1 | 10&nbsp;Jan&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Takes leave of someone who seems indifferent](#a1) | 41 | All |
 | 32 | 23&nbsp;Jan&nbsp;1908 | *Nuevo&nbsp;Mundo* | — | [Unread: fifteen groups of letters](#a32) | 15 | Unread |
@@ -99,6 +101,13 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 62 | All |
 | 48 | 21&nbsp;Oct&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“The ever feeble tread on the foot”](#a48) | 50 | All |
 | 44 | 9&nbsp;Dec&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“It will almost certainly be the tenth”](#a44) | 91 | All |
+| 50 | 13&nbsp;Jan&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“A postcard with little lines”](#a50) | 84 | All |
+| 51 | 31&nbsp;Mar&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“It will be the fifth”](#a51) | 95 | All |
+| 52 | 5&nbsp;May&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“Answer almost by return of post”](#a52) | 72 | Almost&nbsp;all |
+| 53 | 28&nbsp;Jul&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“That silence, so inexplicable”](#a53) | 86 | All |
+| 54 | 5&nbsp;Jan&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [“I shall arrive on the fifth”](#a54) | 92 | Almost&nbsp;all |
+| 55 | 19&nbsp;Jan&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [“Seeing you only like that does not satisfy”](#a55) | 65 | All |
+| 56 | 13&nbsp;Apr&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [“Sorrows that I feel”](#a56) | 75 | All |
 | 25 | 22&nbsp;Feb&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Pepillo | [Pepillo complains to Pura](#a25) | 21 | Almost&nbsp;all |
 | 26 | 12&nbsp;Apr&nbsp;1913 | *El&nbsp;Gran&nbsp;Bufón* | Julián | [All in clear except the kiss](#a26) | 66 | All |
 | 27 | 21&nbsp;Aug&nbsp;1913 | *El&nbsp;Liberal* | C. | [A letter in instalments to Micape: jealousy, complaints and an embrace](#a27) | 194 | Almost&nbsp;all |
@@ -110,13 +119,13 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: 46.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
+**Love letters: 54.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
 - **C., in *Nuevo Mundo*, 1907** ([29](#a29) and [30](#a30)). Notices almost wholly in cipher, signed “C.” and written in the feminine. Both sit just below a letter from Radamés. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later.
-- **Radamés, in *Nuevo Mundo*, 1908-1909** ([33](#a33) to [48](#a48)). 16 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909. Here are only the 16 that have words in cipher and that we have seen on the page.
-- **The other four stand alone:** [1](#a1), [2](#a2), [25](#a25) and [26](#a26).
+- **Radamés, in *Nuevo Mundo*, 1908-1911** ([33](#a33) to [48](#a48) and [50](#a50) to [56](#a56)). 23 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909, and at least ten more from 1910 and 1911; the last ones speak of a “season” and a theatre box. Here are only the 23 that have words in cipher and that we have seen on the page.
+- **The other five stand alone:** [1](#a1), [2](#a2), [25](#a25), [26](#a26) and [49](#a49). Number 49 is a letter signed “Zaragoza” in *Nuevo Mundo*, 1907, in a key found in no other notice.
 
 **Unread: 2.** One from C. in 1908 ([31](#a31)), which only ends in clear (“conseguiremos. Siempre”, we shall manage it. Always), and fifteen unsigned groups of letters ([32](#a32)).
 
@@ -196,6 +205,42 @@ zxqvz xzoñz en. C.
 It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · [↑ All the notices](#todos)
+
+---
+
+<a id="a49"></a>
+
+### 49 · 24 October 1907 · “Your portrait, ideal”
+
+**Nuevo Mundo**, Madrid, p. 31 (illustrated news weekly, no known political line)  
+*Signed: Zaragoza · Love message · Key: 56789 with padding · 70 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=14b67c42-f4b8-46c0-bb50-def32a385b91&amp;page=31"><img src="docs/img/49_1907-10-24.png" alt="Clipping of the notice in Nuevo Mundo, 24 October 1907"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 24 October 1907, p. 31, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+R6c7b72 23c5rt5 45y62r, que deseaba con toda el
+315l3m5, pues me tenía p1r68c9p5d8, tanto tiem-
+po sin 326l2l5. Tu 4r6t2r5t8, 72d65l, estoy 4l8c28,
+con 2346l, porque 6s2t531 6nc5nt25d84r5. Sigo 7n-
+v5r75bl2l6 en todo, menos en 996r6rt26 que eso au-
+menta por momentos, como el d6s628 de 42v6r1t6.
+¿Lo conseguiremos pronto? ¡Qué d7c2h5! Espero
+con ansia el día que me digas 42v63n. Estoy algo
+5c5t5r2r5d48; no es nada. Está aquí Miss 42d9t2t8n.
+Tuyo—Zaragoza.
+```
+
+**What it says**
+
+> Recibí carta ayer, que deseaba con toda el alma, pues me tenía preocupado tanto tiempo sin ella. Tu retrato, ideal; estoy loco con él, porque está encantadora. Sigo invariable en todo, menos en quererte, que eso aumenta por momentos, como el deseo de verte. ¿Lo conseguiremos pronto? ¡Qué dicha! Espero con ansia el día que me digas «ven». Estoy algo acatarrado; no es nada. Está aquí Miss Dutton. Tuyo, Zaragoza.
+>
+> *I received your letter yesterday, which I had longed for with all my soul, for it had me worried, so long without it. Your portrait: ideal; I am mad about it, because you look enchanting. I remain unchanged in everything except in loving you, which grows by the moment, like the wish to see you. Shall we manage it soon? What bliss! I wait eagerly for the day you tell me “come”. I have a slight cold; it is nothing. Miss Dutton is here. Yours, Zaragoza.*
+
+A new key: the vowels are written as the numbers 5 to 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) and the numbers 1, 2, 3 and 4 stand for nothing: they are padding, to throw the reader off. The rest is in clear. Of 20 words in cipher, 18 come out letter for letter. Two need one sign changed: “7nv5r75bl2l6” gives “invariablle” (in this type the 1 and the l can hardly be told apart, and one of the two must be a 1), and “996r6rt26” begins with what looks like a 9 where a q is needed (*quererte*, loving you). It is signed “Zaragoza”, which may be a nickname or the city he writes from. “Miss Dutton” is a name; we have not tried to find out who she was. It is the only letter in this key that we have found.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14b67c42-f4b8-46c0-bb50-def32a385b91&page=31) · [↑ All the notices](#todos)
 
 ---
 
@@ -1496,9 +1541,212 @@ As in number 46, the only word in cipher is *pisotón*, which was already known.
 
 > *In the dejection I am in for the reason you know, finding little signals when and where I could least expect them filled me with real delirium, for what I feel when I see any token of your affection is beyond measure. Afterwards I wondered whether they were by chance. I shall go mad with joy from house C. at the happiness of being next to you, but with the sorrow of no longer seeing what made me so very happy a year ago now, which was maddeningly as never before. I will tell you the date, exactly, where you know. It will almost certainly be the tenth. Ever yours, Radamés.*
 
-“pollihuquip” has one u too many: the key gives “señalitias”. It is the last letter from Radamés with cipher words that we have seen.
+“pollihuquip” has one u too many: the key gives “señalitias”.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · [↑ All the notices](#todos)
+
+---
+
+<a id="a50"></a>
+
+### 50 · 13 January 1910 · “A postcard with little lines”
+
+**Nuevo Mundo**, Madrid, p. 38 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 84 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=82b15ea0-fcfe-4d94-9bf3-e5ca63d46882&amp;page=38"><img src="docs/img/50_1910-01-13.png" alt="Clipping of the notice in Nuevo Mundo, 13 January 1910"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 13 January 1910, p. 38, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado y puede que todavía lo reciba, aunque sólo sea una postal con **ñituqip** como el año pasado, pero por ahora ya la había recibido, y empiezo por eso á desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como si lo piensas comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida tu—Radamés.
+
+</details>
+
+**What it says**
+
+> Se aumenta mi tristeza en estos días por la falta de tu saludo. Ciertamente que aún no han pasado, y puede que todavía lo reciba, aunque solo sea una postal con rayitas como el año pasado; pero por ahora ya la había recibido, y empiezo por eso a desconfiar. Tratándose de un cariño como el mío, causa mucha pena, como, si lo piensas, comprenderás, y mi cabeza se va al devaneo y mortificación sobre lo más temido. Tuyísimo con toda su vida, tu Radamés.
+
+**In English**
+
+> *My sadness grows these days for lack of your greeting. True, they have not yet passed, and I may still receive it, even if only a postcard with little lines like last year; but by now I had already received it, and so I begin to lose faith. With a love like mine, it causes much grief, as you will understand if you think about it, and my mind wanders off into reverie and torment over what is most feared. Ever yours with all his life, your Radamés.*
+
+The only word in cipher is *rayitas* (little lines). It is the first of the letters of 1910 and 1911, which we found after the others and did not use to work out the key.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=82b15ea0-fcfe-4d94-9bf3-e5ca63d46882&page=38) · [↑ All the notices](#todos)
+
+---
+
+<a id="a51"></a>
+
+### 51 · 31 March 1910 · “It will be the fifth”
+
+**Nuevo Mundo**, Madrid, p. 32 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 95 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=8c5a70ee-5cd6-435e-8235-6c81b6370f1a&amp;page=32"><img src="docs/img/51_1910-03-31.png" alt="Clipping of the notice in Nuevo Mundo, 31 March 1910"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 31 March 1910, p. 32, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será **boydi** **yulya** pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B por asunto que sabrás. Tengo por fin (ya era tiempo) **yeolqi** **Rofoñ** y te llevaré tu **hu-n(?)cuziyual** de los tres años pasados. Te diré lo que creo debes hacer y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy **yohapul**—Radamés.
+
+</details>
+
+**What it says**
+
+> Te suplico hagas cuanto puedas (pues sabes lo que me gusta) de estar ante palco cuando llegue. Será fecha cinco, pero estarás cuidado de ver donde costumbre si hay variación. Sería por tener que ir casa de B. por asunto que sabrás. Tengo por fin (ya era tiempo) cuenta Vejer, y te llevaré tu liquidación de los tres años pasados. Te diré lo que creo debes hacer, y en lo sucesivo. ¡Qué contento me pongo cuando me ocupo en cosa tuya y es satisfactoria! Te quiere con toda el alma tu muy celosín, Radamés.
+
+**In English**
+
+> *I beg you to do all you can (for you know how I like it) to be in front of the box when I arrive. It will be the fifth, but you will take care to look in the usual place in case there is a change. It would be because I have to go to B.'s house on a matter you will learn of. At last (it was about time) I have the Vejer account, and I will bring you your settlement for the past three years. I will tell you what I think you should do, and from now on. How happy I am when I deal with something of yours and it turns out well! Your very jealous one loves you with all his soul, Radamés.*
+
+Five words in cipher. *Cinco* (five) is confirmed by the letter of 23 January 1908, where “roulquyulya” is *veinticinco* (twenty-five). “Rofoñ” gives *Vejer*, with a capital: it looks like the name of a place or a person, and we have not looked into it. In “hu-n(?)cuziyual” the key gives “liqgidacion”: with an e instead of the c it would give *liquidación* (settlement); on the page the letter looks like a c. “B” is just an initial.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=8c5a70ee-5cd6-435e-8235-6c81b6370f1a&page=32) · [↑ All the notices](#todos)
+
+---
+
+<a id="a52"></a>
+
+### 52 · 5 May 1910 · “Answer almost by return of post”
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 72 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&amp;page=34"><img src="docs/img/52_1910-05-05.png" alt="Clipping of the notice in Nuevo Mundo, 5 May 1910"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 5 May 1910, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Procura contestar casi vuelta correo **bohuyuqi-yul** para tener(?) alegría recibir noticias directas tuyas antes salir viaje viendo **pollihuquip** que son mi vida. Que lo deseo mucho y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte **kukul** de lo que eres para(?) mí y lo que me enamoras y te quiero desenfrenadamente cada día más. Tuyísimo muy celoso hoy tu—Radamés.
+
+</details>
+
+**What it says**
+
+> Procura contestar casi vuelta correo felicitación, para tener alegría recibir noticias directas tuyas antes salir viaje, viendo señalitas, que son mi vida. Que lo deseo mucho, y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte [?mimín] de lo que eres para mí y lo que me enamoras, y te quiero desenfrenadamente cada día más. Tuyísimo, muy celoso hoy, tu Radamés.
+
+**In English**
+
+> *Try to answer almost by return of post with congratulations, so that I may have the joy of receiving news straight from you before leaving on my journey, seeing little signals, which are my life. For I wish it very much, and they ease the sadness of the fear which, as you know, has made me suffer so much for some time. I must not fail to add, to tell you, [?my darling], what you are to me and how you make me fall in love, and I love you more wildly every day. Ever yours, very jealous today, your Radamés.*
+
+Three words in cipher. “bohuyuqi-yul” is missing an a: the key gives “felicita-cin”, and with “yual” it would give *felicitación* (congratulations); the page reads “yul”. “pollihuquip” has one u too many, as in letter 44. “kukul” gives “mimín”, a word we do not know; it may belong with *mimosín*, which he uses in other letters. We give it as doubtful. In the part in clear, *tener* and *para* each have a letter that cannot be seen.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34) · [↑ All the notices](#todos)
+
+---
+
+<a id="a53"></a>
+
+### 53 · 28 July 1910 · “That silence, so inexplicable”
+
+**Nuevo Mundo**, Madrid, p. 38 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 86 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=445dd297-8039-4162-9d53-10f0316a4a3c&amp;page=38"><img src="docs/img/53_1910-07-28.png" alt="Clipping of the notice in Nuevo Mundo, 28 July 1910"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 28 July 1910, p. 38, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Nada sé de ti, más sino que vas ir paseo **iñical** con cuñado. Me causa tristeza ver realidad vida y que de todos menos de mi puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, ó comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo—Radamés.
+
+</details>
+
+**What it says**
+
+> Nada sé de ti, más sino que vas ir paseo Aragón con cuñado. Me causa tristeza ver realidad vida, y que de todos menos de mí puedes valerte, y aún más (ya que esto sea forzoso) el aislamiento voluntario en que me tienes. Sea porque no la comprendes, o comprendiéndola tengas esa resolución, me da pena ese silencio tan inexplicable. ¡A quien tanto y tan sincerísimamente te quiere, no decirle ni contarle nada de nada, ni tus impresiones de cuanto te ocurre y rodea! Tuyísimo, Radamés.
+
+**In English**
+
+> *I know nothing of you, except that you are to go on an outing to Aragon with your brother-in-law. It saddens me to see the reality of life, and that you can turn to everyone but me, and even more (granted this must be so) the voluntary isolation in which you keep me. Whether because you do not understand it, or understanding it you are so resolved, that silence, so inexplicable, grieves me. To one who loves you so much and so most sincerely, not to tell him anything at all, not even your impressions of all that happens around you! Ever yours, Radamés.*
+
+The only word in cipher is *Aragón* (Aragon).
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=445dd297-8039-4162-9d53-10f0316a4a3c&page=38) · [↑ All the notices](#todos)
+
+---
+
+<a id="a54"></a>
+
+### 54 · 5 January 1911 · “I shall arrive on the fifth”
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 92 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&amp;page=34"><img src="docs/img/54_1911-01-05.png" alt="Clipping of the notice in Nuevo Mundo, 5 January 1911"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 5 January 1911, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Si no ocurre algo que lo varíe **jociño** **zui** **yu(?)ya**. Que procures estar antepalco como sabes tanto deseo; decirte cómo iré nerviosísimo tranvía(?) tendrías que saber lo que te quiero(?) para comprenderlo. No sé donde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo(?) hoy por lo que comprenderás(?). Que me quieras mucho, muchísimo más, y te fijes(?) y pienses bien en lo que te quiere(?) y cómo te quiere tu **kukapul** y **yohapul**—Radamés.
+
+</details>
+
+**What it says**
+
+> Si no ocurre algo que lo varíe, llegaré día cinco. Que procures estar antepalco, como sabes tanto deseo. Decirte cómo iré, nerviosísimo, [?tranvía], tendrías que saber lo que te quiero para comprenderlo. No sé dónde va llegar cariño y delirio que tengo por ti. ¡Qué encantadoras han sido dos últimas temporadas! ¡Qué tranquilidad y felicidad tengo así! Nada te digo hoy, por lo que comprenderás. Que me quieras mucho, muchísimo más, y te fijes y pienses bien en lo que te quiere y cómo te quiere tu mimosín y celosín, Radamés.
+
+**In English**
+
+> *Unless something happens to change it, I shall arrive on the fifth. Do try to be in front of the box, as you know I so wish. To tell you how I shall go, most nervous, [?by tram], you would have to know how much I love you to understand it. I do not know where the love and delirium I feel for you will end. How enchanting the last two seasons have been! What peace and happiness I have like this! I tell you nothing today, for a reason you will understand. Love me much, much more, and notice and think well on how he loves you and how your pampered and jealous one loves you, Radamés.*
+
+Five words in cipher. In “yu(?)ya” the third letter is unclear; if it is an l, it gives *cinco* (five), as in letter 51. He was already using *mimosín* and *celosín* in 1908. In the part in clear several letters are blurred, marked (?) in the copy; *tranvía* (tram) is the most doubtful.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34) · [↑ All the notices](#todos)
+
+---
+
+<a id="a55"></a>
+
+### 55 · 19 January 1911 · “Seeing you only like that does not satisfy”
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 65 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=5948cf92-894c-42cb-88a3-4a0cdeb49d14&amp;page=34"><img src="docs/img/55_1911-01-19.png" alt="Clipping of the notice in Nuevo Mundo, 19 January 1911"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 19 January 1911, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Resulta lo que te había anunciado; hoy es último día primera(?) parte temporada y no ha podido ser peor; volveré y la segunda será igual; el verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan **kukapul**—Radamés.
+
+</details>
+
+**What it says**
+
+> Resulta lo que te había anunciado: hoy es último día primera parte temporada, y no ha podido ser peor; volveré y la segunda será igual. El verte solo así no satisface, pues conoces lo que soy y me pasa; todo por esta insaciable y desmedida ambición de cariño, que no sabes la que es porque... no sabes lo que te quiere tu tan mimosín, Radamés.
+
+**In English**
+
+> *It is turning out as I had told you: today is the last day of the first part of the season, and it could not have been worse; I shall come back and the second will be the same. Seeing you only like that does not satisfy, for you know what I am and what happens to me; all from this insatiable and boundless craving for love, which you do not know what it is because... you do not know how much your so pampered one loves you, Radamés.*
+
+The only word in cipher is *mimosín* (pampered one).
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5948cf92-894c-42cb-88a3-4a0cdeb49d14&page=34) · [↑ All the notices](#todos)
+
+---
+
+<a id="a56"></a>
+
+### 56 · 13 April 1911 · “Sorrows that I feel”
+
+**Nuevo Mundo**, Madrid, p. 34 (illustrated news weekly, no known political line)  
+*Signed: Radamés · Love message · Key: vowels and consonants shifted · 75 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=86a658ed-239b-4260-94ba-66f4dbb71e53&amp;page=34"><img src="docs/img/56_1911-04-13.png" alt="Clipping of the notice in Nuevo Mundo, 13 April 1911"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 13 April 1911, p. 34, CC BY 4.0; cropped.</sub></p>
+
+<details><summary><b>As printed</b></summary>
+
+> Primera parte temporada que acaba mañana no ha podido serme más triste, aún más que la anterior. Como todavía he de verte no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo ó me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo **kukapul**—Radamés.
+
+</details>
+
+**What it says**
+
+> Primera parte temporada, que acaba mañana, no ha podido serme más triste, aún más que la anterior. Como todavía he de verte, no quiero escribirte hoy tristezas que siento, pues quizás reciba consuelo antes de mi ausencia; lo dejo, por tanto, para día próximo. Tal es mi deseo de tu cariño, que si no le veo o me parece inseguro sufro horriblemente. Sobre esa ambición es la necesidad que de él tengo. Tuyo mimosín, Radamés.
+
+**In English**
+
+> *The first part of the season, which ends tomorrow, could not have been sadder for me, even more than the last. As I have still to see you, I do not want to write to you today of the sorrows I feel, for perhaps I shall receive comfort before my absence; I leave it, then, for another day. Such is my longing for your love that if I do not see it, or it seems uncertain to me, I suffer horribly. Above that craving is the need I have of it. Your pampered one, Radamés.*
+
+The only word in cipher is *mimosín* (pampered one). It is the last letter from Radamés with cipher words that we have seen.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=86a658ed-239b-4260-94ba-66f4dbb71e53&page=34) · [↑ All the notices](#todos)
 
 ---
 
@@ -1718,6 +1966,8 @@ Seven notices one after another. He puts into numbers only the sentence that hur
 
 **What can be seen.** People went on sending each other messages through the newspaper, but in clear. In *El Liberal* from 1914 to 1918 they are mixed in with the other notices. Later they have a section of their own, “Correspondencia” (correspondence): the first we have seen is of 23 May 1920, and it is still there on 18 July 1936. In the 1930s they seem fewer and shorter. That is an impression from a few days, not a count.
 
+**Other magazines (30 December 2026).** Personal messages also went on in *Mundo Gráfico* (from 1912 to 1928 at least) and in *La Tribuna* (from 1916 to 1921). We ran a program over the machine-read text of 8 pages with personal messages from 1914 to 1922 (*Mundo Gráfico*, *La Tribuna*, *La Nación* and *Nuevo Mundo*): no word in cipher came up, only the machine's errors. And we made 6 more searches with common words written in the number keys (for example `m5ñ5n5`, *mañana*): they gave letter [49](#a49), from 1907, and nothing after 1913.
+
 **What cannot be said.** We have seen nothing that proves messages of conspiracy, but we cannot rule them out either. An ordinary sentence, agreed beforehand, looks just like any other notice. There may be notices in cipher on the days we have not looked at, or of a kind we failed to see.
 
 [↑ All the notices](#todos)
@@ -1732,7 +1982,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
-| *Nuevo Mundo* | 20 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
+| *Nuevo Mundo* | 28 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
 | *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
@@ -1753,9 +2003,11 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 47 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 2,806 printed words, 16 are unread and 23 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **The two keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
-- **All or almost.** 31 notices are read in full. The others have some gap or one of the 13 doubtful words, marked with [?].
+- **Checked.** The 55 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 3,439 printed words, 16 are unread and 29 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
+- **Radamés in 1910 and 1911, with the key untouched.** These seven letters turned up later and were not used to find the key. Of their 18 words in cipher, 12 come out clean, such as *rayitas*, *fecha*, *cinco*, *llegaré* or *Aragón*. Four more come out one letter off, which we explain in each entry. Two remain doubtful: *Vejer*, which looks like a name, and “mimín”.
+- **Zaragoza's key (49) is the least tested.** It is a single, short letter. We found the key from its first eight words in cipher and then read the next twelve without changing it. But we had seen those twelve while copying: they were not set aside beforehand. A [program](analisis/leer_zaragoza.py) repeats this. On the twelve, the key gives 8 words that are in *Don Quixote*; the best of the other 119 ways of sharing out the vowels gives 7. The keys 54321 and 12345 give none of the 20. The margin is small because short words, such as *el*, *ella* or *ven*, also come out with other keys.
+- **All or almost.** 37 notices are read in full. The others have some gap or one of the 15 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
