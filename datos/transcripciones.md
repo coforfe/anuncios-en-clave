@@ -716,6 +716,23 @@ t5rd4 reya.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
 
+## 65. 1909-10-04, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e54a1bc8-935b-4a9e-bf70-eec467404d41&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+5195 935, 6275z2(1) 4d 1 1¦2
+5 (1) 1¦2 2 (1) 3s, 62 (1) 41
+2 1¦2 (1) 5s 3 s5 1¦2 3s3v (1)2
+1¦2 4 s4d3v12 4d 21 41q 4 1¦2
+27955(?). 7365, 321¦2 s4 2d(1)54s4d
+62947 1¦2 4.
+```
+
+**Lectura.** Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te [?ormaa], rica. Estoi deseando comerte.
+
+Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis» ni «ormaa»; puede que haya erratas. «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. Lectura en parte y dudosa: la vuelta de las palabras no se ha probado en texto apartado.
+
 ## 64. 1909-10-20, *El Liberal*, p. 6
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=03312f7b-153c-4600-81ec-1196e69e8e2b&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
@@ -750,6 +767,36 @@ Te escribo con alegría por lo que sabes, pero que no puedes calcular por no hab
 **Lectura.** Te escribo con alegría por lo que sabes, pero que no puedes calcular por no haberla experimentado. Creo podrás ya mandarme, al leer estos renglones, el siempre débil pisotón para el fuertísimo que ambiciono. Tú no puedes ambicionar nada, pues tienes a rebosamiento cuanto puedes desear de tu enamoradísimo Radamés.
 
 Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conocía.
+
+## 66. 1909-10-23, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a161cdea-b16d-4d66-9469-87e8daae9b22&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Contrarió mucho que no S,
+no lo esperaba, mientras no
+la acostumbres s6837615(1)d2
+te convenga iremos de mal en
+peor, ella cuando quiere y tú
+no pides explicaciones. Cuan-
+do L no tenga que hacer en
+ocho días no habrá teatro, no
+has hecho esto ni en los tiem-
+pos malos, es verdad que aho-
+ra lo remedias escribiéndo-
+me. 4s 1¦2 23d4s4sp476d2. Si in-
+tentan sitiar mi voluntad, ha-
+cerme la forzosa, 74 (1) 37356s-
+1¦2 562 (1) 82s932s, pero mi vo-
+luntad 3936573(?) (1) 2 no tienen
+ejemplo.
+```
+
+**Lectura.** Contrarió mucho que no S, no lo esperaba. Mientras no la acostumbres [a] salir cuando te convenga, iremos de mal en peor: ella, cuando quiere, y tú no pides explicaciones. Cuando L no tenga que hacer, en ocho días no habrá teatro. No has hecho esto ni en los tiempos malos; es verdad que ahora lo remedias escribiéndome. Estoi desesperado. Si intentan sitiar mi voluntad, hacerme la forzosa, reñiría asta con los míos; pero mi voluntad y mi cariño no tienen ejemplo.
+
+Leído como errata o con otra grafía: `s6837615(1)d2` → «salir cuando»; `23d4s4sp476d2` → «oi desesperado»; `37356s1¦2` → «iría ast».
+
+Salió en el barrido de octubre, con la clave ya escrita, y se lee con ella sin tocarla. Los grupos en clave dan «salir cuando», «estoi desesperado», «reñiría asta con los míos» y «y mi cariño». Tres veces hay un 6 donde hace falta una a, la errata que ya conocemos del 60 y del 62: «s6837» (salir), «…p476d2» (desesperado) y «…6s1¦2» (asta). El primer signo de «3936573» no se ve bien. S y L van en claro: S ya era un sitio en la serie de «H. de S.», y L sale también en el 64. «Hacer la forzosa» es obligar a alguien a algo. No sabemos quién es «ella».
 
 ## 58. 1909-11-26, *El Liberal*, p. 6
 

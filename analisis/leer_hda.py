@@ -16,8 +16,12 @@ Qué hace:
   4. control negativo A: 1000 claves al azar, con los mismos 11 signos puestos sobre letras distintas cualesquiera;
   5. control negativo B: solo la clave de «H. de S.» (las vocales), sin las consonantes nuevas;
   6. control positivo: una frase en claro cifrada con la clave y con espacios al azar, y vuelta a leer;
-  7. aparte, el 64 (20-10), encontrado el 30-12-2026 después de publicar la serie: se lee con la clave sin tocar
-     y con otras 1000 claves al azar. No entra en las cuentas de 3 a 5, que se escribieron antes.
+  7. aparte, el 64 (20-10) y el 66 (23-10), encontrados el 30-12-2026 después de publicar la serie: se leen con la
+     clave sin tocar y con otras 1000 claves al azar. No entran en las cuentas de 3 a 5, que se escribieron antes;
+  8. aparte, el 65 (4-10), que tiene palabras escritas al revés, como las de «H. de S.»: se mide cuánto se cubre con
+     palabras de 3 letras o más puestas derechas o al revés (el 1 puede ser u o la letra l), con la clave y con
+     1000 claves al azar que tienen la misma libertad; cuánto se cubre con la clave si no se deja dar la vuelta;
+     y, para comparar, cuánto sube dar la vuelta en los otros anuncios de la serie, que se leen derechos.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -27,7 +31,8 @@ import pathlib, random, re, sys, tomllib, unicodedata
 
 SEED = 20261230
 AJUSTE, PRUEBA = (59, 60, 61, 62), (63, 58)
-DESPUES = (64,)                                  # apareció después de publicar; se mira aparte
+DESPUES = (64, 66)                               # aparecieron después de publicar; se miran aparte
+VUELTA = 65                                      # palabras derechas o al revés
 SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
@@ -70,6 +75,20 @@ def cubre(s, lexico, largo=3):
         mejor[i] = mejor[i - 1]
         for j in range(max(0, i - 16), i - largo + 1):
             if s[j:i] in lexico:
+                mejor[i] = max(mejor[i], mejor[j] + i - j)
+    return mejor[-1]
+
+
+def cubre_vuelta(s, lexico, doble, largo=3):
+    """Como cubre(), pero cada palabra puede ir derecha o al revés, y la «U» (el 1 impreso) vale doble[0] o doble[1]."""
+    mejor = [0] * (len(s) + 1)
+    for i in range(1, len(s) + 1):
+        mejor[i] = mejor[i - 1]
+        for j in range(max(0, i - 16), i - largo + 1):
+            trozo, formas = s[j:i], [""]
+            for ch in trozo:
+                formas = [f + x for f in formas for x in (doble if ch == "U" else (ch,))]
+            if any(f in lexico or f[::-1] in lexico for f in formas):
                 mejor[i] = max(mejor[i], mejor[j] + i - j)
     return mejor[-1]
 
@@ -131,6 +150,33 @@ def main():
         print(f"7. Aparecido después de publicar, {n} ({datos[n]['fecha']}): " + " | ".join(leer(t) for t in cif)
               + f"\n   {suya:.0%} en palabras; 1000 claves al azar: media {sum(otras) / len(otras):.0%}, "
               f"la mejor {otras[-1]:.0%}; con {suya:.0%} o más: {sum(x >= suya for x in otras)}.")
+
+    cif = "".join(trozos(datos[VUELTA]["texto"]))
+    def con_u(clave):                            # el 1 impreso se marca «U»: vale su letra o la l
+        x = llano(leer(cif, clave)).replace("y", "i")
+        assert len(x) == len(cif)
+        return "".join("U" if c == "1" else ch for c, ch in zip(cif, x))
+    s = con_u(CLAVE)
+    suya = cubre_vuelta(s, lexico, ("u", "l")) / len(s)
+    derecha = cubre(leer(cif), lexico) / len(s)
+    rng3, otras = random.Random(SEED + 2), []
+    for _ in range(1000):
+        k = dict(zip(SIGNOS, rng3.sample(LETRAS, len(SIGNOS))))
+        x = con_u(k)
+        otras.append(cubre_vuelta(x, lexico, (llano(k["1"]), "l")) / len(x))
+    otras.sort()
+    print(f"8. Palabras derechas o al revés, {VUELTA} ({datos[VUELTA]['fecha']}): {s}\n   con la clave, {suya:.0%} en palabras "
+          f"(sin dar la vuelta, {derecha:.0%}); 1000 claves al azar con la misma libertad: media "
+          f"{sum(otras) / len(otras):.0%}, la mejor {otras[-1]:.0%}; con {suya:.0%} o más: {sum(x >= suya for x in otras)}.")
+
+    suben = []                                   # cuánto sube dar la vuelta en los que se leen derechos
+    for n in AJUSTE + PRUEBA + DESPUES:
+        c = "".join(trozos(datos[n]["texto"]))
+        x = llano(leer(c)).replace("y", "i")
+        u = "".join("U" if ch == "1" else y for ch, y in zip(c, x))
+        suben.append(cubre_vuelta(u, lexico, ("u", "l")) / len(x) - cubre(x, lexico) / len(x))
+    print(f"   En los otros {len(suben)} anuncios, que se leen derechos, dejar dar la vuelta sube de 0 a "
+          f"{max(suben):.0%} (media {sum(suben) / len(suben):.0%}); en el {VUELTA}, {suya - derecha:.0%}.")
 
     ok = iguales == 0 and buena > azar[len(azar) // 2]
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")

@@ -12,7 +12,7 @@
 # sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
 #   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer;
 #   hda = H. de A. (El Liberal, 1909): vocales 54321, 6 = c, 7 = r, 8 = l, 9 = m, «(1)» o «(i)» = n, «1¦2» = t
-# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-64 H. de A.); el archivo va por fecha
+# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-66 H. de A.); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
@@ -807,6 +807,24 @@ nota_es = "«L. C.» es probablemente la Lista de Correos: es una deducción."
 nota_en = "“L. C.” is probably *Lista de Correos* (poste restante); that is a deduction."
 
 [[anuncio]]
+n = 65
+fecha = "1909-10-04"
+periodico = "El Liberal"
+pagina = 6
+id = "e54a1bc8-935b-4a9e-bf70-eec467404d41"
+sistema = "hda"
+modo = "vuelta"
+grupo = "hda"
+firma = ""
+asunto_es = "«Alma mía, corazón»"
+asunto_en = "“My soul, my heart”"
+texto = '''5195 935, 6275z2(1) 4d 1 1¦2 / 5 (1) 1¦2 2 (1) 3s, 62 (1) 41 / 2 1¦2 (1) 5s 3 s5 1¦2 3s3v (1)2 / 1¦2 4 s4d3v12 4d 21 41q 4 1¦2 / 27955(?). 7365, 321¦2 s4 2d(1)54s4d / 62947 1¦2 4.'''
+lectura = '''Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te [?ormaa], rica. Estoi deseando comerte.'''
+lectura_en = '''My soul, my heart: of your [?antonis]; with the saint's day and the visits, do not forget what I [?ormaa] you, my lovely. I am longing to eat you up.'''
+nota_es = "Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis» ni «ormaa»; puede que haya erratas. «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. Lectura en parte y dudosa: la vuelta de las palabras no se ha probado en texto apartado."
+nota_en = "It turned up in the October sweep, with the key already written down. It is almost wholly in cipher and has a large initial, “5”. With the key untouched, *alma mía* (my soul), *corazón* (heart), *con el*, *no te*, *rica* and *comer te* come out the right way round. Other words come out backwards: “otnas” (*santo*), “satisiv” (*visitas*), “sedivlo” (*olvides*), “euq” (*que*), “iotse” (*estoi*) and “odnaesed” (*deseando*). Writing words backwards is what “H. de S.” did in 1908 and 1909, in this same newspaper. Here the 1 stands for u or for the letter l, which look the same in this type: “5195” is *alma*. We do not read “antonis” or “ormaa”; there may be misprints. *Con el santo y visitas* may be someone's saint's day, with its visits: 4 October is Saint Francis's day. That is a deduction. A partial and doubtful reading: turning the words round has not been tested on text set aside."
+
+[[anuncio]]
 n = 64
 fecha = "1909-10-20"
 periodico = "El Liberal"
@@ -841,6 +859,25 @@ lectura = '''Te escribo con alegría por lo que sabes, pero que no puedes calcul
 lectura_en = '''I write to you with joy for the reason you know, but which you cannot measure because you have not felt it. I think that on reading these lines you can now send me the ever feeble tread on the foot, for the very strong one I long for. You can long for nothing, for you have in abundance all you can wish for from your most loving Radamés.'''
 nota_es = "Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conocía."
 nota_en = "As in number 46, the only word in cipher is *pisotón*, which was already known."
+
+[[anuncio]]
+n = 66
+fecha = "1909-10-23"
+periodico = "El Liberal"
+pagina = 6
+id = "a161cdea-b16d-4d66-9469-87e8daae9b22"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Si intentan sitiar mi voluntad»"
+asunto_en = "“If they try to besiege my will”"
+texto = '''<<Contrarió mucho que no S, / no lo esperaba, mientras no / la acostumbres>> s6837615(1)d2 / <<te convenga iremos de mal en / peor, ella cuando quiere y tú / no pides explicaciones. Cuan- / do L no tenga que hacer en / ocho días no habrá teatro, no / has hecho esto ni en los tiem- / pos malos, es verdad que aho- / ra lo remedias escribiéndo- / me.>> 4s 1¦2 23d4s4sp476d2<<. Si in- / tentan sitiar mi voluntad, ha- / cerme la forzosa,>> 74 (1) 37356s- / 1¦2 562 (1) 82s932s<<, pero mi vo- / luntad>> 3936573(?) (1) 2 <<no tienen / ejemplo.>>'''
+erratas = {"s6837615(1)d2" = "salir cuando", "23d4s4sp476d2" = "oi desesperado", "37356s1¦2" = "iría ast"}
+lectura = '''Contrarió mucho que no S, no lo esperaba. Mientras no la acostumbres [a] salir cuando te convenga, iremos de mal en peor: ella, cuando quiere, y tú no pides explicaciones. Cuando L no tenga que hacer, en ocho días no habrá teatro. No has hecho esto ni en los tiempos malos; es verdad que ahora lo remedias escribiéndome. Estoi desesperado. Si intentan sitiar mi voluntad, hacerme la forzosa, reñiría asta con los míos; pero mi voluntad y mi cariño no tienen ejemplo.'''
+lectura_en = '''It upset me greatly that there was no S; I did not expect it. Until you get her used to [your] going out when it suits you, we will go from bad to worse: she, when she wants, and you ask for no explanations. When L has nothing to do, in eight days there will be no theatre. You did not do this even in the bad times; it is true that now you make up for it by writing to me. I am desperate. If they try to besiege my will, to force my hand, I would quarrel even with my own family; but my will and my love have no equal.'''
+nota_es = "Salió en el barrido de octubre, con la clave ya escrita, y se lee con ella sin tocarla. Los grupos en clave dan «salir cuando», «estoi desesperado», «reñiría asta con los míos» y «y mi cariño». Tres veces hay un 6 donde hace falta una a, la errata que ya conocemos del 60 y del 62: «s6837» (salir), «…p476d2» (desesperado) y «…6s1¦2» (asta). El primer signo de «3936573» no se ve bien. S y L van en claro: S ya era un sitio en la serie de «H. de S.», y L sale también en el 64. «Hacer la forzosa» es obligar a alguien a algo. No sabemos quién es «ella»."
+nota_en = "It turned up in the October sweep, with the key already written down, and reads with it untouched. The cipher groups give *salir cuando* (going out when), *estoi desesperado* (I am desperate), *reñiría asta con los míos* (I would quarrel even with my own family) and *y mi cariño* (and my love). Three times there is a 6 where an a is needed, the misprint we already know from 60 and 62: “s6837” (*salir*), “…p476d2” (*desesperado*) and “…6s1¦2” (*asta*). The first sign of “3936573” is not clear. S and L are in clear: S was already a place in the series of “H. de S.”, and L also appears in 64. *Hacer la forzosa* is to force someone's hand. We do not know who “she” is."
 
 [[anuncio]]
 n = 58

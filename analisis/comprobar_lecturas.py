@@ -98,6 +98,16 @@ def palabras_lectura(t):
     t = re.sub(r"\[[^\]]*\]|//", " ", t)             # huecos y palabras puestas por nosotros: fuera
     return [llano(p) for p in t.split() if llano(p)]
 
+def vuelta(letras, palabras):
+    """H. de A., 4-10-1909: ¿se puede cortar la salida de la clave en las palabras de la lectura, cada una derecha
+    o al revés? El 1 impreso sale como u, pero en esta letra de imprenta es igual que la l: vale las dos."""
+    igual = lambda x, y: x == y or (x == "u" and y == "l")
+    puntos = {0}
+    for w in palabras:
+        puntos = {i + len(w) for i in puntos for v in (w, w[::-1])
+                  if all(igual(x, y) for x, y in zip(letras[i:i + len(w)], v)) and i + len(w) <= len(letras)}
+    return len(letras) in puntos
+
 def suena(p):
     """Letras que en esta escritura valen lo mismo: y/i."""
     return p.replace("y", "i")
@@ -105,7 +115,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 65)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 67)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:
@@ -124,6 +134,12 @@ def main():
             s = re.sub(r"\bpor que\b", "porque", s).replace("a pesar", "apesar")
             v[:] = s.split()
         h, e = sum(x[2] == "sin leer" for x in d), sum(x[2] == "errata" for x in d)
+        if a["modo"] == "vuelta":                     # palabras derechas o al revés (ver vuelta())
+            ok = vuelta("".join(da), dice)
+            tot += len(d); huecos += h; erratas += e; malos += not ok
+            print(f"{a['n']:>2} {a['fecha']}  {len(d):>3} palabras, {h} sin leer, {e} erratas  "
+                  f"{'BIEN (palabras derechas o al revés)' if ok else 'REVISAR: no se corta en las palabras de la lectura'}")
+            continue
         # una diferencia que solo es de espacios («deti» / «de ti») no cuenta: las letras son las mismas
         difs = [(da[i:j], dice[k:l]) for o, i, j, k, l in difflib.SequenceMatcher(None, da, dice, False).get_opcodes()
                 if o != "equal" and "".join(da[i:j]) != "".join(dice[k:l])]
