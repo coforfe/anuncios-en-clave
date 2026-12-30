@@ -716,6 +716,29 @@ t5rd4 reya.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
 
+## 64. 1909-10-20, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=03312f7b-153c-4600-81ec-1196e69e8e2b&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Desde el domingo 3 1¦2 en
+que por afecto exagerado
+lso familia B no vi L, no
+vivo, mi pena ha aumen-
+tado plei, ¿qué es? pido D.
+6174 pronto, no olvides que H
+es única persona que 62(1)(?),
+826175, sin miras egoístas. Des-
+de hoy 2.ª 1 antes, hoy 4 1¦2,
+siguiente 6(?). Ayer bis 10 1¦2,
+2 1¦2, ansiaba. Otro también.
+Último instante gran alegría.
+```
+
+**Lectura.** Desde el domingo 3 ½, en que por afecto exagerado [?lso] familia B no vi L, no vivo; mi pena ha aumentado [?plei]. ¿Qué es? Pido D. cure pronto. No olvides que H es única persona que con locura, sin miras egoístas… Desde hoy 2.ª 1 antes; hoy 4 ½, siguiente [?6]. Ayer bis 10 ½, 2 ½, ansiaba. Otro también. Último instante, gran alegría.
+
+Lo encontramos después de publicar la serie, al mirar en la imagen una pista del buscador («no olvides»). Es el más antiguo: la serie empieza, por lo menos, el 20 de octubre. Solo tiene tres grupos en clave y salen con la clave sin tocar: «6174» da «cure», «62(1)» da «con» y «826175» da «locura», como al final del 58. El signo de dentro del paréntesis está mal impreso y parece «:». Aquí «1¦2» va siempre detrás de una hora («hoy 4 1¦2», «10 1¦2»): es la fracción ½ de la imprenta. En diciembre el mismo signo vale t. Por eso creemos que la t se escribió con la fracción ½, pero es una deducción. «D.» puede ser Dios. «lso» puede ser «los» con dos letras cambiadas. No sabemos qué es «plei», ni quiénes son B y L.
+
 ## 48. 1909-10-21, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=f04ff78b-f850-42f2-80f8-44c6ffa620e8&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés

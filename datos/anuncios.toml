@@ -12,7 +12,7 @@
 # sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
 #   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer;
 #   hda = H. de A. (El Liberal, 1909): vocales 54321, 6 = c, 7 = r, 8 = l, 9 = m, «(1)» o «(i)» = n, «1¦2» = t
-# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-63 H. de A.); el archivo va por fecha
+# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-64 H. de A.); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
@@ -805,6 +805,24 @@ lectura = '''Aún no está en mi poder por no haber llegado L. C.; espero será 
 lectura_en = '''It is not yet in my hands because it has not reached L. C.; I hope it will be today; unlucky even in this; for I long for it with mad impatience. Yesterday afternoon I had a heart attack, I was suffocating by the moment, and up to the time of placing this, 6 in the afternoon, I am not well, although better. Do not forget me for a moment; see how I adore you with the most delirious affection.'''
 nota_es = "«L. C.» es probablemente la Lista de Correos: es una deducción."
 nota_en = "“L. C.” is probably *Lista de Correos* (poste restante); that is a deduction."
+
+[[anuncio]]
+n = 64
+fecha = "1909-10-20"
+periodico = "El Liberal"
+pagina = 6
+id = "03312f7b-153c-4600-81ec-1196e69e8e2b"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Desde el domingo no vivo»"
+asunto_en = "“Since Sunday I am not living”"
+texto = '''<<Desde el domingo 3 1¦2 en / que por afecto exagerado / lso familia B no vi L, no / vivo, mi pena ha aumen- / tado plei, ¿qué es? pido D.>> / 6174 <<pronto, no olvides que H / es única persona que>> 62(1)(?)<<,>> / 826175<<, sin miras egoístas. Des- / de hoy 2.ª 1 antes, hoy 4 1¦2, / siguiente 6(?). Ayer bis 10 1¦2, / 2 1¦2, ansiaba. Otro también. / Último instante gran alegría.>>'''
+lectura = '''Desde el domingo 3 ½, en que por afecto exagerado [?lso] familia B no vi L, no vivo; mi pena ha aumentado [?plei]. ¿Qué es? Pido D. cure pronto. No olvides que H es única persona que con locura, sin miras egoístas… Desde hoy 2.ª 1 antes; hoy 4 ½, siguiente [?6]. Ayer bis 10 ½, 2 ½, ansiaba. Otro también. Último instante, gran alegría.'''
+lectura_en = '''Since Sunday at 3½, when out of exaggerated affection [?lso] family B, I did not see L, I am not living; my grief has grown [?plei]. What is it? I ask D. to cure soon. Do not forget that H is the only person who madly, without selfish aims… From today, 2nd, 1 earlier; today 4½, next [?6]. Yesterday bis 10½, 2½, I longed. Another one too. Last moment, great joy.'''
+nota_es = "Lo encontramos después de publicar la serie, al mirar en la imagen una pista del buscador («no olvides»). Es el más antiguo: la serie empieza, por lo menos, el 20 de octubre. Solo tiene tres grupos en clave y salen con la clave sin tocar: «6174» da «cure», «62(1)» da «con» y «826175» da «locura», como al final del 58. El signo de dentro del paréntesis está mal impreso y parece «:». Aquí «1¦2» va siempre detrás de una hora («hoy 4 1¦2», «10 1¦2»): es la fracción ½ de la imprenta. En diciembre el mismo signo vale t. Por eso creemos que la t se escribió con la fracción ½, pero es una deducción. «D.» puede ser Dios. «lso» puede ser «los» con dos letras cambiadas. No sabemos qué es «plei», ni quiénes son B y L."
+nota_en = "We found it after publishing the series, when we looked on the image at a lead from the search engine (“no olvides”). It is the oldest one: the series begins on 20 October at the latest. It has only three groups in cipher, and they come out with the key untouched: “6174” gives *cure* (may cure), “62(1)” gives *con* and “826175” gives *locura*, as at the end of number 58. The sign inside the brackets is badly printed and looks like “:”. Here “1¦2” always follows an hour (“hoy 4 1¦2”, “10 1¦2”): it is the printer's fraction ½. In December the same sign stands for t. So we think the t was written with the fraction ½, but that is a deduction. “D.” may be God (*Dios*). “lso” may be *los* with two letters swapped. We do not know what “plei” is, nor who B and L are."
 
 [[anuncio]]
 n = 48

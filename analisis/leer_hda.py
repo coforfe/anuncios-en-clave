@@ -15,7 +15,9 @@ Qué hace:
      y unas palabras de hacia 1900; no se añade ninguna palabra sacada de estas lecturas);
   4. control negativo A: 1000 claves al azar, con los mismos 11 signos puestos sobre letras distintas cualesquiera;
   5. control negativo B: solo la clave de «H. de S.» (las vocales), sin las consonantes nuevas;
-  6. control positivo: una frase en claro cifrada con la clave y con espacios al azar, y vuelta a leer.
+  6. control positivo: una frase en claro cifrada con la clave y con espacios al azar, y vuelta a leer;
+  7. aparte, el 64 (20-10), encontrado el 30-12-2026 después de publicar la serie: se lee con la clave sin tocar
+     y con otras 1000 claves al azar. No entra en las cuentas de 3 a 5, que se escribieron antes.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -25,6 +27,7 @@ import pathlib, random, re, sys, tomllib, unicodedata
 
 SEED = 20261230
 AJUSTE, PRUEBA = (59, 60, 61, 62), (63, 58)
+DESPUES = (64,)                                  # apareció después de publicar; se mira aparte
 SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
@@ -45,7 +48,7 @@ def signos(t):
 
 def trozos(texto):
     """Lo cifrado de un anuncio (lo que no va entre << >>), en trozos seguidos, sin espacios."""
-    texto = re.sub(r"~?-\s*/\s*", "", texto)
+    texto = re.sub(r"~?-\s*/\s*", "", texto).replace("(?)", "")      # «(?)» marca un signo dudoso: no es del texto
     fuera = re.sub(r"<<.*?>>", "|", texto, flags=re.S)
     out = []
     for t in fuera.split("|"):
@@ -119,6 +122,15 @@ def main():
     vuelta = leer(con_espacios.replace(" ", ""))
     print(f"6. Control positivo: «{frase}»\n   cifrada con espacios al azar: {con_espacios.replace('N', '(1)').replace('T', '1¦2')}"
           f"\n   leída: {vuelta} → {cubre(vuelta, lexico) / len(vuelta):.0%} en palabras")
+
+    rng2 = random.Random(SEED + 1)
+    for n in DESPUES:
+        cif = trozos(datos[n]["texto"])
+        suya = nota(cif, lexico)
+        otras = sorted(nota(cif, lexico, dict(zip(SIGNOS, rng2.sample(LETRAS, len(SIGNOS))))) for _ in range(1000))
+        print(f"7. Aparecido después de publicar, {n} ({datos[n]['fecha']}): " + " | ".join(leer(t) for t in cif)
+              + f"\n   {suya:.0%} en palabras; 1000 claves al azar: media {sum(otras) / len(otras):.0%}, "
+              f"la mejor {otras[-1]:.0%}; con {suya:.0%} o más: {sum(x >= suya for x in otras)}.")
 
     ok = iguales == 0 and buena > azar[len(azar) // 2]
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
