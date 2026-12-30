@@ -716,6 +716,75 @@ t5rd4 reya.
 
 «L. C.» es probablemente la Lista de Correos: es una deducción.
 
+## 67. 1909-09-14, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=11934bee-4026-439a-93fb-ade2ff9a0a46&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Hasta las 8 plagrau, 1¦21v4
+41q 3794 porque quedé
+485d2, después volví. Te en-
+señaré un 74 1¦2 751¦22 de
+d5935(1) 3 sh(1)275 que tengo
+por casualidad. 938 6573835s(?).
+```
+
+**Lectura.** Hasta las 8 [?plagrau]; tuve que irme porque quedé [h]elado; después volví. Te enseñaré un retrato de Damián y señora que tengo por casualidad. Mil caricias.
+
+Leído como errata o con otra grafía: `sh(1)275` → «señora»; `6573835s` → «caricias».
+
+Salió en el barrido de septiembre, con el detector nuevo. Es el primero de la serie que conocemos, tres semanas antes del 65. Con la clave sin tocar salen «tuve», «irme», «elado» (helado, sin h), «retrato», «damian», «mil». «Que» va al revés («41q» da «euq»), como en el 65. Dos signos no cuadran: en «sh(1)275» (señora) hay una h donde va un 4, y en «6573835s» (caricias) un 8 donde va un 6; ese 8 se ve mal. «Plagrau», en claro, puede ser la misma palabra que «plagran» del 69; no sabemos qué es. Damián es un nombre de pila: no intentamos saber quién era.
+
+## 68. 1909-09-19, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a8a84099-c06e-4ce8-af89-a6fd922ded8d&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+¿62(1)q134(1) 4s1¦25b5? 2.ª 41q
+(1)3 94 9375s1¦24 o(?) 72p 4s2 5b6-
+(1)6(?). 1¦24 272d5.
+```
+
+**Lectura.** ¿Con quién estaba? 2.ª [vez] que ni me miraste [?o]. Por eso [...]. Te adoro.
+
+Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cif()`, no `cifn()`. Son tres líneas muy empastadas. Con la clave sin tocar salen «con quién estaba», «ni me miraste», «eso» y «te». Van al revés «que» («euq»), «por» («rop») y «adoro» («oroda»), como en el 70. «2.ª» va en claro, igual que en el 64. El primer signo puede ser 6 o una C, y el de «9375s1¦24» (miraste) un 9 o un 0. No leemos la «o» que sigue ni «5b6(1)6». Lectura en parte.
+
+## 69. 1909-09-26, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a1993d75-0e72-4755-a6ae-053dcbc0725c&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+De 7 1¦2 á 8 1¦2 plagran, (1)2
+4s 4d(1)2d s2 94 1¦2 43s; si
+fueras 6292 s53b1d(?) 94 hs673-
+b3766s(?) 23 d3634(1)d294 31q(?)
+hicisteis. 59b734(1)1¦2 2
+6523635s(?) 6573 1¦25.
+```
+
+**Lectura.** De 7 ½ a 8 ½ [?plagran]: no es donde os metéis. Si fueras como [...], me escribirías [h]oy diciéndome qué hicisteis. [H]ambriento [de] caricias, carita.
+
+Leído como errata o con otra grafía: `hs673b3766s` → «escribirías»; `31q` → «que»; `6523635s` → «caricias».
+
+Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cifn()`, no `cif()`. Impresión muy empastada. Con la clave sin tocar salen «no es», «metéis», «como», «me», «oi» (hoy, sin h), «diciéndome», «ambriento» (hambriento, sin h) y «carita». Van al revés «donde» («ednod») y «os» («so»). Tres grupos necesitan un signo cambiado y se dan como errata: «hs673b3766s» (escribirías: h por 4, y 66 donde van 35), «31q» (que: 3 por 4) y «6523635s» (caricias: 2 por 7). No leemos «s53b1d». «Plagran» va en claro y sale también en el 67. Lectura en parte y dudosa.
+
+## 70. 1909-09-30, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=da1de93e-896a-403f-8518-37009f6bf1fe&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+2(1) 49 562h6(?) 41q 2(1) 2.ª 3s
+5 1¦2 3s3v, 274p 41q72p
+s2d57746 s(1)2?35b(?); 4 1¦2 272d6(?)
+2(1)3756 2823b67(?), 5637.
+```
+
+**Lectura.** No me choca que no 2.ª y visitas, pero porque cerrados [...]; te adoro, cariño [...], rica.
+
+Leído como errata o con otra grafía: `272d6` → «adoro».
+
+Salió en el barrido de septiembre: lo marcaron los tres detectores. Lleva una inicial grande, «2». Casi todo va al revés: «on» (no), «em» (me), «acohc» (choca), «euq» (que), «isatisiv» (y visitas, como en el 65), «orep» (pero), «euqrop» (porque), «sodarrec» (cerrados), «et» (te), «oñirac» (cariño) y «acir» (rica). En «272d6» (adoro) hay un 6 donde va un 5, la errata de siempre. El signo de «562h6» puede ser h o b. No leemos «s(1)2?35b» (quizá balcones, con dos signos que no cuadran) ni «2823b67». El sentido de la primera frase no está claro. Lectura en parte.
+
 ## 65. 1909-10-04, *El Liberal*, p. 6
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e54a1bc8-935b-4a9e-bf70-eec467404d41&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
@@ -731,7 +800,7 @@ t5rd4 reya.
 
 **Lectura.** Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te [?ormaa], rica. Estoi deseando comerte.
 
-Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis» ni «ormaa»; puede que haya erratas. «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. Lectura en parte y dudosa: la vuelta de las palabras no se ha probado en texto apartado.
+Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis» ni «ormaa»; puede que haya erratas. «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. La vuelta de las palabras se probó después en los cuatro anuncios de septiembre (67 a 70), que no se usaron para formularla, y pasó la prueba. Lectura en parte.
 
 ## 64. 1909-10-20, *El Liberal*, p. 6
 

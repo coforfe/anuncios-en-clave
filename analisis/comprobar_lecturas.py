@@ -115,7 +115,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 67)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 71)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:
