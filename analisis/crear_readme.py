@@ -140,7 +140,18 @@ ES = f'''# Anuncios en clave en la prensa española antes de la Guerra Civil (ha
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
+<table>
+<tr>
+<td align="center" valign="middle" width="40%"><a href="docs/img/17_1908-10-04.png"><img src="docs/img/17_1908-10-04.png" width="320" alt="Recorte del anuncio de El Liberal del 4 de octubre de 1908"></a><br><sub><b>El anuncio</b>, tal como salió impreso.</sub></td>
+<td align="center" valign="middle"><a href="docs/img/17_1908-10-04_pagina.png"><img src="docs/img/17_1908-10-04_pagina.png" width="420" alt="Página 6 de El Liberal del 4 de octubre de 1908, con el anuncio en un recuadro rojo"></a><br><sub><b>La página entera</b>, la 6 de ese día. El anuncio está en el recuadro rojo. Pulsa para ampliar.</sub></td>
+</tr>
+</table>
+
+<sub>Imágenes: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 de octubre de 1908, p. 6, CC BY 4.0. El recuadro rojo es nuestro.</sub>
+
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **{len(A)} anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: {amor} leídos y {len(sinleer)} sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+
+**Por qué cuesta encontrarlos.** El anuncio ocupa menos del 0,3 % de la página, entre decenas de anuncios por palabras y de reclamos de comercios. No lleva ninguna marca que lo distinga. Y el texto que la máquina de la Biblioteca Nacional ha leído en esa página dice «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: confunde letras y números, así que buscar por palabras falla a menudo. Hay que dar con la página, mirarla y copiar el anuncio a mano.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
@@ -318,7 +329,18 @@ EN = f'''# Notices in cipher in the Spanish press before the Civil War (up to Ju
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
+<table>
+<tr>
+<td align="center" valign="middle" width="40%"><a href="docs/img/17_1908-10-04.png"><img src="docs/img/17_1908-10-04.png" width="320" alt="Clipping of the notice in El Liberal, 4 October 1908"></a><br><sub><b>The notice</b>, as it was printed.</sub></td>
+<td align="center" valign="middle"><a href="docs/img/17_1908-10-04_pagina.png"><img src="docs/img/17_1908-10-04_pagina.png" width="420" alt="Page 6 of El Liberal, 4 October 1908, with the notice in a red box"></a><br><sub><b>The whole page</b>, page 6 of that day. The notice is in the red box. Click to enlarge.</sub></td>
+</tr>
+</table>
+
+<sub>Images: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 October 1908, p. 6, CC BY 4.0. The red box is ours.</sub>
+
 From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **{len(A)} notices in cipher** we have found in the Spanish press before the Civil War: {amor} read and {len(sinleer)} unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+
+**Why they are hard to find.** The notice takes up less than 0.3% of the page, among dozens of classified ads and shop advertisements. Nothing marks it out. And the text that the National Library's machine has read on that page says «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: it mixes up letters and numbers, so searching by words often fails. One has to find the page, look at it and copy the notice by hand.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 

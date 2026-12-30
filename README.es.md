@@ -4,7 +4,18 @@
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
+<table>
+<tr>
+<td align="center" valign="middle" width="40%"><a href="docs/img/17_1908-10-04.png"><img src="docs/img/17_1908-10-04.png" width="320" alt="Recorte del anuncio de El Liberal del 4 de octubre de 1908"></a><br><sub><b>El anuncio</b>, tal como salió impreso.</sub></td>
+<td align="center" valign="middle"><a href="docs/img/17_1908-10-04_pagina.png"><img src="docs/img/17_1908-10-04_pagina.png" width="420" alt="Página 6 de El Liberal del 4 de octubre de 1908, con el anuncio en un recuadro rojo"></a><br><sub><b>La página entera</b>, la 6 de ese día. El anuncio está en el recuadro rojo. Pulsa para ampliar.</sub></td>
+</tr>
+</table>
+
+<sub>Imágenes: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 de octubre de 1908, p. 6, CC BY 4.0. El recuadro rojo es nuestro.</sub>
+
 Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **57 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 55 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+
+**Por qué cuesta encontrarlos.** El anuncio ocupa menos del 0,3 % de la página, entre decenas de anuncios por palabras y de reclamos de comercios. No lleva ninguna marca que lo distinga. Y el texto que la máquina de la Biblioteca Nacional ha leído en esa página dice «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: confunde letras y números, así que buscar por palabras falla a menudo. Hay que dar con la página, mirarla y copiar el anuncio a mano.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
