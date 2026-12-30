@@ -1243,6 +1243,119 @@ nota_es = "Cinco palabras en clave. «Cinco» lo confirma la carta del 23 de ene
 nota_en = "Five words in cipher. *Cinco* (five) is confirmed by the letter of 23 January 1908, where “roulquyulya” is *veinticinco* (twenty-five). “Rofoñ” gives *Vejer*, with a capital: it looks like the name of a place or a person, and we have not looked into it. In “hu-n(?)cuziyual” the key gives “liqgidacion”: with an e instead of the c it would give *liquidación* (settlement); on the page the letter looks like a c. “B” is just an initial."
 
 [[anuncio]]
+n = 77
+fecha = "1910-04-03"
+periodico = "El Liberal"
+pagina = 4
+id = "0f4422f5-f11a-487e-9741-6ab34bc2d3d7"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Lo inmenso de mi cariño»"
+asunto_en = "“The immensity of my love”"
+texto = '''<<Aprovecho un momento des- / pués de comer para poner / te esto, repitiendo una vez / más>> 823 (9) 94 (9) (7) 2 (2) 4 93 / (6) 573 (9) 2, 743 (9) 6~ (2) ,493- / 5~895.'''
+erratas = { "6~" = "a" }
+lectura = '''Aprovecho un momento después de comer para ponerte esto, repitiendo una vez más lo inmenso de mi cariño, reina de mi alma.'''
+lectura_en = '''I am taking a moment after lunch to write you this, telling you once more how immense my love is, queen of my soul.'''
+nota_es = "Es el primero de abril de 1910. La A es una inicial grande de dos líneas. Las vocales y las consonantes 6, 7, 8 y 9 son las de H. de A. en 1909, pero salen cuatro signos nuevos: cifras solas entre paréntesis. Por el sentido, (9) es n, (7) es s, (2) es d y (6) es c: así salen «lo inmenso de mi cariño» y «reina de mi alma». En 1909 la n era «(1)». Estos cuatro signos salen de este mismo anuncio, así que aquí no están probados: la prueba es en los cinco siguientes ([78](#a78) a [82](#a82)). El signo que va delante de «(2)» se ve mal; parece un 6 y hace falta una a: es la errata 6 por 5 de la serie. El anuncio de encima, firmado «F. F.», va en claro."
+nota_en = "It is the first one of April 1910. The A is a large two-line initial. The vowels and the consonants 6, 7, 8 and 9 are those H. de A. used in 1909, but four new signs appear: single digits in brackets. From the sense, (9) is n, (7) is s, (2) is d and (6) is c: this gives *lo inmenso de mi cariño* (how immense my love is) and *reina de mi alma* (queen of my soul). In 1909 the n was “(1)”. These four signs come from this same notice, so they are not tested here: the test is in the next five ([78](#a78) to [82](#a82)). The sign before “(2)” is hard to see; it looks like a 6 and an a is needed: it is the series' usual misprint of 6 for 5. The notice above it, signed “F. F.”, is in clear."
+
+[[anuncio]]
+n = 78
+fecha = "1910-04-17"
+periodico = "El Liberal"
+pagina = 4
+id = "b54f6931-463c-4fc3-bc5e-0e6a1071ffe6"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Hoy voy al campo»"
+asunto_en = "“Today I am going to the country”"
+texto = '''<<Estoy impaciente por saber / qué dijo. Hoy voy al cam- / po. 1.ª>> 585 (7) <<(9 1¦2) á no ser / que haga un día muy malo y / en ese caso como siempre.>> 1¦2~ / 45 (2) 272 (6) 2 (9) (2) 48 37 32.'''
+lectura = '''Estoy impaciente por saber qué dijo. Hoy voy al campo. 1.ª a las 9 ½, a no ser que haga un día muy malo, y en ese caso, como siempre. Te adoro con delirio.'''
+lectura_en = '''I am impatient to know what was said. Today I am going to the country. 1st at 9½, unless the day is very bad, and in that case, as always. I adore you to distraction.'''
+nota_es = "Es la primera prueba de los cuatro signos nuevos del [77](#a77): la clave estaba escrita antes de ver este anuncio. Con ella, sin tocarla, salen «a las» y «te adoro con delirio», y los cuatro signos aparecen seis veces. «Te adoro con delirio» es la frase del [71](#a71), de diciembre de 1909. «(9 1¦2)» es la hora, 9 ½, entre paréntesis. El borde derecho de la columna sale cortado en la página: el último «1¦2» y algunas letras del final de renglón se ven a medias. Solo lo encontró la prueba nueva del detector, la que cuenta cifras solas entre paréntesis."
+nota_en = "It is the first test of the four new signs of [77](#a77): the key was written down before we saw this notice. With it, untouched, come *a las* (at) and *te adoro con delirio* (I adore you to distraction), and the four signs appear six times. *Te adoro con delirio* is the phrase of [71](#a71), from December 1909. “(9 1¦2)” is the hour, 9½, in brackets. The right edge of the column is cut off on the page: the last “1¦2” and some letters at the ends of lines are half visible. Only the detector's new check, which counts single digits in brackets, found it."
+
+[[anuncio]]
+n = 79
+fecha = "1910-04-22"
+periodico = "El Liberal"
+pagina = 4
+id = "42a17289-54db-4fbd-9ebe-09a6a7421db0"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«¿Se hace mi cielo la interesante?»"
+asunto_en = "“Is my darling playing hard to get?”"
+texto = '''<<3.ª>> (9) 39347 (6) 284 (7) (9) 3 / <<jueves; ¿se hace>> 93 (6) 34 / 8285 3 (9) 1¦2 474 (7) 5 (9) 1¦2 / 4?<<, supongo que no. Siempre.>>'''
+lectura = '''3.ª, ni miércoles ni jueves; ¿se hace mi cielo la interesante? Supongo que no. Siempre.'''
+lectura_en = '''3rd, neither Wednesday nor Thursday; is my darling playing hard to get? I suppose not. Always.'''
+nota_es = "Segunda prueba de los signos nuevos, en texto que no se usó para sacarlos. Con la clave sin tocar salen «ni miércoles ni», «mi cielo la» e «interesante». El 3 de «3.ª» es una inicial grande. Firma como muchos de H. de A.: «Siempre». El detector viejo lo tomó por una tabla de números; lo encontró la prueba nueva de los paréntesis."
+nota_en = "Second test of the new signs, on text not used to obtain them. With the key untouched come *ni miércoles ni* (neither Wednesday nor), *mi cielo la* (my darling the) and *interesante* (playing hard to get). The 3 of “3.ª” is a large initial. Signed like many of H. de A.'s: *Siempre* (Always). The old detector took it for a table of numbers; the new bracket check found it."
+
+[[anuncio]]
+n = 80
+fecha = "1910-04-24"
+periodico = "El Liberal"
+pagina = 4
+id = "d216ea67-91a6-4945-9bf4-ebabc0895bb7"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Se empeñaron en ir a buscarme»"
+asunto_en = "“They insisted on coming to fetch me”"
+texto = '''<<Se empeñaron en ir á bus- / carme á mi casa á las 8, así / es que después de comprome- / tido no me pareció bien desis- / tir por eso. No te olvides un / instante;>> 85~ (7) 564~ (7) 1¦2 45 / (2) 272 (6) 2 (9) 72~ (6) 175.'''
+erratas = { "85~" = "ya", "564~" = "abe", "72~" = "lo" }
+lectura = '''Se empeñaron en ir a buscarme a mi casa a las 8, así es que, después de comprometido, no me pareció bien desistir por eso. No te olvides un instante; [?ya sabes], te adoro con locura.'''
+lectura_en = '''They insisted on coming to fetch me at my house at 8, so, having given my word, I did not think it right to back out. Do not forget for a moment; [?you know], I adore you madly.'''
+nota_es = "Con la clave sin tocar salen «te adoro con» y «cura». «72 (6) 175» da «rocura»: con un 8 en lugar del 7 da «locura», como en «con locura» de los números [58](#a58) y [75](#a75). «85 (7) 564 (7)» da «lasaces»; leemos «ya sabes», con dudas: hace falta un 3 (y) donde se ve un 8, y una b en claro donde se ve un 6. En esta letra la b y el 6 se parecen, y el texto automático de la BNE lee «35». Solo lo encontró la prueba nueva de los paréntesis."
+nota_en = "With the key untouched come *te adoro con* (I adore you) and “cura”. “72 (6) 175” gives “rocura”: with an 8 instead of the 7 it gives *locura* (madly), as in *con locura* in numbers [58](#a58) and [75](#a75). “85 (7) 564 (7)” gives “lasaces”; we read *ya sabes* (you know), with doubts: a 3 (y) is needed where an 8 is seen, and a b in clear where a 6 is seen. In this typeface the b and the 6 look alike, and the BNE's automatic text reads “35”. Only the new bracket check found it."
+
+[[anuncio]]
+n = 81
+fecha = "1910-04-25"
+periodico = "El Liberal"
+pagina = 5
+id = "b1283bea-a4be-452e-b1aa-0500754e240d"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«De mí tanto como yo de ti»"
+asunto_en = "“Of me as much as I of you”"
+texto = '''<<De seguro no te habrás acor- / dado>> (2) 49 3 1¦2 5 (9) 1¦2~ / (6) 28282~ (2) 4 1¦2 3 1¦2 45 (2) / 27 27 3 (6)~ b3~ 85~ 3~ (6)~ 4~ (7)~ 25~ / (6) 2847~ 1¦2 4. <<En el campo>> 3~ / (7)~ 282356h2~ (7)~.'''
+erratas = { "28282~" = "omo yo", "2847~" = "omer" }
+sin_leer = ["(6)", "b3", "85", "3", "4", "(7)", "25", "282356h2"]
+lectura = '''De seguro no te habrás acordado de mí tant[o] [?como yo] de ti; te adoro, ri[...] [?comerte]. En el campo [...].'''
+lectura_en = '''Surely you will not have thought of me as much [?as I] of you; I adore you, ri[...] [?to eat you up]. In the country [...].'''
+nota_es = "La impresión está muy gastada: muchas cifras se ven a medias. Con la clave sin tocar salen «de mí tant», «de ti» y «te adoro ri». El final de la segunda línea está roto. «28282» da «ololo»; leemos «como yo», con dudas: hace falta un 9 y un 3 donde se ve un 8, y en esta impresión se parecen. «2847» da «oler»: con un 9 en lugar del 8 da «comerte», también con dudas. El resto de la cuarta línea y la última no los sabemos leer; la última acaba en «…achos». La D es una inicial grande."
+nota_en = "The print is badly worn: many digits are half visible. With the key untouched come *de mí tant[o]* (of me as much), *de ti* (of you) and *te adoro ri…* (I adore you, ri…). The end of the second line is broken. “28282” gives “ololo”; we read *como yo* (as I), with doubts: a 9 and a 3 are needed where an 8 is seen, and in this print they look alike. “2847” gives “oler”: with a 9 instead of the 8 it gives *comerte* (to eat you up), also with doubts. We cannot read the rest of the fourth line or the last one; the last ends in “…achos”. The D is a large initial."
+
+[[anuncio]]
+n = 82
+fecha = "1910-04-30"
+periodico = "El Liberal"
+pagina = 6
+id = "b8cc16d5-938c-4689-a87e-818f2c329d19"
+sistema = "hda10"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Te prodigas demasiado»"
+asunto_en = "“You show yourself too much”"
+texto = '''<<¡Buen día!>> ¿655~ (2) 1757816~ / H 24 (7) 1¦2 2? 1¦2 4p72 (2) / 3 g 6~ (7) <<demasiado.>>'''
+erratas = { "655~" = "va a", "1757816~" = "urar muc", "6~" = "a" }
+lectura = '''¡Buen día! ¿[?Va a] durar [?mucho] esto? Te prodigas demasiado.'''
+lectura_en = '''Good day! Is this [?going to] last [?long]? You are showing yourself too much.'''
+nota_es = "La B es una inicial grande. Con la clave sin tocar salen «durar», «esto» y «te prodig»; el 6 de «g 6 (7)» hace falta como a, la errata de siempre: «te prodigas». «655» da «caa»: leemos «va a», con dudas, porque haría falta una v donde se ve un 6 (el texto automático de la BNE lee «665»). «816 H 2» da «lucho»: con un 9 en lugar del 8 da «mucho». La h va en claro, como en otros anuncios de H. de A."
+nota_en = "The B is a large initial. With the key untouched come *durar* (last), *esto* (this) and “te prodig”; the 6 in “g 6 (7)” is needed as an a, the usual misprint: *te prodigas* (you show yourself, literally you lavish yourself). “655” gives “caa”: we read *va a* (is going to), with doubts, because a v would be needed where a 6 is seen (the BNE's automatic text reads “665”). “816 H 2” gives “lucho”: with a 9 instead of the 8 it gives *mucho* (much). The h is in clear, as in other notices by H. de A."
+
+[[anuncio]]
 n = 52
 fecha = "1910-05-05"
 periodico = "Nuevo Mundo"

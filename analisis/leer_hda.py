@@ -27,7 +27,13 @@ Qué hace:
      clave y si dar la vuelta sube más de 11 puntos; se refuta si llegan 50 o más, o si sube 11 o menos;
  10. los seis que salieron al repasar noviembre y diciembre con un detector nuevo (71 a 76, del 10-11 al 31-12),
      leídos con la clave sin tocar: se miden derechos, con la clave y con 1000 claves al azar. Escrito antes de
-     medir: pasa si menos de 5 de 1000 claves al azar llegan a la clave; se refuta si llegan 50 o más.
+     medir: pasa si menos de 5 de 1000 claves al azar llegan a la clave; se refuta si llegan 50 o más;
+ 11. abril de 1910 (77 a 82): la misma clave con cuatro signos nuevos entre paréntesis, (9) = n, (7) = s, (2) = d y
+     (6) = c, sacados solo del 77 (3-4-1910). Se mide en los otros cinco (78 a 82), copiados después de escribir la
+     clave, contra 1000 claves al azar sobre los mismos 14 signos (cada signo, una letra al azar; pueden repetirse,
+     como la c, que tiene dos signos) y contra el control B: leer cada paréntesis como la cifra de 1909 que lleva
+     dentro ((9) m, (7) r, (2) o, (6) c). Escrito antes de medir: pasa si menos de 5 de 1000 claves al azar llegan a
+     la clave y el control B da menos; se refuta si llegan 50 o más, o si el control B da tanto o más.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -42,6 +48,9 @@ VUELTA = 65                                      # palabras derechas o al revés
 SEPT = (67, 68, 69, 70)                          # texto apartado para la vuelta (septiembre de 1909)
 REPASO = (71, 72, 73, 74, 75, 76)                # repaso de noviembre y diciembre con cifn2(); clave sin tocar
 SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
+ABRIL_AJUSTE, ABRIL_PRUEBA = (77,), (78, 79, 80, 81, 82)   # abril de 1910, con los signos entre paréntesis
+SIGNOS10 = SIGNOS + "σδκ"                       # en 1910 N = «(9)»; σ = «(7)», δ = «(2)», κ = «(6)»
+CLAVE10 = dict(zip(SIGNOS10, "aeiou" "crlm" "nt" "sdc"))
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
 MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
@@ -54,8 +63,10 @@ def llano(t):
 
 
 def signos(t):
-    """Pasa los dos signos raros a una sola letra: (1) y (i) → N; 1¦2, o 1¦ suelto, → T."""
-    t = re.sub(r"\((?:1|i)\)", "N", t)
+    """Pasa los signos raros a una sola letra: (1) y (i) → N; 1¦2, o 1¦ suelto, → T. Abril de 1910: (9) → N,
+    (7) → σ, (2) → δ, (6) → κ (en 1909 no sale ninguno de estos cuatro)."""
+    t = re.sub(r"\((?:1|i|9)\)", "N", t)
+    t = t.replace("(7)", "σ").replace("(2)", "δ").replace("(6)", "κ")
     return re.sub(r"1¦2?", "T", t)
 
 
@@ -65,7 +76,7 @@ def trozos(texto):
     fuera = re.sub(r"<<.*?>>", "|", texto, flags=re.S)
     out = []
     for t in fuera.split("|"):
-        t = re.sub(r"[^0-9a-zñ¦()NT]", "", signos(re.sub(r"[/~.,;:¿?¡!]", " ", t)).replace(" ", ""))
+        t = re.sub(r"[^0-9a-zñ¦()NTσδκ]", "", signos(re.sub(r"[/~.,;:¿?¡!]", " ", t)).replace(" ", ""))
         if t:
             out.append(t)
     return out
@@ -226,7 +237,36 @@ def main():
     v10 = "pasa" if llegan10 < 5 else "se refuta" if llegan10 >= 50 else "no se puede decir"
     print(f"   La clave, en los seis del repaso: {v10}.")
 
-    ok = iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5
+    aj = [t for n in ABRIL_AJUSTE for t in trozos(datos[n]["texto"])]
+    pr = [t for n in ABRIL_PRUEBA for t in trozos(datos[n]["texto"])]
+    m11 = nota(pr, lexico, CLAVE10)
+    solo09 = CLAVE10 | {"N": "m", "σ": "r", "δ": "o", "κ": "c"}       # control B: la cifra de dentro, como en 1909
+    b11 = nota(pr, lexico, solo09)
+    rng6 = random.Random(SEED + 5)
+    otras11 = sorted(nota(pr, lexico, dict(zip(SIGNOS10, (rng6.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan11 = sum(x >= m11 for x in otras11)
+    print(f"\n11. Abril de 1910, con los signos entre paréntesis. Ajuste, 77: {nota(aj, lexico, CLAVE10):.0%} en palabras  "
+          + " | ".join(leer(t, CLAVE10) for t in aj))
+    print(f"   Prueba, {', '.join(str(n) for n in ABRIL_PRUEBA)} ({sum(len(t) for t in pr)} signos en clave): "
+          f"con la clave, {m11:.0%} en palabras")
+    for n in ABRIL_PRUEBA:
+        cif = trozos(datos[n]["texto"])
+        print(f"   {n} ({datos[n]['fecha']}): {nota(cif, lexico, CLAVE10):.0%}  " + " | ".join(leer(t, CLAVE10) for t in cif))
+    print(f"   1000 claves al azar: media {sum(otras11) / len(otras11):.0%}, la mejor {otras11[-1]:.0%}; "
+          f"con {m11:.0%} o más: {llegan11}.")
+    print(f"   Control B, los paréntesis leídos como en 1909: {b11:.0%} en palabras.")
+    frase = "no te olvides que te adoro con delirio y que solo pienso en ti"
+    inv = {v: k for k, v in CLAVE10.items()}
+    cif = "".join(inv.get(c, c) for c in frase.replace(" ", ""))
+    esp = "".join(c + (" " if rng6.random() < 0.25 else "") for c in cif)
+    vuelta = leer(esp.replace(" ", ""), CLAVE10)
+    impresa = esp.replace("N", "(9)").replace("T", "1¦2").replace("σ", "(7)").replace("δ", "(2)").replace("κ", "(6)")
+    print(f"   Control positivo: «{frase}»\n   cifrada: {impresa}\n   leída: {vuelta} → {cubre(vuelta, lexico) / len(vuelta):.0%} en palabras")
+    v11 = ("pasa" if llegan11 < 5 and b11 < m11 else
+           "se refuta" if llegan11 >= 50 or b11 >= m11 else "no se puede decir")
+    print(f"   La clave ampliada, en los cinco de prueba: {v11}.")
+
+    ok = iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

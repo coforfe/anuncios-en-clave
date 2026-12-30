@@ -1139,6 +1139,112 @@ Leído como errata o con otra grafía: `hu-ncuziyual` → «liquidación».
 
 Cinco palabras en clave. «Cinco» lo confirma la carta del 23 de enero de 1908, donde «roulquyulya» es «veinticinco». «Rofoñ» da «Vejer», con mayúscula: parece el nombre de un lugar o de una persona, y no lo investigamos. En «hu-n(?)cuziyual» la clave da «liqgidacion»: con una e en lugar de la c daría «liquidación»; en la página la letra se ve como una c. «B» es solo una inicial.
 
+## 77. 1910-04-03, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0f4422f5-f11a-487e-9741-6ab34bc2d3d7&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Aprovecho un momento des-
+pués de comer para poner
+te esto, repitiendo una vez
+más 823 (9) 94 (9) (7) 2 (2) 4 93
+(6) 573 (9) 2, 743 (9) 6(?) (2) ,493-
+5(?)895.
+```
+
+**Lectura.** Aprovecho un momento después de comer para ponerte esto, repitiendo una vez más lo inmenso de mi cariño, reina de mi alma.
+
+Leído como errata o con otra grafía: `6` → «a».
+
+Es el primero de abril de 1910. La A es una inicial grande de dos líneas. Las vocales y las consonantes 6, 7, 8 y 9 son las de H. de A. en 1909, pero salen cuatro signos nuevos: cifras solas entre paréntesis. Por el sentido, (9) es n, (7) es s, (2) es d y (6) es c: así salen «lo inmenso de mi cariño» y «reina de mi alma». En 1909 la n era «(1)». Estos cuatro signos salen de este mismo anuncio, así que aquí no están probados: la prueba es en los cinco siguientes ([78](#a78) a [82](#a82)). El signo que va delante de «(2)» se ve mal; parece un 6 y hace falta una a: es la errata 6 por 5 de la serie. El anuncio de encima, firmado «F. F.», va en claro.
+
+## 78. 1910-04-17, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=b54f6931-463c-4fc3-bc5e-0e6a1071ffe6&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Estoy impaciente por saber
+qué dijo. Hoy voy al cam-
+po. 1.ª 585 (7) (9 1¦2) á no ser
+que haga un día muy malo y
+en ese caso como siempre. 1¦2(?)
+45 (2) 272 (6) 2 (9) (2) 48 37 32.
+```
+
+**Lectura.** Estoy impaciente por saber qué dijo. Hoy voy al campo. 1.ª a las 9 ½, a no ser que haga un día muy malo, y en ese caso, como siempre. Te adoro con delirio.
+
+Es la primera prueba de los cuatro signos nuevos del [77](#a77): la clave estaba escrita antes de ver este anuncio. Con ella, sin tocarla, salen «a las» y «te adoro con delirio», y los cuatro signos aparecen seis veces. «Te adoro con delirio» es la frase del [71](#a71), de diciembre de 1909. «(9 1¦2)» es la hora, 9 ½, entre paréntesis. El borde derecho de la columna sale cortado en la página: el último «1¦2» y algunas letras del final de renglón se ven a medias. Solo lo encontró la prueba nueva del detector, la que cuenta cifras solas entre paréntesis.
+
+## 79. 1910-04-22, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=42a17289-54db-4fbd-9ebe-09a6a7421db0&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+3.ª (9) 39347 (6) 284 (7) (9) 3
+jueves; ¿se hace 93 (6) 34
+8285 3 (9) 1¦2 474 (7) 5 (9) 1¦2
+4?, supongo que no. Siempre.
+```
+
+**Lectura.** 3.ª, ni miércoles ni jueves; ¿se hace mi cielo la interesante? Supongo que no. Siempre.
+
+Segunda prueba de los signos nuevos, en texto que no se usó para sacarlos. Con la clave sin tocar salen «ni miércoles ni», «mi cielo la» e «interesante». El 3 de «3.ª» es una inicial grande. Firma como muchos de H. de A.: «Siempre». El detector viejo lo tomó por una tabla de números; lo encontró la prueba nueva de los paréntesis.
+
+## 80. 1910-04-24, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d216ea67-91a6-4945-9bf4-ebabc0895bb7&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Se empeñaron en ir á bus-
+carme á mi casa á las 8, así
+es que después de comprome-
+tido no me pareció bien desis-
+tir por eso. No te olvides un
+instante; 85(?) (7) 564(?) (7) 1¦2 45
+(2) 272 (6) 2 (9) 72(?) (6) 175.
+```
+
+**Lectura.** Se empeñaron en ir a buscarme a mi casa a las 8, así es que, después de comprometido, no me pareció bien desistir por eso. No te olvides un instante; [?ya sabes], te adoro con locura.
+
+Leído como errata o con otra grafía: `85` → «ya»; `564` → «abe»; `72` → «lo».
+
+Con la clave sin tocar salen «te adoro con» y «cura». «72 (6) 175» da «rocura»: con un 8 en lugar del 7 da «locura», como en «con locura» de los números [58](#a58) y [75](#a75). «85 (7) 564 (7)» da «lasaces»; leemos «ya sabes», con dudas: hace falta un 3 (y) donde se ve un 8, y una b en claro donde se ve un 6. En esta letra la b y el 6 se parecen, y el texto automático de la BNE lee «35». Solo lo encontró la prueba nueva de los paréntesis.
+
+## 81. 1910-04-25, *El Liberal*, p. 5
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=b1283bea-a4be-452e-b1aa-0500754e240d&page=5) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+De seguro no te habrás acor-
+dado (2) 49 3 1¦2 5 (9) 1¦2(?)
+(6) 28282(?) (2) 4 1¦2 3 1¦2 45 (2)
+27 27 3 (6)(?) b3(?) 85(?) 3(?) (6)(?) 4(?) (7)(?) 25(?)
+(6) 2847(?) 1¦2 4. En el campo 3(?)
+(7)(?) 282356h2(?) (7)(?).
+```
+
+**Lectura.** De seguro no te habrás acordado de mí tant[o] [?como yo] de ti; te adoro, ri[...] [?comerte]. En el campo [...].
+
+Leído como errata o con otra grafía: `28282` → «omo yo»; `2847` → «omer».
+
+La impresión está muy gastada: muchas cifras se ven a medias. Con la clave sin tocar salen «de mí tant», «de ti» y «te adoro ri». El final de la segunda línea está roto. «28282» da «ololo»; leemos «como yo», con dudas: hace falta un 9 y un 3 donde se ve un 8, y en esta impresión se parecen. «2847» da «oler»: con un 9 en lugar del 8 da «comerte», también con dudas. El resto de la cuarta línea y la última no los sabemos leer; la última acaba en «…achos». La D es una inicial grande.
+
+## 82. 1910-04-30, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=b8cc16d5-938c-4689-a87e-818f2c329d19&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+¡Buen día! ¿655(?) (2) 1757816(?)
+H 24 (7) 1¦2 2? 1¦2 4p72 (2)
+3 g 6(?) (7) demasiado.
+```
+
+**Lectura.** ¡Buen día! ¿[?Va a] durar [?mucho] esto? Te prodigas demasiado.
+
+Leído como errata o con otra grafía: `655` → «va a»; `1757816` → «urar muc»; `6` → «a».
+
+La B es una inicial grande. Con la clave sin tocar salen «durar», «esto» y «te prodig»; el 6 de «g 6 (7)» hace falta como a, la errata de siempre: «te prodigas». «655» da «caa»: leemos «va a», con dudas, porque haría falta una v donde se ve un 6 (el texto automático de la BNE lee «665»). «816 H 2» da «lucho»: con un 9 en lugar del 8 da «mucho». La h va en claro, como en otros anuncios de H. de A.
+
 ## 52. 1910-05-05, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
