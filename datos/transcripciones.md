@@ -1261,7 +1261,7 @@ p 772(?) 1¦2 3. Siempre.
 
 Leído como errata o con otra grafía: `g` → «s»; `nfte` → «ni te»; `772` → «or».
 
-El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿crinca?»: no lo sabemos leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
+El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿brinca?»: es una palabra, pero no vemos qué pinta aquí, y la dejamos sin leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
 
 ## 52. 1910-05-05, *Nuevo Mundo*, p. 34
 
@@ -1316,7 +1316,7 @@ locura.
 
 Leído como errata o con otra grafía: `j` → «e»; `69` → «am»; `f343` → «fiel».
 
-La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «mucoial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
+La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «muboial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
 
 ## 86. 1910-05-12, *El Liberal*, p. 4
 

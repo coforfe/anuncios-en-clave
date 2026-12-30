@@ -2522,7 +2522,7 @@ p 772(?) 1¦2 3. Siempre.
 >
 > *5th. [?If] anything happens to you, I did not see you on Saturday afternoon nor yesterday morning. [...]? I am afraid for you. Always.*
 
-The 5 is a large initial, with a raised “ª”, in clear, like the “1.ª” and “3.ª” of April. With the April key untouched come *te sucede* (happens to you), *tarde* (afternoon), *ni ayer mañana* (nor yesterday morning) and *tengo miedo* (I am afraid). In this notice the bare 6 stands for b, and the b also stands for v: “63” gives “bi”, that is *vi* (I saw). The middle sign of *sábado* (Saturday) looks like a badly printed 6. We read the opening g as an s, with doubts (*si te sucede*, if anything happens to you). “nfte” is *ni te* badly printed. “¿673 (9) (6) 5?” gives “¿crinca?”: we cannot read it. At the end, “p 772 1¦2 3” needs “p 27 1¦2 3”, *por ti* (for you): doubtful. 2 May 1910 was a Monday: “Saturday afternoon” is 30 April, the day of notice 82.
+The 5 is a large initial, with a raised “ª”, in clear, like the “1.ª” and “3.ª” of April. With the April key untouched come *te sucede* (happens to you), *tarde* (afternoon), *ni ayer mañana* (nor yesterday morning) and *tengo miedo* (I am afraid). In this notice the bare 6 stands for b, and the b also stands for v: “63” gives “bi”, that is *vi* (I saw). The middle sign of *sábado* (Saturday) looks like a badly printed 6. We read the opening g as an s, with doubts (*si te sucede*, if anything happens to you). “nfte” is *ni te* badly printed. “¿673 (9) (6) 5?” gives *¿brinca?* (does he/she jump?): a word, but we cannot see what it means here, so we leave it unread. At the end, “p 772 1¦2 3” needs “p 27 1¦2 3”, *por ti* (for you): doubtful. 2 May 1910 was a Monday: “Saturday afternoon” is 30 April, the day of notice 82.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5107e616-38c3-447f-8417-161d4899d60e&page=5) · [↑ All the notices](#todos)
 
@@ -2618,7 +2618,7 @@ locura.
 >
 > *Today 1st [?by] motorbike; afterwards [...] country, alone, so that no 2nd 3rd. Yours while I breathe, and trust in God and do not doubt: I will be faithful to you to the point of madness.*
 
-The H is a large initial. With the April key untouched come *moto* (motorbike), *Dios y no dudes* (God and do not doubt) and *te seré* (I will be). The sign before “(9) 92 1¦2 2” is broken: we read it as a 4, *en moto* (by motorbike), with doubts; notice 86 has “4 (9) 92 1¦2 2” in full. “(6) 69 p2” gives “ccmpo”: with the usual 6 for 5, *campo* (country). “f343” gives “fiei”: with an 8 instead of the last 3, *fiel* (faithful); in this print they look alike. “9162358” gives “mucoial”: we cannot read it. The ordinals 1st, 2nd and 3rd are in clear; we do not know what they refer to.
+The H is a large initial. With the April key untouched come *moto* (motorbike), *Dios y no dudes* (God and do not doubt) and *te seré* (I will be). The sign before “(9) 92 1¦2 2” is broken: we read it as a 4, *en moto* (by motorbike), with doubts; notice 86 has “4 (9) 92 1¦2 2” in full. “(6) 69 p2” gives “ccmpo”: with the usual 6 for 5, *campo* (country). “f343” gives “fiei”: with an 8 instead of the last 3, *fiel* (faithful); in this print they look alike. “9162358” gives “muboial”: we cannot read it. The ordinals 1st, 2nd and 3rd are in clear; we do not know what they refer to.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e0b48e21-ef0a-436f-af0d-b24f8debac8b&page=4) · [↑ All the notices](#todos)
 
