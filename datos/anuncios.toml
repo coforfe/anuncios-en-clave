@@ -10,8 +10,9 @@
 #   [?palabra]  lectura dudosa
 #   [...]       no se puede leer una palabra; [... 3], tres
 # sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
-#   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer
-# n: número fijo (1-28 los primeros, 29-48 los de Nuevo Mundo); el archivo va por fecha
+#   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer;
+#   hda = H. de A. (El Liberal, 1909): vocales 54321, 6 = c, 7 = r, 8 = l, 9 = m, «(1)» o «(i)» = n, «1¦2» = t
+# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-63 H. de A.); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
@@ -824,6 +825,24 @@ nota_es = "Como en la ficha 46, la única palabra en clave es «pisotón», que 
 nota_en = "As in number 46, the only word in cipher is *pisotón*, which was already known."
 
 [[anuncio]]
+n = 58
+fecha = "1909-11-26"
+periodico = "El Liberal"
+pagina = 6
+id = "2b812c5a-8464-4960-a23e-4293016a1e24"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Si va con capa, teatro»"
+asunto_en = "“If he wears a cape, the theatre”"
+texto = '''<<Hoy>> 4 (1) 1¦2 34772<<; no sé si / mañan>> d36h2s <<aunque creo / que no. Si mañana 1.ª H>> v562- / (1)65p5 <<es libre y por lo tanto / teatro,>> s362(1)g5b5(1) <<no po- / dré>> p27d36h2s<<, pero te sería / 1.ª hora pues antes de las 11 / no sería y en este caso chapla- / gran.>> 62(1)826175.'''
+lectura = '''Hoy entierro; no sé si mañan[a] dichos, aunque creo que no. Si mañana 1.ª H va con capa, es libre, y por lo tanto teatro; si con gabán, no podré por dichos, pero te sería 1.ª hora, pues antes de las 11 no sería, y en este caso [?chaplagran]. Con locura.'''
+lectura_en = '''Today a funeral; I do not know whether the *dichos* are tomorrow, though I think not. If tomorrow, 1st, H wears a cape, he is free, and so the theatre; if an overcoat, I cannot, because of the *dichos*, but it would be the 1st hour for you, since before 11 it would not be, and in that case [?chaplagran]. Madly.'''
+nota_es = "El primero que hemos encontrado de la serie de H. de A. Lo leímos con la clave ya cerrada y escrita (con los anuncios 59 a 62) y sale sin cambiar nada. «Dichos» son, probablemente, las promesas de boda ante el cura; el 61 habla de la boda de una sobrina. H puede ir «con capa» o «con gabán», y el 62 nombra a «el tío del gabán». Las dos cosas son deducciones. «Chaplagran» va en claro y no sabemos qué es."
+nota_en = "The first one we have found of H. de A.'s series. We read it with the key already fixed and written down (from numbers 59 to 62), and it comes out with no change. The *dichos* are probably the formal promise of marriage before the priest; number 61 speaks of a niece's wedding. H may go “with a cape” or “with an overcoat”, and number 62 mentions “the fellow in the overcoat”. Both are deductions. “Chaplagran” is in clear and we do not know what it is."
+
+[[anuncio]]
 n = 44
 fecha = "1909-12-09"
 periodico = "Nuevo Mundo"
@@ -841,6 +860,103 @@ lectura_en = '''In the dejection I am in for the reason you know, finding little
 erratas = { pollihuquip = "señalitas" }
 nota_es = "«pollihuquip» lleva una u de más: la clave da «señalitias»."
 nota_en = "“pollihuquip” has one u too many: the key gives “señalitias”."
+
+[[anuncio]]
+n = 59
+fecha = "1909-12-15"
+periodico = "El Liberal"
+pagina = 4
+id = "0d7165b7-a598-4401-9b0f-758edb8359f6"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = "H. de A."
+asunto_es = "«Estoy enfermo física y moralmente»"
+asunto_en = "“I am ill in body and mind”"
+texto = '''<<Estoy enfermo física y mo- / ralmente. Figuro no po- / drás>> s4p5757 1¦2 41 (1) 9294 (1) / 1¦2 2<<. Comprendo tu sufri- / miento por los>> 6294 (1) 1¦2 57- / 32s d48s264s2d46 (1) 1¦2 45347<<, / porque yo lo mismo. Nunca / puede vivir>> s3 (1) 1¦2 16573 (1) / 2 1¦2 1d4sg75635d2<<. / H. de A.>>'''
+lectura = '''Estoy enfermo física y moralmente. Figuro no podrás separarte un momento. Comprendo tu sufrimiento por los comentarios del suceso de anteayer, porque yo lo mismo. Nunca puede vivir sin tu cariño tu desgraciado. H. de A.'''
+lectura_en = '''I am ill in body and mind. I imagine you cannot get away for a moment. I understand your suffering over the talk about what happened the day before yesterday, because I feel the same. Your unhappy one can never live without your love. H. de A.'''
+erratas = { "d48s264s2d46" = "del suceso de a" }
+nota_es = "El único firmado de la serie. Con él se sacaron el 7 (r), el 6 (c), la raya 1¦2 (t) y la mitad de la clave: «s4p5757 1¦2 41 (1) 9294 (1) 1¦2 2» es «separarte un momento», con los espacios en cualquier sitio. «d48s264s2d46» da «delsocesodec»: hacen falta dos cambios, un 1 por el primer 2 y un 5 por el último 6, para leer «del suceso de a(nteayer)». En esta serie sale cuatro veces un 6 donde hace falta un 5 (a): el cajista pudo confundirlos al leer los números escritos a mano (deducción)."
+nota_en = "The only signed one in the series. It gave the 7 (r), the 6 (c), the barred sign 1¦2 (t) and half the key: “s4p5757 1¦2 41 (1) 9294 (1) 1¦2 2” is *separarte un momento* (get away for a moment), with the spaces anywhere. “d48s264s2d46” gives “delsocesodec”: two changes are needed, a 1 for the first 2 and a 5 for the last 6, to read *del suceso de a(nteayer)*. In this series a 6 appears four times where a 5 (a) is needed: the typesetter may have mixed them up when reading handwritten figures (a deduction)."
+
+[[anuncio]]
+n = 60
+fecha = "1909-12-18"
+periodico = "El Liberal"
+pagina = 6
+id = "618b53f7-bb05-4cf8-abfa-797d742b4a5e"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«La única ilusión de mi vida»"
+asunto_en = "“The only hope of my life”"
+texto = '''<<Como no veo bien>> s4(1)5865 / (1) d475p2 (1) v1s1682~ <<tea- / tro verdad>> 6 <<M pues estoy / >>3 (1) 1¦2 75 (1) q3332<<, y hoy E / también 1.ª bis por esto>> 1¦2 6 / (1)d4s4sp475d262928262 <<de>> 5927 / p271¦2 3q14 474s 3 <<serás siem- / pre>> 851 (1) 3c5 381s32 (1) d493 / <<vida.>>'''
+lectura = '''Como no veo bien señal bandera, pon [...] teatro, verdad [?a] M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.'''
+lectura_en = '''As I cannot see the flag signal well, put [...] theatre, the truth [?to] M, for I am uneasy, and today E too, 1st bis; for this, as desperate as I am mad with love for you, who are and always will be the only hope of my life.'''
+erratas = { "s4(1)5865" = "señal ba", "6" = "a", "q3332" = "quilo" }
+sin_leer = ["v1s1682"]
+nota_es = "Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). Los dos 6 sueltos hacen falta como a: «tan», y quizá «verdad a M». «v1s1682» da «vusulco»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis»."
+nota_en = "This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). Both loose 6s are needed as an a: *tan*, and perhaps “verdad a M” (the truth to M). “v1s1682” gives “vusulco”: we do not understand it. We do not know what E, M or “1st bis” are."
+
+[[anuncio]]
+n = 61
+fecha = "1909-12-19"
+periodico = "El Liberal"
+pagina = 4
+id = "ddec6bbf-9b0f-4475-858d-12765f27d156"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Martes es la boda de mi sobrina»"
+asunto_en = "“On Tuesday is my niece's wedding”"
+texto = '''<<Anterior errata, en lugar / oandera, bandera. ¿Llegó? / >>957 1¦2 4s 5 <<las tres es>> 8 b2d5 / <<de>> 93s2b73 (1) 5 <<de modo que / ese día como>> (1) 2 <<2.ª>> 5b75 <<1.ª / y 1.ª bis. Con el>> 95327 d483732<<.>>'''
+lectura = '''Anterior errata: en lugar [de] oandera, bandera. ¿Llegó? Martes a las tres es l[a] boda de mi sobrina, de modo que ese día como no 2.ª, abra 1.ª y 1.ª bis. Con el mayor delirio.'''
+lectura_en = '''Misprint in the last one: instead of *oandera*, *bandera* (flag). Did it arrive? On Tuesday at three is my niece's wedding, so that day, as there is no 2nd, open the 1st and the 1st bis. With the greatest delirium.'''
+nota_es = "Con este se sacó la (1) (n): «93s2b73 (1) 5» es «mi sobrina». «d483732», «delirio», sale también en el 62 y dio el 8 (l). Corrige el anuncio anterior (60). «es 8 b2d5» da «es l boda»: falta la a de «la»."
+nota_en = "This one gave the (1) (n): “93s2b73 (1) 5” is *mi sobrina* (my niece). “d483732”, *delirio* (delirium), also appears in number 62 and gave the 8 (l). It corrects the previous notice (60). “es 8 b2d5” gives *es l boda*: the a of *la* is missing."
+
+[[anuncio]]
+n = 62
+fecha = "1909-12-24"
+periodico = "El Liberal"
+pagina = 4
+id = "d3f952b2-c5f4-48a9-aeb4-70888f872091"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«No el tío del gabán»"
+asunto_en = "“Not the fellow in the overcoat”"
+texto = '''<<Muy>> 1¦2 73s1¦23 (1) s583 <<de / >>3~<<; pero>> 9139262d4~ 5927 <<co- / mo siempre, siendo mi>> d483732 / 93 65731¦2 6<<, no el>> 1¦2 32 <<del / >>g5b5 (1)<<. Siempre.>>'''
+lectura = '''Muy [?tristín] salí de [...]; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.'''
+lectura_en = '''Very [?sad] I left [...]; but as mad with love as ever, my delirium being my little face, not the fellow in the overcoat. Always.'''
+erratas = { "9139262d4~" = "muy loco de", "6" = "a" }
+sin_leer = ["3"]
+nota_es = "«9139262d4» da «muimocode»; en la imagen el cuarto signo parece un 9 o un 3, y hace falta un 8 (l) para «muy loco de». El 6 de «65731¦2 6» hace falta como a: «carita». «1¦2 73s1¦23 (1)» da «tristin», quizá «tristín», de «triste». El 3 que sigue a «de» no lo entendemos."
+nota_en = "“9139262d4” gives “muimocode”; in the scan the fourth sign looks like a 9 or a 3, and an 8 (l) is needed for *muy loco de* (as mad … with). The 6 in “65731¦2 6” is needed as an a: *carita* (little face). “1¦2 73s1¦23 (1)” gives “tristin”, perhaps *tristín*, from *triste* (sad). We do not understand the 3 after *de*."
+
+[[anuncio]]
+n = 63
+fecha = "1909-12-30"
+periodico = "El Liberal"
+pagina = 4
+id = "14199e58-3eab-4596-8416-9517ebfd6787"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Hasta la niebla»"
+asunto_en = "“Even the fog”"
+texto = '''<<EL 28 te hubiera visto>> 13p2- / (1)4ss4(1)58 <<do>> 4s4 <<tem- / prano>> 82 93s92q14p1s3s1¦2485 / <<otra, pues fuí á las 9. Tan / desesperado>> 295sq141¦2 1<<. No / olvides>> 1 (1) 9294(i)1¦ 2 5829- / b74q14p271¦2 3d5s1v3d5<<. Has- / ta>> 85 (i) 34b85 <<se>> 73tb375~ <<de / nosotros.>>'''
+lectura = '''El 28 te hubiera visto [?si] pones señal do ese temprano, lo mismo que pusiste la otra, pues fui a las 9. Tan desesperado o más que tú. No olvides un momento al [h]ombre que por ti da su vida. Hasta la niebla se [...] de nosotros.'''
+lectura_en = '''On the 28th I would have seen you [?if] you put the signal *do* that early, the same as you put the other one, for I went at 9. As desperate as you or more. Do not forget for a moment the man who gives his life for you. Even the fog [...] us.'''
+erratas = { "13p2(1)4ss4(1)58" = "si pones señal" }
+sin_leer = ["73tb375"]
+nota_es = "Fue el primero de la serie que encontramos, y el que sirvió para comprobar la clave: su copia estaba hecha antes de tenerla y no se usó para sacar ningún signo. Con la clave sin tocar sale «lo mismo que pusiste la», «o más que tú», «un momento al hombre que por ti da su vida» y «la niebla». «13p2» da «uipo»; leemos «si pones», con dudas. «do» va en claro y no lo entendemos. «al hombre» va sin h. En «9294(i)1¦ 2» la raya va separada de su 2. «73tb375» no lo entendemos: si la t fuera un 4, daría «riebira»."
+nota_en = "It was the first one of the series we found, and the one used to test the key: it was copied before we had the key and was not used to obtain any sign. With the key unchanged it gives *lo mismo que pusiste la* (the same as you put the), *o más que tú* (or more than you), *un momento al hombre que por ti da su vida* (for a moment the man who gives his life for you) and *la niebla* (the fog). “13p2” gives “uipo”; we read “si pones” (if you put), with doubts. “do” is in clear and we do not understand it. *Al hombre* is written without the h. In “9294(i)1¦ 2” the bar is set apart from its 2. We do not understand “73tb375”: if the t were a 4, it would give “riebira”."
 
 [[anuncio]]
 n = 50

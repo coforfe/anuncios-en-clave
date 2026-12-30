@@ -1,0 +1,129 @@
+"""Lee los anuncios de «H. de A.» (El Liberal, Madrid, noviembre y diciembre de 1909) y pone a prueba su clave.
+
+Uso: python3 -I analisis/leer_hda.py .
+
+La clave (cerrada el 30-12-2026 con los anuncios 59 a 62, del 15 al 24 de diciembre, y escrita antes de seguir buscando):
+  vocales: 5 = a, 4 = e, 3 = i (o y), 2 = o, 1 = u, como en la serie de «H. de S.» de 1908-1909;
+  consonantes: 6 = c, 7 = r, 8 = l, 9 = m;
+  dos signos impresos raros: «(1)» (a veces «(i)») = n y «1¦2» (un 1 y un 2 con una raya fina) = t;
+  las demás letras van en claro, y los espacios dentro de lo cifrado caen en cualquier sitio.
+Qué hace:
+  1. lee los cuatro anuncios de ajuste (59 a 62), con los que se sacó la clave;
+  2. lee con la clave sin tocar los dos de prueba: el 63 (30-12), copiado antes de tener la clave y que no sirvió
+     para sacar ningún signo, y el 58 (26-11), encontrado después de escribir la clave;
+  3. mide qué parte de lo descifrado se puede cortar en palabras castellanas de 3 letras o más (léxico: el Quijote
+     y unas palabras de hacia 1900; no se añade ninguna palabra sacada de estas lecturas);
+  4. control negativo A: 1000 claves al azar, con los mismos 11 signos puestos sobre letras distintas cualesquiera;
+  5. control negativo B: solo la clave de «H. de S.» (las vocales), sin las consonantes nuevas;
+  6. control positivo: una frase en claro cifrada con la clave y con espacios al azar, y vuelta a leer.
+Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
+la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
+Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
+Necesita datos/raw/pg2000_es_quijote.txt (Proyecto Gutenberg n.º 2000, dominio público).
+"""
+import pathlib, random, re, sys, tomllib, unicodedata
+
+SEED = 20261230
+AJUSTE, PRUEBA = (59, 60, 61, 62), (63, 58)
+SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
+CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
+LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
+MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
+nena nene chiquilla paseo teatro café estación hotel lista retrato postal cita novio novia disgustado telefonea""".split()
+
+
+def llano(t):
+    t = unicodedata.normalize("NFD", t.lower().replace("ñ", "\0"))
+    return "".join(c for c in t if not unicodedata.combining(c)).replace("\0", "ñ")
+
+
+def signos(t):
+    """Pasa los dos signos raros a una sola letra: (1) y (i) → N; 1¦2, o 1¦ suelto, → T."""
+    t = re.sub(r"\((?:1|i)\)", "N", t)
+    return re.sub(r"1¦2?", "T", t)
+
+
+def trozos(texto):
+    """Lo cifrado de un anuncio (lo que no va entre << >>), en trozos seguidos, sin espacios."""
+    texto = re.sub(r"~?-\s*/\s*", "", texto)
+    fuera = re.sub(r"<<.*?>>", "|", texto, flags=re.S)
+    out = []
+    for t in fuera.split("|"):
+        t = re.sub(r"[^0-9a-zñ¦()NT]", "", signos(re.sub(r"[/~.,;:¿?¡!]", " ", t)).replace(" ", ""))
+        if t:
+            out.append(t)
+    return out
+
+
+def leer(t, clave=CLAVE):
+    return "".join(clave.get(c, c) for c in t)
+
+
+def cubre(s, lexico, largo=3):
+    """Cuántas letras de s se pueden cubrir con palabras del léxico de 3 letras o más (programación dinámica)."""
+    s = llano(s).replace("y", "i")
+    mejor = [0] * (len(s) + 1)
+    for i in range(1, len(s) + 1):
+        mejor[i] = mejor[i - 1]
+        for j in range(max(0, i - 16), i - largo + 1):
+            if s[j:i] in lexico:
+                mejor[i] = max(mejor[i], mejor[j] + i - j)
+    return mejor[-1]
+
+
+def nota(cifrado, lexico, clave=CLAVE):
+    leido = [leer(t, clave) for t in cifrado]
+    total = sum(len(x) for x in leido)
+    return sum(cubre(x, lexico) for x in leido) / total
+
+
+def main():
+    raiz = pathlib.Path(sys.argv[1])
+    q = raiz / "datos/raw/pg2000_es_quijote.txt"
+    lexico = {w.replace("y", "i") for w in re.findall(r"[a-zñ]+", llano(q.read_text(encoding="utf-8")))}
+    lexico |= {llano(w).replace("y", "i") for w in MODERNAS}
+    datos = {a["n"]: a for a in tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]}
+    print(f"Léxico: {len(lexico)} formas (Quijote + {len(MODERNAS)} de hacia 1900)\n")
+
+    for titulo, grupo in (("1. Ajuste (con estos se cerró la clave)", AJUSTE), ("2. Prueba, con la clave sin tocar", PRUEBA)):
+        print(titulo + ":")
+        for n in grupo:
+            cif = trozos(datos[n]["texto"])
+            print(f"   {n} ({datos[n]['fecha']}): " + " | ".join(leer(t) for t in cif))
+            print(f"      parte que se corta en palabras de 3 letras o más: {nota(cif, lexico):.0%}")
+        print()
+
+    prueba = [t for n in PRUEBA for t in trozos(datos[n]["texto"])]
+    ajuste = [t for n in AJUSTE for t in trozos(datos[n]["texto"])]
+    buena = nota(prueba, lexico)
+    print(f"3. Clave cerrada sobre los dos de prueba: {buena:.0%} de las letras en palabras.")
+
+    rng = random.Random(SEED)
+    azar = []
+    for _ in range(1000):
+        clave = dict(zip(SIGNOS, rng.sample(LETRAS, len(SIGNOS))))
+        azar.append(nota(prueba, lexico, clave))
+    azar.sort()
+    iguales = sum(x >= buena for x in azar)
+    print(f"4. Control negativo A, 1000 claves al azar: media {sum(azar) / len(azar):.0%}, "
+          f"la mejor {azar[-1]:.0%}; con {buena:.0%} o más: {iguales}.")
+
+    solo_b = dict(zip("54321", "aeiou"))
+    print(f"5. Control negativo B, solo las vocales de «H. de S.»: prueba {nota(prueba, lexico, solo_b):.0%}, "
+          f"ajuste {nota(ajuste, lexico, solo_b):.0%} (con la clave entera, ajuste {nota(ajuste, lexico):.0%}).")
+
+    frase = "no me olvides ni un momento que te quiero con locura"
+    inversa = {v: k for k, v in CLAVE.items()}
+    cif = "".join(inversa.get(c, c) for c in frase.replace(" ", ""))
+    con_espacios = "".join(c + (" " if rng.random() < 0.25 else "") for c in cif)
+    vuelta = leer(con_espacios.replace(" ", ""))
+    print(f"6. Control positivo: «{frase}»\n   cifrada con espacios al azar: {con_espacios.replace('N', '(1)').replace('T', '1¦2')}"
+          f"\n   leída: {vuelta} → {cubre(vuelta, lexico) / len(vuelta):.0%} en palabras")
+
+    ok = iguales == 0 and buena > azar[len(azar) // 2]
+    print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()

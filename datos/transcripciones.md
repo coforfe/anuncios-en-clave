@@ -728,6 +728,26 @@ Te escribo con alegría por lo que sabes, pero que no puedes calcular por no hab
 
 Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conocía.
 
+## 58. 1909-11-26, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=2b812c5a-8464-4960-a23e-4293016a1e24&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Hoy 4 (1) 1¦2 34772; no sé si
+mañan d36h2s aunque creo
+que no. Si mañana 1.ª H v562-
+(1)65p5 es libre y por lo tanto
+teatro, s362(1)g5b5(1) no po-
+dré p27d36h2s, pero te sería
+1.ª hora pues antes de las 11
+no sería y en este caso chapla-
+gran. 62(1)826175.
+```
+
+**Lectura.** Hoy entierro; no sé si mañan[a] dichos, aunque creo que no. Si mañana 1.ª H va con capa, es libre, y por lo tanto teatro; si con gabán, no podré por dichos, pero te sería 1.ª hora, pues antes de las 11 no sería, y en este caso [?chaplagran]. Con locura.
+
+El primero que hemos encontrado de la serie de H. de A. Lo leímos con la clave ya cerrada y escrita (con los anuncios 59 a 62) y sale sin cambiar nada. «Dichos» son, probablemente, las promesas de boda ante el cura; el 61 habla de la boda de una sobrina. H puede ir «con capa» o «con gabán», y el 62 nombra a «el tío del gabán». Las dos cosas son deducciones. «Chaplagran» va en claro y no sabemos qué es.
+
 ## 44. 1909-12-09, *Nuevo Mundo*, p. 38
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
@@ -741,6 +761,108 @@ En el abatimiento que tengo por razón que sabes, al encontrarme pollihuquip cua
 Leído como errata o con otra grafía: `pollihuquip` → «señalitas».
 
 «pollihuquip» lleva una u de más: la clave da «señalitias».
+
+## 59. 1909-12-15, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0d7165b7-a598-4401-9b0f-758edb8359f6&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Firma: H. de A.
+
+```text
+Estoy enfermo física y mo-
+ralmente. Figuro no po-
+drás s4p5757 1¦2 41 (1) 9294 (1)
+1¦2 2. Comprendo tu sufri-
+miento por los 6294 (1) 1¦2 57-
+32s d48s264s2d46 (1) 1¦2 45347,
+porque yo lo mismo. Nunca
+puede vivir s3 (1) 1¦2 16573 (1)
+2 1¦2 1d4sg75635d2.
+H. de A.
+```
+
+**Lectura.** Estoy enfermo física y moralmente. Figuro no podrás separarte un momento. Comprendo tu sufrimiento por los comentarios del suceso de anteayer, porque yo lo mismo. Nunca puede vivir sin tu cariño tu desgraciado. H. de A.
+
+Leído como errata o con otra grafía: `d48s264s2d46` → «del suceso de a».
+
+El único firmado de la serie. Con él se sacaron el 7 (r), el 6 (c), la raya 1¦2 (t) y la mitad de la clave: «s4p5757 1¦2 41 (1) 9294 (1) 1¦2 2» es «separarte un momento», con los espacios en cualquier sitio. «d48s264s2d46» da «delsocesodec»: hacen falta dos cambios, un 1 por el primer 2 y un 5 por el último 6, para leer «del suceso de a(nteayer)». En esta serie sale cuatro veces un 6 donde hace falta un 5 (a): el cajista pudo confundirlos al leer los números escritos a mano (deducción).
+
+## 60. 1909-12-18, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=618b53f7-bb05-4cf8-abfa-797d742b4a5e&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Como no veo bien s4(1)5865
+(1) d475p2 (1) v1s1682(?) tea-
+tro verdad 6 M pues estoy
+3 (1) 1¦2 75 (1) q3332, y hoy E
+también 1.ª bis por esto 1¦2 6
+(1)d4s4sp475d262928262 de 5927
+p271¦2 3q14 474s 3 serás siem-
+pre 851 (1) 3c5 381s32 (1) d493
+vida.
+```
+
+**Lectura.** Como no veo bien señal bandera, pon [...] teatro, verdad [?a] M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
+
+Leído como errata o con otra grafía: `s4(1)5865` → «señal ba»; `6` → «a»; `q3332` → «quilo».
+
+Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). Los dos 6 sueltos hacen falta como a: «tan», y quizá «verdad a M». «v1s1682» da «vusulco»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis».
+
+## 61. 1909-12-19, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ddec6bbf-9b0f-4475-858d-12765f27d156&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Anterior errata, en lugar
+oandera, bandera. ¿Llegó?
+957 1¦2 4s 5 las tres es 8 b2d5
+de 93s2b73 (1) 5 de modo que
+ese día como (1) 2 2.ª 5b75 1.ª
+y 1.ª bis. Con el 95327 d483732.
+```
+
+**Lectura.** Anterior errata: en lugar [de] oandera, bandera. ¿Llegó? Martes a las tres es l[a] boda de mi sobrina, de modo que ese día como no 2.ª, abra 1.ª y 1.ª bis. Con el mayor delirio.
+
+Con este se sacó la (1) (n): «93s2b73 (1) 5» es «mi sobrina». «d483732», «delirio», sale también en el 62 y dio el 8 (l). Corrige el anuncio anterior (60). «es 8 b2d5» da «es l boda»: falta la a de «la».
+
+## 62. 1909-12-24, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d3f952b2-c5f4-48a9-aeb4-70888f872091&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Muy 1¦2 73s1¦23 (1) s583 de
+3(?); pero 9139262d4(?) 5927 co-
+mo siempre, siendo mi d483732
+93 65731¦2 6, no el 1¦2 32 del
+g5b5 (1). Siempre.
+```
+
+**Lectura.** Muy [?tristín] salí de [...]; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
+
+Leído como errata o con otra grafía: `9139262d4` → «muy loco de»; `6` → «a».
+
+«9139262d4» da «muimocode»; en la imagen el cuarto signo parece un 9 o un 3, y hace falta un 8 (l) para «muy loco de». El 6 de «65731¦2 6» hace falta como a: «carita». «1¦2 73s1¦23 (1)» da «tristin», quizá «tristín», de «triste». El 3 que sigue a «de» no lo entendemos.
+
+## 63. 1909-12-30, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14199e58-3eab-4596-8416-9517ebfd6787&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+EL 28 te hubiera visto 13p2-
+(1)4ss4(1)58 do 4s4 tem-
+prano 82 93s92q14p1s3s1¦2485
+otra, pues fuí á las 9. Tan
+desesperado 295sq141¦2 1. No
+olvides 1 (1) 9294(i)1¦ 2 5829-
+b74q14p271¦2 3d5s1v3d5. Has-
+ta 85 (i) 34b85 se 73tb375(?) de
+nosotros.
+```
+
+**Lectura.** El 28 te hubiera visto [?si] pones señal do ese temprano, lo mismo que pusiste la otra, pues fui a las 9. Tan desesperado o más que tú. No olvides un momento al [h]ombre que por ti da su vida. Hasta la niebla se [...] de nosotros.
+
+Leído como errata o con otra grafía: `13p2(1)4ss4(1)58` → «si pones señal».
+
+Fue el primero de la serie que encontramos, y el que sirvió para comprobar la clave: su copia estaba hecha antes de tenerla y no se usó para sacar ningún signo. Con la clave sin tocar sale «lo mismo que pusiste la», «o más que tú», «un momento al hombre que por ti da su vida» y «la niebla». «13p2» da «uipo»; leemos «si pones», con dudas. «do» va en claro y no lo entendemos. «al hombre» va sin h. En «9294(i)1¦ 2» la raya va separada de su 2. «73tb375» no lo entendemos: si la t fuera un 4, daría «riebira».
 
 ## 50. 1910-01-13, *Nuevo Mundo*, p. 38
 

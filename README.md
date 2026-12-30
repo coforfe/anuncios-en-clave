@@ -13,7 +13,7 @@
 
 <sub>Images: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 October 1908, p. 6, CC BY 4.0. The red box is ours.</sub>
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **57 notices in cipher** we have found in the Spanish press before the Civil War: 55 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **63 notices in cipher** we have found in the Spanish press before the Civil War: 61 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Why they are hard to find.** The notice takes up less than 0.3% of the page, among dozens of classified ads and shop advertisements. Nothing marks it out. And the text that the National Library's machine has read on that page says «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: it mixes up letters and numbers, so searching by words often fails. One has to find the page, look at it and copy the notice by hand.
 
@@ -25,13 +25,13 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at 56 of the 57 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at 62 of the 63 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
 ## How they are written
 
-The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. In *El Liberal* and *El Gran Bufón* there are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**. In *Nuevo Mundo* **each letter is replaced by another**, by shifting the alphabet or turning it round; and in one letter the vowels are numbers, **padded with other numbers**.
+The keys are very simple. They would not hold out against a patient reader. We suppose it was enough that a relative or a neighbour should pass them by. In *El Liberal* and *El Gran Bufón* there are two tricks, used alone or together: **turning the vowels into numbers** and **writing backwards**. In *Nuevo Mundo* **each letter is replaced by another**, by shifting the alphabet or turning it round; and in one letter the vowels are numbers, **padded with other numbers**. At the end of 1909, in *El Liberal*, someone puts **some consonants into numbers as well** and sets the spaces in the wrong places.
 
 | Key | How it works | Example | Notices |
 |:---:|:---|:---:|:---:|
@@ -42,6 +42,7 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 and 50 to 56 |
 | **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29, 30 and 57 |
 | **Numbers 56789, padded** | 5 = a, 6 = e, 7 = i, 8 = o, 9 = u. The numbers 1, 2, 3 and 4 stand for nothing: they are slipped between the letters to throw the reader off. Only in some words. | `42v6r1t6` → verte | 49 |
+| **Numbers 54321 and 6789** | The vowels as in 54321 (5 = a, 4 = e, 3 = i, 2 = o, 1 = u), plus 6 = c, 7 = r, 8 = l and 9 = m. Two odd signs: (1) = n and 1¦2 = t. The spaces fall anywhere. Mixed with plain text. | `9294 (1) 1¦2 2` → momento | 58 to 63 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
 ### An example, step by step
@@ -58,12 +59,13 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 - **3 also stands for “y”** (“and”), and some numbers are real numbers: “3 days”, “8 1/2”.
 - **“Ll” was a letter too.** In Radamés's key “ñ” is written `ll` and “ll” is written `j`: *señalitas* comes out as `pollihuqip` and *llegaré* as `jociño`.
 - **Single letters.** S is a place where they met: in notice [21](#a21) he asks her “to go to S today”. C and H seem to be other places or houses; that is a deduction. We do not know what “2nd”, “3rd”, “first” and “second” are.
+- **Spaces to mislead.** In H. de A.'s series the spaces fall anywhere: `s4p5757 1¦2 41 (1) 9294 (1) 1¦2 2` reads *separarte un momento* (get away for a moment). And one notice corrects the one before: “Misprint in the last one, instead of *oandera*, *bandera*” ([61](#a61)).
 
 <a id="todos"></a>
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 57 are those in *Nuevo Mundo*, which came later.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, 29 to 57 are those in *Nuevo Mundo*, which came later, and 58 to 63 are H. de A.'s series, the latest to turn up.
 
 | No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
@@ -112,7 +114,13 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 47 | 5&nbsp;Aug&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [An anonymous telegram](#a47) | 88 | All |
 | 24 | 8&nbsp;Aug&nbsp;1909 | *El&nbsp;Liberal* | — | [A heart attack, and a letter that does not arrive](#a24) | 62 | All |
 | 48 | 21&nbsp;Oct&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“The ever feeble tread on the foot”](#a48) | 50 | All |
+| 58 | 26&nbsp;Nov&nbsp;1909 | *El&nbsp;Liberal* | — | [“If he wears a cape, the theatre”](#a58) | 48 | Almost&nbsp;all |
 | 44 | 9&nbsp;Dec&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“It will almost certainly be the tenth”](#a44) | 91 | All |
+| 59 | 15&nbsp;Dec&nbsp;1909 | *El&nbsp;Liberal* | H.&nbsp;de&nbsp;A. | [“I am ill in body and mind”](#a59) | 47 | All |
+| 60 | 18&nbsp;Dec&nbsp;1909 | *El&nbsp;Liberal* | — | [“The only hope of my life”](#a60) | 47 | Almost&nbsp;all |
+| 61 | 19&nbsp;Dec&nbsp;1909 | *El&nbsp;Liberal* | — | [“On Tuesday is my niece's wedding”](#a61) | 38 | All |
+| 62 | 24&nbsp;Dec&nbsp;1909 | *El&nbsp;Liberal* | — | [“Not the fellow in the overcoat”](#a62) | 26 | Almost&nbsp;all |
+| 63 | 30&nbsp;Dec&nbsp;1909 | *El&nbsp;Liberal* | — | [“Even the fog”](#a63) | 37 | Almost&nbsp;all |
 | 50 | 13&nbsp;Jan&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“A postcard with little lines”](#a50) | 84 | All |
 | 51 | 31&nbsp;Mar&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“It will be the fifth”](#a51) | 95 | All |
 | 52 | 5&nbsp;May&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“Answer almost by return of post”](#a52) | 72 | Almost&nbsp;all |
@@ -131,9 +139,10 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: 55.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
+**Love letters: 61.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Five stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
+- **H. de A., in *El Liberal*, November and December 1909** ([58](#a58) to [63](#a63)). Six notices in five weeks, three months after the last one by “H. de S.”. He is ill and desperate. They speak of a funeral, of some *dichos* (a formal promise of marriage), of a niece's wedding, of going to the theatre if H wears “a cape” and not “an overcoat”, and of a signal with a flag. Only one is signed, “H. de A.”. He may be the same sweetheart as in 1908-1909: the same newspaper, the same numbers for the vowels and similar phrases (“do not forget me for a moment”, “delirium”). That is a deduction.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
 - **C., in *Nuevo Mundo*, 1907** ([29](#a29), [30](#a30) and [57](#a57)). Notices almost wholly in cipher, signed “C.” and written in the feminine. The June and July ones sit just below a letter from Radamés; the August one does not. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later. There are at least three notices in the same key in *ABC*, August and September 1907; the BNE search engine gives snippets that read (*volver*, *ilusión*, *verte*, *te quiero con verdadero…*), but those pages can only be seen at the BNE and **we have not seen them**.
 - **Radamés, in *Nuevo Mundo*, 1908-1911** ([33](#a33) to [48](#a48) and [50](#a50) to [56](#a56)). 23 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909, and at least ten more from 1910 and 1911; the last ones speak of a “season” and a theatre box. Here are only the 23 that have words in cipher and that we have seen on the page.
@@ -1559,6 +1568,41 @@ As in number 46, the only word in cipher is *pisotón*, which was already known.
 
 ---
 
+<a id="a58"></a>
+
+### 58 · 26 November 1909 · “If he wears a cape, the theatre”
+
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789 · 48 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=2b812c5a-8464-4960-a23e-4293016a1e24&amp;page=6"><img src="docs/img/58_1909-11-26.png" alt="Clipping of the notice in El Liberal, 26 November 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 26 November 1909, p. 6, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Hoy 4 (1) 1¦2 34772; no sé si
+mañan d36h2s aunque creo
+que no. Si mañana 1.ª H v562-
+(1)65p5 es libre y por lo tanto
+teatro, s362(1)g5b5(1) no po-
+dré p27d36h2s, pero te sería
+1.ª hora pues antes de las 11
+no sería y en este caso chapla-
+gran. 62(1)826175.
+```
+
+**What it says**
+
+> Hoy entierro; no sé si mañan[a] dichos, aunque creo que no. Si mañana 1.ª H va con capa, es libre, y por lo tanto teatro; si con gabán, no podré por dichos, pero te sería 1.ª hora, pues antes de las 11 no sería, y en este caso [?chaplagran]. Con locura.
+>
+> *Today a funeral; I do not know whether the dichos are tomorrow, though I think not. If tomorrow, 1st, H wears a cape, he is free, and so the theatre; if an overcoat, I cannot, because of the dichos, but it would be the 1st hour for you, since before 11 it would not be, and in that case [?chaplagran]. Madly.*
+
+The first one we have found of H. de A.'s series. We read it with the key already fixed and written down (from numbers 59 to 62), and it comes out with no change. The *dichos* are probably the formal promise of marriage before the priest; number 61 speaks of a niece's wedding. H may go “with a cape” or “with an overcoat”, and number 62 mentions “the fellow in the overcoat”. Both are deductions. “Chaplagran” is in clear and we do not know what it is.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=2b812c5a-8464-4960-a23e-4293016a1e24&page=6) · [↑ All the notices](#todos)
+
+---
+
 <a id="a44"></a>
 
 ### 44 · 9 December 1909 · “It will almost certainly be the tenth”
@@ -1585,6 +1629,175 @@ As in number 46, the only word in cipher is *pisotón*, which was already known.
 “pollihuquip” has one u too many: the key gives “señalitias”.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · [↑ All the notices](#todos)
+
+---
+
+<a id="a59"></a>
+
+### 59 · 15 December 1909 · “I am ill in body and mind”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Signed: H. de A. · Love message · Key: 54321 and 6789 · 47 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=0d7165b7-a598-4401-9b0f-758edb8359f6&amp;page=4"><img src="docs/img/59_1909-12-15.png" alt="Clipping of the notice in El Liberal, 15 December 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 15 December 1909, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Estoy enfermo física y mo-
+ralmente. Figuro no po-
+drás s4p5757 1¦2 41 (1) 9294 (1)
+1¦2 2. Comprendo tu sufri-
+miento por los 6294 (1) 1¦2 57-
+32s d48s264s2d46 (1) 1¦2 45347,
+porque yo lo mismo. Nunca
+puede vivir s3 (1) 1¦2 16573 (1)
+2 1¦2 1d4sg75635d2.
+H. de A.
+```
+
+**What it says**
+
+> Estoy enfermo física y moralmente. Figuro no podrás separarte un momento. Comprendo tu sufrimiento por los comentarios del suceso de anteayer, porque yo lo mismo. Nunca puede vivir sin tu cariño tu desgraciado. H. de A.
+>
+> *I am ill in body and mind. I imagine you cannot get away for a moment. I understand your suffering over the talk about what happened the day before yesterday, because I feel the same. Your unhappy one can never live without your love. H. de A.*
+
+The only signed one in the series. It gave the 7 (r), the 6 (c), the barred sign 1¦2 (t) and half the key: “s4p5757 1¦2 41 (1) 9294 (1) 1¦2 2” is *separarte un momento* (get away for a moment), with the spaces anywhere. “d48s264s2d46” gives “delsocesodec”: two changes are needed, a 1 for the first 2 and a 5 for the last 6, to read *del suceso de a(nteayer)*. In this series a 6 appears four times where a 5 (a) is needed: the typesetter may have mixed them up when reading handwritten figures (a deduction).
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0d7165b7-a598-4401-9b0f-758edb8359f6&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a60"></a>
+
+### 60 · 18 December 1909 · “The only hope of my life”
+
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789 · 47 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=618b53f7-bb05-4cf8-abfa-797d742b4a5e&amp;page=6"><img src="docs/img/60_1909-12-18.png" alt="Clipping of the notice in El Liberal, 18 December 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 18 December 1909, p. 6, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Como no veo bien s4(1)5865
+(1) d475p2 (1) v1s1682(?) tea-
+tro verdad 6 M pues estoy
+3 (1) 1¦2 75 (1) q3332, y hoy E
+también 1.ª bis por esto 1¦2 6
+(1)d4s4sp475d262928262 de 5927
+p271¦2 3q14 474s 3 serás siem-
+pre 851 (1) 3c5 381s32 (1) d493
+vida.
+```
+
+**What it says**
+
+> Como no veo bien señal bandera, pon [...] teatro, verdad [?a] M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
+>
+> *As I cannot see the flag signal well, put [...] theatre, the truth [?to] M, for I am uneasy, and today E too, 1st bis; for this, as desperate as I am mad with love for you, who are and always will be the only hope of my life.*
+
+This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). Both loose 6s are needed as an a: *tan*, and perhaps “verdad a M” (the truth to M). “v1s1682” gives “vusulco”: we do not understand it. We do not know what E, M or “1st bis” are.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=618b53f7-bb05-4cf8-abfa-797d742b4a5e&page=6) · [↑ All the notices](#todos)
+
+---
+
+<a id="a61"></a>
+
+### 61 · 19 December 1909 · “On Tuesday is my niece's wedding”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789 · 38 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=ddec6bbf-9b0f-4475-858d-12765f27d156&amp;page=4"><img src="docs/img/61_1909-12-19.png" alt="Clipping of the notice in El Liberal, 19 December 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 19 December 1909, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Anterior errata, en lugar
+oandera, bandera. ¿Llegó?
+957 1¦2 4s 5 las tres es 8 b2d5
+de 93s2b73 (1) 5 de modo que
+ese día como (1) 2 2.ª 5b75 1.ª
+y 1.ª bis. Con el 95327 d483732.
+```
+
+**What it says**
+
+> Anterior errata: en lugar [de] oandera, bandera. ¿Llegó? Martes a las tres es l[a] boda de mi sobrina, de modo que ese día como no 2.ª, abra 1.ª y 1.ª bis. Con el mayor delirio.
+>
+> *Misprint in the last one: instead of oandera, bandera (flag). Did it arrive? On Tuesday at three is my niece's wedding, so that day, as there is no 2nd, open the 1st and the 1st bis. With the greatest delirium.*
+
+This one gave the (1) (n): “93s2b73 (1) 5” is *mi sobrina* (my niece). “d483732”, *delirio* (delirium), also appears in number 62 and gave the 8 (l). It corrects the previous notice (60). “es 8 b2d5” gives *es l boda*: the a of *la* is missing.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=ddec6bbf-9b0f-4475-858d-12765f27d156&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a62"></a>
+
+### 62 · 24 December 1909 · “Not the fellow in the overcoat”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789 · 26 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=d3f952b2-c5f4-48a9-aeb4-70888f872091&amp;page=4"><img src="docs/img/62_1909-12-24.png" alt="Clipping of the notice in El Liberal, 24 December 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 24 December 1909, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Muy 1¦2 73s1¦23 (1) s583 de
+3(?); pero 9139262d4(?) 5927 co-
+mo siempre, siendo mi d483732
+93 65731¦2 6, no el 1¦2 32 del
+g5b5 (1). Siempre.
+```
+
+**What it says**
+
+> Muy [?tristín] salí de [...]; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
+>
+> *Very [?sad] I left [...]; but as mad with love as ever, my delirium being my little face, not the fellow in the overcoat. Always.*
+
+“9139262d4” gives “muimocode”; in the scan the fourth sign looks like a 9 or a 3, and an 8 (l) is needed for *muy loco de* (as mad … with). The 6 in “65731¦2 6” is needed as an a: *carita* (little face). “1¦2 73s1¦23 (1)” gives “tristin”, perhaps *tristín*, from *triste* (sad). We do not understand the 3 after *de*.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d3f952b2-c5f4-48a9-aeb4-70888f872091&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a63"></a>
+
+### 63 · 30 December 1909 · “Even the fog”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789 · 37 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=14199e58-3eab-4596-8416-9517ebfd6787&amp;page=4"><img src="docs/img/63_1909-12-30.png" alt="Clipping of the notice in El Liberal, 30 December 1909"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 30 December 1909, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+EL 28 te hubiera visto 13p2-
+(1)4ss4(1)58 do 4s4 tem-
+prano 82 93s92q14p1s3s1¦2485
+otra, pues fuí á las 9. Tan
+desesperado 295sq141¦2 1. No
+olvides 1 (1) 9294(i)1¦ 2 5829-
+b74q14p271¦2 3d5s1v3d5. Has-
+ta 85 (i) 34b85 se 73tb375(?) de
+nosotros.
+```
+
+**What it says**
+
+> El 28 te hubiera visto [?si] pones señal do ese temprano, lo mismo que pusiste la otra, pues fui a las 9. Tan desesperado o más que tú. No olvides un momento al [h]ombre que por ti da su vida. Hasta la niebla se [...] de nosotros.
+>
+> *On the 28th I would have seen you [?if] you put the signal do that early, the same as you put the other one, for I went at 9. As desperate as you or more. Do not forget for a moment the man who gives his life for you. Even the fog [...] us.*
+
+It was the first one of the series we found, and the one used to test the key: it was copied before we had the key and was not used to obtain any sign. With the key unchanged it gives *lo mismo que pusiste la* (the same as you put the), *o más que tú* (or more than you), *un momento al hombre que por ti da su vida* (for a moment the man who gives his life for you) and *la niebla* (the fog). “13p2” gives “uipo”; we read “si pones” (if you put), with doubts. “do” is in clear and we do not understand it. *Al hombre* is written without the h. In “9294(i)1¦ 2” the bar is set apart from its 2. We do not understand “73tb375”: if the t were a 4, it would give “riebira”.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14199e58-3eab-4596-8416-9517ebfd6787&page=4) · [↑ All the notices](#todos)
 
 ---
 
@@ -2024,7 +2237,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
 | *Nuevo Mundo* | 29 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
-| *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
+| *El Liberal* | 31 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
 
@@ -2044,12 +2257,13 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 56 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 3,455 printed words, 16 are unread and 29 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **Checked.** The 62 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 3,698 printed words, 19 are unread and 37 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
 - **The keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. A third letter from C. ([57](#a57)), found later, reads in full with the same key: its nine words in cipher, letter for letter. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
 - **Radamés in 1910 and 1911, with the key untouched.** These seven letters turned up later and were not used to find the key. Of their 18 words in cipher, 12 come out clean, such as *rayitas*, *fecha*, *cinco*, *llegaré* or *Aragón*. Four more come out one letter off, which we explain in each entry. Two remain doubtful: *Vejer*, which looks like a name, and “mimín”.
 - **Zaragoza's key (49) is the least tested.** It is a single, short letter. We found the key from its first eight words in cipher and then read the next twelve without changing it. But we had seen those twelve while copying: they were not set aside beforehand. A [program](analisis/leer_zaragoza.py) repeats this. On the twelve, the key gives 8 words that are in *Don Quixote*; the best of the other 119 ways of sharing out the vowels gives 7. The keys 54321 and 12345 give none of the 20. The margin is small because short words, such as *el*, *ella* or *ven*, also come out with other keys.
-- **All or almost.** 38 notices are read in full. The others have some gap or one of the 15 doubtful words, marked with [?].
-- **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
+- **H. de A.'s key (58 to 63), tested apart.** We found it from four December notices ([59](#a59) to [62](#a62)) and wrote it down. Then we tested it, untouched, on two more: the one of 30 December ([63](#a63)), copied before we had the key and not used to obtain any sign, and the one of 26 November ([58](#a58)), which we found with the key already written down. Out come *entierro* (funeral), *dichos*, *va con capa* (wears a cape), *con gabán* (with an overcoat), *con locura* (madly), *o más que tú* (or more than you) and *la niebla* (the fog). A [program](analisis/leer_hda.py) repeats this: in those two notices, 71% of the letters form words of three letters or more found in *Don Quixote*; with 1000 random keys over the same signs, the average is 5% and the best 28%. There are printing errors, explained in each entry: four times a 6 where an a is needed, and a few stray signs.
+- **All or almost.** 40 notices are read in full. The others have some gap or one of the 19 doubtful words, marked with [?].
+- **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. That H. de A. is the same sweetheart, and what the *dichos* are. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
 - **Published before.** In three web searches and one in [Cyphersolver](https://cyphersolver.com/) we did not find these notices. Those in *Nuevo Mundo* we have looked for only in Cyphersolver. There may be studies we do not know of.

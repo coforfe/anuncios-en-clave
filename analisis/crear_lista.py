@@ -9,7 +9,8 @@ SISTEMA = {"B": "vocales 5=a 4=e 3=i 2=o 1=u, y al revés", "A": "vocales 1=a 2=
            "A+": "vocales 1=a 2=e 3=i 4=o 5=u, y 7=r 8=s 9=t 0=n", "reves": "solo al revés",
            "radames": "vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z)",
            "invertido": "alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…)", "desconocida": "sin descubrir",
-           "nulas": "vocales 5=a 6=e 7=i 8=o 9=u; 1, 2, 3 y 4 de relleno, sin valor"}
+           "nulas": "vocales 5=a 6=e 7=i 8=o 9=u; 1, 2, 3 y 4 de relleno, sin valor",
+           "hda": "vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar"}
 raiz = pathlib.Path(sys.argv[1])
 datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
 
@@ -49,4 +50,4 @@ for a in datos:
 
 serie = [a for a in datos if a["grupo"] == "serie"]
 print(len(datos), "anuncios;", len(serie), "de la serie 1908-09;", sum(bool(a["texto"]) for a in datos), "vistos en la página")
-assert len(datos) == 57 and len(serie) == 22 and len({a["n"] for a in datos}) == 57
+assert len(datos) == 63 and len(serie) == 22 and len({a["n"] for a in datos}) == 63

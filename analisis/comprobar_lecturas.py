@@ -10,6 +10,7 @@ CLAVE = {
     "A":  dict(zip("12345", "aeiou")),
     "A+": dict(zip("123457890", "aeiou" "rstn")),
     "nulas": dict(zip("56789", "aeiou")) | dict.fromkeys("1234", ""),   # Zaragoza (1907): 5-9 vocales, 1-4 relleno
+    "hda": dict(zip("54321", "aeiou")) | dict(zip("6789", "crlm")) | {"¹": "n", "²": "t"},   # H. de A. (1909)
     "reves": {},
     "radames": {},
     "invertido": {},
@@ -56,11 +57,18 @@ def trocear(texto):
         if t.strip():
             yield (True, t[2:-2]) if t.startswith("<<") else (False, t)
 
+def signos(t):
+    """H. de A. (1909): «(1)» o «(i)» es n y «1¦2» (o «1¦» suelto) es t; se pasan a un solo signo."""
+    return re.sub(r"1¦2?", "²", re.sub(r"\((?:1|i)\)", "¹", t))
+
 def descifrar(a):
     """Lista de (palabra impresa, palabra que se entiende, estado) en orden de lectura."""
     clave, erratas = CLAVE[a["sistema"]], a.get("erratas", {})
-    sin_leer, salida = list(a.get("sin_leer", [])), []
-    for claro, t in trocear(a["texto"]):
+    sin_leer, salida, texto = list(a.get("sin_leer", [])), [], a["texto"]
+    if a["sistema"] == "hda":
+        texto, sin_leer = signos(texto), [signos(x) for x in sin_leer]
+        erratas = {signos(k): v for k, v in erratas.items()}
+    for claro, t in trocear(texto):
         trozo = []                                    # lista de grupos; {8 1/2} es un solo grupo
         for f in re.findall(r"\{[^}]*\}~?|\S+", t):
             entero, dudoso, grupo = f.startswith("{"), "~" in f, []
@@ -97,7 +105,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 58)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 64)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:
@@ -109,6 +117,8 @@ def main():
         d = descifrar(a)
         da = [suena(llano(x)) for _, x, e in d if x is not None and llano(x)]
         dice = [suena(p) for p in palabras_lectura(a["lectura"])]
+        if a["sistema"] == "hda":                     # H. de A. escribe la ñ con el mismo signo que la n
+            da, dice = [p.replace("ñ", "n") for p in da], [p.replace("ñ", "n") for p in dice]
         for v in (da, dice):                          # palabras que hoy se escriben juntas o separadas
             s = " ".join(v).replace("en seguida", "enseguida").replace("a menudo", "amenudo")
             s = re.sub(r"\bpor que\b", "porque", s).replace("a pesar", "apesar")
