@@ -12,7 +12,7 @@
 # sistema: B, A, A+, reves (El Liberal y El Gran Bufón); radames = vocal dos puestos después y consonante tres antes,
 #   con «ll» como letra; invertido = alfabeto invertido de 25 letras sin k ni w; desconocida = sin leer;
 #   hda = H. de A. (El Liberal, 1909): vocales 54321, 6 = c, 7 = r, 8 = l, 9 = m, «(1)» o «(i)» = n, «1¦2» = t
-# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-70 H. de A.); el archivo va por fecha
+# n: número fijo (1-28 los primeros, 29-57 los de Nuevo Mundo, 58-76 H. de A.); el archivo va por fecha
 # modo: reves = letras y orden de las palabras al revés; palabra = solo las letras; normal = orden corriente
 # sin_leer: palabras dudosas (~) que no se entienden
 # erratas: lo impreso, letra a letra según la clave -> la palabra que se entiende
@@ -958,6 +958,44 @@ nota_es = "Salió en el barrido de octubre, con la clave ya escrita, y se lee co
 nota_en = "It turned up in the October sweep, with the key already written down, and reads with it untouched. The cipher groups give *salir cuando* (going out when), *estoi desesperado* (I am desperate), *reñiría asta con los míos* (I would quarrel even with my own family) and *y mi cariño* (and my love). Three times there is a 6 where an a is needed, the misprint we already know from 60 and 62: “s6837” (*salir*), “…p476d2” (*desesperado*) and “…6s1¦2” (*asta*). The first sign of “3936573” is not clear. S and L are in clear: S was already a place in the series of “H. de S.”, and L also appears in 64. *Hacer la forzosa* is to force someone's hand. We do not know who “she” is."
 
 [[anuncio]]
+n = 71
+fecha = "1909-11-10"
+periodico = "El Liberal"
+pagina = 4
+id = "76d076c6-0f7e-4101-9d59-86321aae8e10"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Caridad de mi alma»"
+asunto_en = "“Caridad, my soul”"
+texto = '''6573d5dd4935895 1¦2 45d2726- / 2 (1)d483732<<;>> d4j5s 1¦2485p3- / 481 (1) S ¡¡7365935r~!! <<Por si / teatro hoy también 3 1¦2 2.ª>>'''
+erratas = { "7365935r~" = "rica mía" }
+lectura = '''Caridad de mi alma, te adoro con delirio; dejaste [?la piel un] S. ¡¡Rica mía!! Por si teatro hoy también, 3 ½, 2.ª'''
+lectura_en = '''Caridad, my soul, I adore you to delirium; you left [?the fur, a] S. My lovely one!! In case of theatre today too, 3.30, 2nd.'''
+nota_es = "Salió en el repaso de noviembre y diciembre con `cifn2()` (9 puntos); `cif()` y `cifn()` no lo marcaron. El 6 es una inicial grande de dos líneas. Con la clave sin tocar sale «caridad de mi alma», «te adoro con delirio», «dejaste» y «rica mía». «1¦2485p3481 (1)» da «telapielun»: leemos «te la piel un», con dudas, y no entendemos la frase; el 481 puede ser 4S1. «7365935r» da «ricamiar»: la r final sobra y se da como errata. En esta impresión el 3 y el 5 se parecen. Caridad puede ser un nombre de mujer: no intentamos saber de quién."
+nota_en = "It turned up when November and December were swept again with `cifn2()` (9 points); `cif()` and `cifn()` did not flag it. The 6 is a large two-line initial. With the key untouched it gives *caridad de mi alma* (Caridad, my soul), *te adoro con delirio* (I adore you to delirium), *dejaste* (you left) and *rica mía* (my lovely one). “1¦2485p3481 (1)” gives “telapielun”: we read *te la piel un*, with doubts, and do not understand the sentence; the 481 may be 4S1. “7365935r” gives “ricamiar”: the final r is one too many and is given as a misprint. In this print the 3 and the 5 look alike. Caridad may be a woman's name: we do not try to find out whose."
+
+[[anuncio]]
+n = 72
+fecha = "1909-11-22"
+periodico = "El Liberal"
+pagina = 4
+id = "210f1e0f-fa2f-4846-bd38-23b377f6432b"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Quiero entregarte una carta»"
+asunto_en = "“I want to give you a letter”"
+texto = '''<<Como no plagran, c leo 12 1¦2. / Si hoy no teatro desearía / c M tarde, quiero entregarte / >>1 (1) 6657~ 1¦2 5<<. Siempre.>>'''
+erratas = { "6657~" = "acar" }
+lectura = '''Como no [?plagran], c leo 12 ½. Si hoy no teatro, desearía c M tarde; quiero entregarte una carta. Siempre.'''
+lectura_en = '''As no [?plagran], c I read 12.30. If no theatre today, I should like c M afternoon; I want to give you a letter. Always.'''
+nota_es = "Salió en el repaso con `cifn2()` (7 puntos) y `cifn()`; `cif()` no. La C es una inicial grande. Casi todo va en claro. Solo va en clave «1 (1) 6657 1¦2 5», que da «unccarta»: con un 6 por 5, la errata de siempre, «una carta». «Plagran» va en claro y sale también en el 67 y el 69. No sabemos qué es la «c» suelta ni M."
+nota_en = "It turned up in the sweep with `cifn2()` (7 points) and `cifn()`; `cif()` did not flag it. The C is a large initial. Almost all of it is in clear. Only “1 (1) 6657 1¦2 5” is in cipher, giving “unccarta”: with a 6 for a 5, the usual misprint, *una carta* (a letter). *Plagran* is in clear and also appears in 67 and 69. We do not know what the loose “c” or M are."
+
+[[anuncio]]
 n = 58
 fecha = "1909-11-26"
 periodico = "El Liberal"
@@ -974,6 +1012,25 @@ lectura = '''Hoy entierro; no sé si mañan[a] dichos, aunque creo que no. Si ma
 lectura_en = '''Today a funeral; I do not know whether the *dichos* are tomorrow, though I think not. If tomorrow, 1st, H wears a cape, he is free, and so the theatre; if an overcoat, I cannot, because of the *dichos*, but it would be the 1st hour for you, since before 11 it would not be, and in that case [?chaplagran]. Madly.'''
 nota_es = "El primero que hemos encontrado de la serie de H. de A. Lo leímos con la clave ya cerrada y escrita (con los anuncios 59 a 62) y sale sin cambiar nada. «Dichos» son, probablemente, las promesas de boda ante el cura; el 61 habla de la boda de una sobrina. H puede ir «con capa» o «con gabán», y el 62 nombra a «el tío del gabán». Las dos cosas son deducciones. «Chaplagran» va en claro y no sabemos qué es."
 nota_en = "The first one we have found of H. de A.'s series. We read it with the key already fixed and written down (from numbers 59 to 62), and it comes out with no change. The *dichos* are probably the formal promise of marriage before the priest; number 61 speaks of a niece's wedding. H may go “with a cape” or “with an overcoat”, and number 62 mentions “the fellow in the overcoat”. Both are deductions. “Chaplagran” is in clear and we do not know what it is."
+
+[[anuncio]]
+n = 73
+fecha = "1909-12-05"
+periodico = "El Liberal"
+pagina = 4
+id = "7d1b2fd2-6389-45dc-b01a-247a40d078c5"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Tengo muchos deseos de verte»"
+asunto_en = "“I long to see you”"
+texto = '''<<Quisiera no dejaras teatro / lunes;>> 1¦2 4 (1) g2916g2sd4- / s42sd4~ v47 1¦2 4<<,>> 59b74d46573- / 1¦2 5<<. Siempre delirio.>>'''
+erratas = { "g2916g2sd4s42sd4~" = "go muchos deseos de" }
+lectura = '''Quisiera no dejaras teatro lunes; tengo muchos deseos de verte, [h]ambre de carita. Siempre delirio.'''
+lectura_en = '''I wish you would not leave the theatre on Monday; I long to see you, hungry for your little face. Ever delirium.'''
+nota_es = "Salió en el repaso con `cifn2()` (9 puntos) y `cifn()`; `cif()` no. La Q es una inicial grande. Con la clave sin tocar sale «ten…», «verte» y «ambre de carita» (hambre, sin h, como «ambriento» en el 69). «g2916g2sd4s42sd4» da «gomucgosdeseosde»: lleva una g donde va una h y se da como errata («go muchos deseos de»). La primera s de la tercera línea está rota y podría ser un 6. «Carita» y «delirio» salen en otros de la serie."
+nota_en = "It turned up in the sweep with `cifn2()` (9 points) and `cifn()`; `cif()` did not flag it. The Q is a large initial. With the key untouched it gives “ten…”, *verte* (to see you) and *ambre de carita* (*hambre*, hunger, without the h, like *ambriento* in 69). “g2916g2sd4s42sd4” gives “gomucgosdeseosde”: it has a g where an h is needed and is given as a misprint (“go muchos deseos de”, …go many wishes to). The first s of the third line is broken and might be a 6. *Carita* and *delirio* appear in other notices of the series."
 
 [[anuncio]]
 n = 44
@@ -993,6 +1050,25 @@ lectura_en = '''In the dejection I am in for the reason you know, finding little
 erratas = { pollihuquip = "señalitas" }
 nota_es = "«pollihuquip» lleva una u de más: la clave da «señalitias»."
 nota_en = "“pollihuquip” has one u too many: the key gives “señalitias”."
+
+[[anuncio]]
+n = 74
+fecha = "1909-12-14"
+periodico = "El Liberal"
+pagina = 6
+id = "447b3252-de0c-4e3f-93ad-80c469bc0325"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«¿Te acuerdas mucho de mí?»"
+asunto_en = "“Do you think of me a lot?”"
+texto = '''64d18 <<n.º [...];>> ¿112456147- / d5s916h2d493~? 7365, 6348 / 21¦245d272.'''
+erratas = { "112456147d5s916h2d493~" = "u te acuerdas mucho de mí" }
+lectura = '''Cédul[a] n.º [...]. ¿[?U] te acuerdas mucho de mí? Rica, cielo, te adoro.'''
+lectura_en = '''Card no. [...]. Do you [?u] think of me a lot? Lovely one, darling, I adore you.'''
+nota_es = "Salió en el repaso con `cifn2()` (6 y 4 puntos) y `cifn()`; `cif()` no. El 6 es una inicial grande. «64d18» da «cedul», cédula sin la a: los anuncios para la Lista de Correos llevan el número de una cédula. Ese número va en claro y no lo copiamos, como no copiamos direcciones; se ve en el recorte. En «112456147d5s916h2d493» no se ve la raya del primer 1¦2: tal como está da «uuoeacuerdasmuchodemi», y con la raya, «uteacuerdasmuchodemi». La u del principio no la entendemos. Con la clave sin tocar salen también «rica» y «cielo, te adoro»."
+nota_en = "It turned up in the sweep with `cifn2()` (6 and 4 points) and `cifn()`; `cif()` did not flag it. The 6 is a large initial. “64d18” gives “cedul”, *cédula* (identity card) without the a: notices for the *Lista de Correos* (poste restante) carry the number of a *cédula*. That number is in clear and we do not copy it, just as we do not copy addresses; it can be seen in the clipping. In “112456147d5s916h2d493” the bar of the first 1¦2 cannot be seen: as printed it gives “uuoeacuerdasmuchodemi”, and with the bar, “uteacuerdasmuchodemi” (…do you think of me a lot). We do not understand the initial u. With the key untouched it also gives *rica* (lovely one) and *cielo, te adoro* (darling, I adore you)."
 
 [[anuncio]]
 n = 59
@@ -1072,6 +1148,25 @@ nota_es = "«9139262d4» da «muimocode»; en la imagen el cuarto signo parece u
 nota_en = "“9139262d4” gives “muimocode”; in the scan the fourth sign looks like a 9 or a 3, and an 8 (l) is needed for *muy loco de* (as mad … with). The 6 in “65731¦2 6” is needed as an a: *carita* (little face). “1¦2 73s1¦23 (1)” gives “tristin”, perhaps *tristín*, from *triste* (sad). We do not understand the 3 after *de*."
 
 [[anuncio]]
+n = 75
+fecha = "1909-12-28"
+periodico = "El Liberal"
+pagina = 4
+id = "e519a288-f29a-40b0-83b1-9af40a8a0ddd"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Me lo quemé y he tenido que afeitármelo»"
+asunto_en = "“I burnt it and had to shave it off”"
+texto = '''<<Hoy 1.ª 12 por>> 647492(1)35<<; / ayer>> 73z5 (1)d294 4?b8g21¦2~ / 4 <<me lo>> q1494 3 <<he tenido>> q14- / 6f431¦2~ 57 ?482~<<; no ha habido / más remedio, no te incomo- / des; será por poco tiempo.>> / 62(1) 8?6175~ 6375~ 935.'''
+erratas = { "4?b8g21¦2~" = "el bigot", "q146f431¦2~" = "que afeit", "482~" = "melo", "8?6175~" = "locura", "6375~" = "rica" }
+lectura = '''Hoy 1.ª 12 por ceremonia; ayer, rizándome el bigote, me lo quemé y he tenido que afeitármelo; no ha habido más remedio, no te incomodes; será por poco tiempo. Con locura, [?rica] mía.'''
+lectura_en = '''Today 1st 12 for a ceremony; yesterday, while curling my moustache, I burnt it and have had to shave it off; there was no other way, do not be cross; it will not be for long. Madly, my [?lovely] one.'''
+nota_es = "Salió en el repaso con `cifn2()` (8 puntos) y `cifn()`; `cif()` no. La H es una inicial grande de dos líneas. La página está muy rota: en esta impresión la e parece a veces una o («me», «incomodes»). Con la clave sin tocar salen «ceremonia», «rizándome», «quemé», «y», «ar» y «con». Cuatro grupos tienen un signo roto o cambiado y se dan como errata: «4?b8g21¦2» (el bigot[e]: el segundo signo está roto y el cuarto parece un 8 donde hace falta un 3), «q146f431¦2» (que afeit[ar]: un 6 por 5, la errata de siempre), «?482» (melo: el primer signo está roto y hace falta un 9) y «8?6175» (locura: el segundo signo está roto; «con locura» sale igual en el 58). «6375» da «cira»: leemos «rica», con dudas, con el 6 y el 7 cambiados de sitio; «rica mía» sale en el 71. El 3 de «(1)35» puede ser un 2."
+nota_en = "It turned up in the sweep with `cifn2()` (8 points) and `cifn()`; `cif()` did not flag it. The H is a large two-line initial. The page is badly worn: in this print the e sometimes looks like an o (*me*, *incomodes*). With the key untouched it gives *ceremonia*, *rizándome* (curling my…), *quemé* (I burnt), *y* (and), “ar” and *con*. Four groups have a broken or wrong sign and are given as misprints: “4?b8g21¦2” (*el bigot[e]*, the moustache: the second sign is broken and the fourth looks like an 8 where a 3 is needed), “q146f431¦2” (*que afeit[ar]*, to shave: a 6 for a 5, the usual misprint), “?482” (*melo*: the first sign is broken and a 9 is needed) and “8?6175” (*locura*: the second sign is broken; *con locura* appears the same way in 58). “6375” gives “cira”: we read *rica*, with doubts, with the 6 and the 7 swapped; *rica mía* appears in 71. The 3 in “(1)35” may be a 2."
+
+[[anuncio]]
 n = 63
 fecha = "1909-12-30"
 periodico = "El Liberal"
@@ -1090,6 +1185,25 @@ erratas = { "13p2(1)4ss4(1)58" = "si pones señal" }
 sin_leer = ["73tb375"]
 nota_es = "Fue el primero de la serie que encontramos, y el que sirvió para comprobar la clave: su copia estaba hecha antes de tenerla y no se usó para sacar ningún signo. Con la clave sin tocar sale «lo mismo que pusiste la», «o más que tú», «un momento al hombre que por ti da su vida» y «la niebla». «13p2» da «uipo»; leemos «si pones», con dudas. «do» va en claro y no lo entendemos. «al hombre» va sin h. En «9294(i)1¦ 2» la raya va separada de su 2. «73tb375» no lo entendemos: si la t fuera un 4, daría «riebira»."
 nota_en = "It was the first one of the series we found, and the one used to test the key: it was copied before we had the key and was not used to obtain any sign. With the key unchanged it gives *lo mismo que pusiste la* (the same as you put the), *o más que tú* (or more than you), *un momento al hombre que por ti da su vida* (for a moment the man who gives his life for you) and *la niebla* (the fog). “13p2” gives “uipo”; we read “si pones” (if you put), with doubts. “do” is in clear and we do not understand it. *Al hombre* is written without the h. In “9294(i)1¦ 2” the bar is set apart from its 2. We do not understand “73tb375”: if the t were a 4, it would give “riebira”."
+
+[[anuncio]]
+n = 76
+fecha = "1909-12-31"
+periodico = "El Liberal"
+pagina = 4
+id = "48349f0c-d056-4b06-903d-1bdadc136f0f"
+sistema = "hda"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Que el rorro sea más dichoso que su abuelastro»"
+asunto_en = "“May the baby be happier than his step-grandfather”"
+texto = '''¡¡5b1485!! <<si no tuviera la / pena propia de las cir- / cunstancias te diría muchas / cosas. No sabes lo que me ale- / gro y deseo que>> 4872772 <<sea / >>95sd36h2s2 <<que>> 824ss15b1485s- / 1¦2 72<<. Domingo>> p739475385s / <<9 por si L puede>> 37593s6~<<, es / decir S.>> S349p74 1¦2 13262 (1) / 1¦2 2d6485895~.'''
+erratas = { "37593s6~" = "ir a misa", "2d6485895~" = "oda el alma" }
+lectura = '''¡¡Abuela!! Si no tuviera la pena propia de las circunstancias, te diría muchas cosas. No sabes lo que me alegro, y deseo que el rorro sea más dichoso que lo es su abuelastro. Domingo, primera y las 9, por si L puede ir a misa, es decir, S. Siempre tuyo con toda el alma.'''
+lectura_en = '''Grandma!! Were it not for the grief the circumstances bring, I would tell you many things. You cannot imagine how glad I am, and I hope the baby will be happier than his step-grandfather is. Sunday, first and at 9, in case L can go to mass, that is, S. Ever yours with all my soul.'''
+nota_es = "Salió en el repaso con `cifn2()` (11 y 8 puntos) y `cifn()`; `cif()` no. El 5 y los ¡¡ son iniciales grandes. Con la clave sin tocar salen «abuela», «el rorro», «más dichoso», «lo es su abuelastro», «primera y las», «siempre» y «tuyo con». Dos grupos llevan el 6 por 5 de siempre y se dan como errata: «37593s6» (ir a misa) y «2d6485895» (oda el alma: toda el alma). La S de «S349p74» parece un 8, pero es la S mayúscula en claro: H. de A. escribe la s en claro. El 9 de «las 9» va en claro. «Rorro» es el niño de pecho. Ella es «abuela» y él, «abuelastro». No sabemos quiénes son L ni S, ni de qué circunstancias habla. Es el último de 1909 que hemos encontrado."
+nota_en = "It turned up in the sweep with `cifn2()` (11 and 8 points) and `cifn()`; `cif()` did not flag it. The 5 and the ¡¡ are large initials. With the key untouched it gives *abuela* (grandma), *el rorro* (the baby), *más dichoso* (happier), *lo es su abuelastro* (his step-grandfather is), *primera y las* (first and at), *siempre* (ever) and *tuyo con* (yours with). Two groups have the usual 6 for 5 and are given as misprints: “37593s6” (*ir a misa*, go to mass) and “2d6485895” (*oda el alma*: *toda el alma*, all my soul). The S of “S349p74” looks like an 8 but is the capital S in clear: H. de A. writes the s in clear. The 9 of “las 9” is in clear. *Rorro* is a babe in arms. She is “grandma” and he is “step-grandfather”. We do not know who L or S are, or which circumstances he means. It is the last one of 1909 we have found."
 
 [[anuncio]]
 n = 50

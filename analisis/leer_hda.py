@@ -24,7 +24,10 @@ Qué hace:
      y, para comparar, cuánto sube dar la vuelta en los otros anuncios de la serie, que se leen derechos;
   9. la misma medida en los cuatro anuncios de septiembre (67 a 70), encontrados después de formular la vuelta con
      el 65: son su texto apartado. Pasa si menos de 5 de 1000 claves al azar con la misma libertad llegan a la
-     clave y si dar la vuelta sube más de 11 puntos; se refuta si llegan 50 o más, o si sube 11 o menos.
+     clave y si dar la vuelta sube más de 11 puntos; se refuta si llegan 50 o más, o si sube 11 o menos;
+ 10. los seis que salieron al repasar noviembre y diciembre con un detector nuevo (71 a 76, del 10-11 al 31-12),
+     leídos con la clave sin tocar: se miden derechos, con la clave y con 1000 claves al azar. Escrito antes de
+     medir: pasa si menos de 5 de 1000 claves al azar llegan a la clave; se refuta si llegan 50 o más.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -37,6 +40,7 @@ AJUSTE, PRUEBA = (59, 60, 61, 62), (63, 58)
 DESPUES = (64, 66)                               # aparecieron después de publicar; se miran aparte
 VUELTA = 65                                      # palabras derechas o al revés
 SEPT = (67, 68, 69, 70)                          # texto apartado para la vuelta (septiembre de 1909)
+REPASO = (71, 72, 73, 74, 75, 76)                # repaso de noviembre y diciembre con cifn2(); clave sin tocar
 SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
@@ -207,7 +211,22 @@ def main():
                  "se refuta" if llegan >= 50 or m9 - d9 <= 0.11 else "no se puede decir")
     print(f"   La vuelta, en texto apartado: {veredicto}.")
 
-    ok = iguales == 0 and buena > azar[len(azar) // 2]
+    rep = [t for n in REPASO for t in trozos(datos[n]["texto"])]
+    m10 = nota(rep, lexico)
+    rng5 = random.Random(SEED + 4)
+    otras10 = sorted(nota(rep, lexico, dict(zip(SIGNOS, rng5.sample(LETRAS, len(SIGNOS))))) for _ in range(1000))
+    llegan10 = sum(x >= m10 for x in otras10)
+    print(f"10. Repaso de noviembre y diciembre, {', '.join(str(n) for n in REPASO)} "
+          f"({sum(len(leer(t)) for t in rep)} letras en clave): con la clave, {m10:.0%} en palabras")
+    for n in REPASO:
+        cif = trozos(datos[n]["texto"])
+        print(f"   {n} ({datos[n]['fecha']}): {nota(cif, lexico):.0%}  " + " | ".join(leer(t) for t in cif))
+    print(f"   1000 claves al azar: media {sum(otras10) / len(otras10):.0%}, la mejor {otras10[-1]:.0%}; "
+          f"con {m10:.0%} o más: {llegan10}.")
+    v10 = "pasa" if llegan10 < 5 else "se refuta" if llegan10 >= 50 else "no se puede decir"
+    print(f"   La clave, en los seis del repaso: {v10}.")
+
+    ok = iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

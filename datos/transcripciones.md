@@ -867,6 +867,40 @@ Leído como errata o con otra grafía: `s6837615(1)d2` → «salir cuando»; `23
 
 Salió en el barrido de octubre, con la clave ya escrita, y se lee con ella sin tocarla. Los grupos en clave dan «salir cuando», «estoi desesperado», «reñiría asta con los míos» y «y mi cariño». Tres veces hay un 6 donde hace falta una a, la errata que ya conocemos del 60 y del 62: «s6837» (salir), «…p476d2» (desesperado) y «…6s1¦2» (asta). El primer signo de «3936573» no se ve bien. S y L van en claro: S ya era un sitio en la serie de «H. de S.», y L sale también en el 64. «Hacer la forzosa» es obligar a alguien a algo. No sabemos quién es «ella».
 
+## 71. 1909-11-10, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=76d076c6-0f7e-4101-9d59-86321aae8e10&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+6573d5dd4935895 1¦2 45d2726-
+2 (1)d483732; d4j5s 1¦2485p3-
+481 (1) S ¡¡7365935r(?)!! Por si
+teatro hoy también 3 1¦2 2.ª
+```
+
+**Lectura.** Caridad de mi alma, te adoro con delirio; dejaste [?la piel un] S. ¡¡Rica mía!! Por si teatro hoy también, 3 ½, 2.ª
+
+Leído como errata o con otra grafía: `7365935r` → «rica mía».
+
+Salió en el repaso de noviembre y diciembre con `cifn2()` (9 puntos); `cif()` y `cifn()` no lo marcaron. El 6 es una inicial grande de dos líneas. Con la clave sin tocar sale «caridad de mi alma», «te adoro con delirio», «dejaste» y «rica mía». «1¦2485p3481 (1)» da «telapielun»: leemos «te la piel un», con dudas, y no entendemos la frase; el 481 puede ser 4S1. «7365935r» da «ricamiar»: la r final sobra y se da como errata. En esta impresión el 3 y el 5 se parecen. Caridad puede ser un nombre de mujer: no intentamos saber de quién.
+
+## 72. 1909-11-22, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=210f1e0f-fa2f-4846-bd38-23b377f6432b&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Como no plagran, c leo 12 1¦2.
+Si hoy no teatro desearía
+c M tarde, quiero entregarte
+1 (1) 6657(?) 1¦2 5. Siempre.
+```
+
+**Lectura.** Como no [?plagran], c leo 12 ½. Si hoy no teatro, desearía c M tarde; quiero entregarte una carta. Siempre.
+
+Leído como errata o con otra grafía: `6657` → «acar».
+
+Salió en el repaso con `cifn2()` (7 puntos) y `cifn()`; `cif()` no. La C es una inicial grande. Casi todo va en claro. Solo va en clave «1 (1) 6657 1¦2 5», que da «unccarta»: con un 6 por 5, la errata de siempre, «una carta». «Plagran» va en claro y sale también en el 67 y el 69. No sabemos qué es la «c» suelta ni M.
+
 ## 58. 1909-11-26, *El Liberal*, p. 6
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=2b812c5a-8464-4960-a23e-4293016a1e24&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
@@ -887,6 +921,23 @@ gran. 62(1)826175.
 
 El primero que hemos encontrado de la serie de H. de A. Lo leímos con la clave ya cerrada y escrita (con los anuncios 59 a 62) y sale sin cambiar nada. «Dichos» son, probablemente, las promesas de boda ante el cura; el 61 habla de la boda de una sobrina. H puede ir «con capa» o «con gabán», y el 62 nombra a «el tío del gabán». Las dos cosas son deducciones. «Chaplagran» va en claro y no sabemos qué es.
 
+## 73. 1909-12-05, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=7d1b2fd2-6389-45dc-b01a-247a40d078c5&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Quisiera no dejaras teatro
+lunes; 1¦2 4 (1) g2916g2sd4-
+s42sd4(?) v47 1¦2 4, 59b74d46573-
+1¦2 5. Siempre delirio.
+```
+
+**Lectura.** Quisiera no dejaras teatro lunes; tengo muchos deseos de verte, [h]ambre de carita. Siempre delirio.
+
+Leído como errata o con otra grafía: `g2916g2sd4s42sd4` → «go muchos deseos de».
+
+Salió en el repaso con `cifn2()` (9 puntos) y `cifn()`; `cif()` no. La Q es una inicial grande. Con la clave sin tocar sale «ten…», «verte» y «ambre de carita» (hambre, sin h, como «ambriento» en el 69). «g2916g2sd4s42sd4» da «gomucgosdeseosde»: lleva una g donde va una h y se da como errata («go muchos deseos de»). La primera s de la tercera línea está rota y podría ser un 6. «Carita» y «delirio» salen en otros de la serie.
+
 ## 44. 1909-12-09, *Nuevo Mundo*, p. 38
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a3757012-5726-4773-9b40-b3414a1096f3&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
@@ -900,6 +951,22 @@ En el abatimiento que tengo por razón que sabes, al encontrarme pollihuquip cua
 Leído como errata o con otra grafía: `pollihuquip` → «señalitas».
 
 «pollihuquip» lleva una u de más: la clave da «señalitias».
+
+## 74. 1909-12-14, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=447b3252-de0c-4e3f-93ad-80c469bc0325&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+64d18 n.º [...]; ¿112456147-
+d5s916h2d493(?)? 7365, 6348
+21¦245d272.
+```
+
+**Lectura.** Cédul[a] n.º [...]. ¿[?U] te acuerdas mucho de mí? Rica, cielo, te adoro.
+
+Leído como errata o con otra grafía: `112456147d5s916h2d493` → «u te acuerdas mucho de mí».
+
+Salió en el repaso con `cifn2()` (6 y 4 puntos) y `cifn()`; `cif()` no. El 6 es una inicial grande. «64d18» da «cedul», cédula sin la a: los anuncios para la Lista de Correos llevan el número de una cédula. Ese número va en claro y no lo copiamos, como no copiamos direcciones; se ve en el recorte. En «112456147d5s916h2d493» no se ve la raya del primer 1¦2: tal como está da «uuoeacuerdasmuchodemi», y con la raya, «uteacuerdasmuchodemi». La u del principio no la entendemos. Con la clave sin tocar salen también «rica» y «cielo, te adoro».
 
 ## 59. 1909-12-15, *El Liberal*, p. 4
 
@@ -981,6 +1048,26 @@ Leído como errata o con otra grafía: `9139262d4` → «muy loco de»; `6` → 
 
 «9139262d4» da «muimocode»; en la imagen el cuarto signo parece un 9 o un 3, y hace falta un 8 (l) para «muy loco de». El 6 de «65731¦2 6» hace falta como a: «carita». «1¦2 73s1¦23 (1)» da «tristin», quizá «tristín», de «triste». El 3 que sigue a «de» no lo entendemos.
 
+## 75. 1909-12-28, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e519a288-f29a-40b0-83b1-9af40a8a0ddd&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Hoy 1.ª 12 por 647492(1)35;
+ayer 73z5 (1)d294 4?b8g21¦2(?)
+4 me lo q1494 3 he tenido q14-
+6f431¦2(?) 57 ?482(?); no ha habido
+más remedio, no te incomo-
+des; será por poco tiempo.
+62(1) 8?6175(?) 6375(?) 935.
+```
+
+**Lectura.** Hoy 1.ª 12 por ceremonia; ayer, rizándome el bigote, me lo quemé y he tenido que afeitármelo; no ha habido más remedio, no te incomodes; será por poco tiempo. Con locura, [?rica] mía.
+
+Leído como errata o con otra grafía: `4?b8g21¦2` → «el bigot»; `q146f431¦2` → «que afeit»; `482` → «melo»; `8?6175` → «locura»; `6375` → «rica».
+
+Salió en el repaso con `cifn2()` (8 puntos) y `cifn()`; `cif()` no. La H es una inicial grande de dos líneas. La página está muy rota: en esta impresión la e parece a veces una o («me», «incomodes»). Con la clave sin tocar salen «ceremonia», «rizándome», «quemé», «y», «ar» y «con». Cuatro grupos tienen un signo roto o cambiado y se dan como errata: «4?b8g21¦2» (el bigot[e]: el segundo signo está roto y el cuarto parece un 8 donde hace falta un 3), «q146f431¦2» (que afeit[ar]: un 6 por 5, la errata de siempre), «?482» (melo: el primer signo está roto y hace falta un 9) y «8?6175» (locura: el segundo signo está roto; «con locura» sale igual en el 58). «6375» da «cira»: leemos «rica», con dudas, con el 6 y el 7 cambiados de sitio; «rica mía» sale en el 71. El 3 de «(1)35» puede ser un 2.
+
 ## 63. 1909-12-30, *El Liberal*, p. 4
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14199e58-3eab-4596-8416-9517ebfd6787&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
@@ -1002,6 +1089,29 @@ nosotros.
 Leído como errata o con otra grafía: `13p2(1)4ss4(1)58` → «si pones señal».
 
 Fue el primero de la serie que encontramos, y el que sirvió para comprobar la clave: su copia estaba hecha antes de tenerla y no se usó para sacar ningún signo. Con la clave sin tocar sale «lo mismo que pusiste la», «o más que tú», «un momento al hombre que por ti da su vida» y «la niebla». «13p2» da «uipo»; leemos «si pones», con dudas. «do» va en claro y no lo entendemos. «al hombre» va sin h. En «9294(i)1¦ 2» la raya va separada de su 2. «73tb375» no lo entendemos: si la t fuera un 4, daría «riebira».
+
+## 76. 1909-12-31, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=48349f0c-d056-4b06-903d-1bdadc136f0f&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
+
+```text
+¡¡5b1485!! si no tuviera la
+pena propia de las cir-
+cunstancias te diría muchas
+cosas. No sabes lo que me ale-
+gro y deseo que 4872772 sea
+95sd36h2s2 que 824ss15b1485s-
+1¦2 72. Domingo p739475385s
+9 por si L puede 37593s6(?), es
+decir S. S349p74 1¦2 13262 (1)
+1¦2 2d6485895(?).
+```
+
+**Lectura.** ¡¡Abuela!! Si no tuviera la pena propia de las circunstancias, te diría muchas cosas. No sabes lo que me alegro, y deseo que el rorro sea más dichoso que lo es su abuelastro. Domingo, primera y las 9, por si L puede ir a misa, es decir, S. Siempre tuyo con toda el alma.
+
+Leído como errata o con otra grafía: `37593s6` → «ir a misa»; `2d6485895` → «oda el alma».
+
+Salió en el repaso con `cifn2()` (11 y 8 puntos) y `cifn()`; `cif()` no. El 5 y los ¡¡ son iniciales grandes. Con la clave sin tocar salen «abuela», «el rorro», «más dichoso», «lo es su abuelastro», «primera y las», «siempre» y «tuyo con». Dos grupos llevan el 6 por 5 de siempre y se dan como errata: «37593s6» (ir a misa) y «2d6485895» (oda el alma: toda el alma). La S de «S349p74» parece un 8, pero es la S mayúscula en claro: H. de A. escribe la s en claro. El 9 de «las 9» va en claro. «Rorro» es el niño de pecho. Ella es «abuela» y él, «abuelastro». No sabemos quiénes son L ni S, ni de qué circunstancias habla. Es el último de 1909 que hemos encontrado.
 
 ## 50. 1910-01-13, *Nuevo Mundo*, p. 38
 
