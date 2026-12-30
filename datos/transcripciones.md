@@ -34,6 +34,20 @@ zxqvz xzoñz en. C.
 
 Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra da «litomio». Cyphersolver propuso leerla «Lito mío», un apelativo cariñoso, porque C. escribe juntas otras palabras, como «mivida» y «demi» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). La ponemos como dudosa, y no cuenta en la prueba de la clave: la idea llegó después y es suya. En la página la coma va después de «no». Lo demás va en claro.
 
+## 57. 1907-08-29, *Nuevo Mundo*, p. 27
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&page=27) · Clave: alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…) · Firma: C.
+
+```text
+Nqen ñlñunfl dejo pensar unfq. Satisfacción
+jlxzgqn verte, grandísima jlhguh veumz zyglo-
+efz vufe xzhqml. Queriéndote C.
+```
+
+**Lectura.** Ni un momento dejo [de] pensar en ti. Satisfacción poca sin verte; grandísima por ser dueña absoluta de tu cariño. Queriéndote, C.
+
+La tercera carta de C. que hemos encontrado. Salió en una búsqueda del 30 de diciembre de 2026, con la clave ya cerrada con las cartas de junio y julio, y se lee sin cambiar nada: las nueve palabras en clave salen letra a letra. Como en las otras, C. escribe juntas algunas palabras («niun», «enti», «pocasin», «porser», «detu»). Falta un «de» después de «dejo»: así está impreso. «Dueña» confirma que escribe una mujer. No va debajo de una carta de Radamés.
+
 ## 49. 1907-10-24, *Nuevo Mundo*, p. 31
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=14b67c42-f4b8-46c0-bb50-def32a385b91&page=31) · Clave: vocales 5=a 6=e 7=i 8=o 9=u; 1, 2, 3 y 4 de relleno, sin valor · Firma: Zaragoza

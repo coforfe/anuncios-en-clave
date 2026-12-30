@@ -4,7 +4,7 @@
 
 “Write to me what is happening to you; I adore you madly.” On 4 October 1908 that sentence was printed in the Madrid daily *El Liberal*, for everyone to see. But it was printed like this: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **56 notices in cipher** we have found in the Spanish press before the Civil War: 54 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **57 notices in cipher** we have found in the Spanish press before the Civil War: 55 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Go to:** [How they are written](#clave) · [All the notices](#todos) · [By type of message](#amor) · [One by one, by date](#uno) · [After 1913](#despues) · [The newspapers and their politics](#periodicos) · [Reliability and limits](#limites) · [During the war →](guerra.md)
 
@@ -14,7 +14,7 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at 55 of the 56 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at 56 of the 57 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
@@ -29,7 +29,7 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Only in some words; the rest is in clear. | `c1r3ñ4` → cariño | 27 and 28 |
 | **Numbers 12345 and 7890** | As above, plus 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
 | **Vowels and consonants shifted** | Each vowel is written with the one two places further on (a → i, e → o, i → u, o → a, u → e). Each consonant, with the one three places earlier in b c d f g h j k l ll m n ñ p q r s t v x y z, where “ll” is one letter. Only in some words. | `zui` → día | 33 to 48 and 50 to 56 |
-| **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29 and 30 |
+| **Reversed alphabet** | a = z, b = y, c = x…, in a 25-letter alphabet without k or w. Almost the whole notice. | `zoñz` → alma | 29, 30 and 57 |
 | **Numbers 56789, padded** | 5 = a, 6 = e, 7 = i, 8 = o, 9 = u. The numbers 1, 2, 3 and 4 stand for nothing: they are slipped between the letters to throw the reader off. Only in some words. | `42v6r1t6` → verte | 49 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
@@ -52,12 +52,13 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 56 are those in *Nuevo Mundo*, which came later.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, and 29 to 57 are those in *Nuevo Mundo*, which came later.
 
 | No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
 | 29 | 6&nbsp;Jun&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Joy at hearing from him, all in cipher](#a29) | 15 | All |
 | 30 | 4&nbsp;Jul&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Asking him not to get angry again](#a30) | 17 | Almost&nbsp;all |
+| 57 | 29&nbsp;Aug&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [“Sole mistress of your love”](#a57) | 16 | All |
 | 49 | 24&nbsp;Oct&nbsp;1907 | *Nuevo&nbsp;Mundo* | Zaragoza | [“Your portrait, ideal”](#a49) | 70 | All |
 | 31 | 9&nbsp;Jan&nbsp;1908 | *Nuevo&nbsp;Mundo* | C. | [Unread: it ends “conseguiremos. Siempre” (we shall manage it. Always)](#a31) | 15 | Unread |
 | 1 | 10&nbsp;Jan&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Takes leave of someone who seems indifferent](#a1) | 41 | All |
@@ -119,11 +120,11 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: 54.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
+**Love letters: 55.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Four stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
-- **C., in *Nuevo Mundo*, 1907** ([29](#a29) and [30](#a30)). Notices almost wholly in cipher, signed “C.” and written in the feminine. Both sit just below a letter from Radamés. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later.
+- **C., in *Nuevo Mundo*, 1907** ([29](#a29), [30](#a30) and [57](#a57)). Notices almost wholly in cipher, signed “C.” and written in the feminine. The June and July ones sit just below a letter from Radamés; the August one does not. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later. There are at least three notices in the same key in *ABC*, August and September 1907; the BNE search engine gives snippets that read (*volver*, *ilusión*, *verte*, *te quiero con verdadero…*), but those pages can only be seen at the BNE and **we have not seen them**.
 - **Radamés, in *Nuevo Mundo*, 1908-1911** ([33](#a33) to [48](#a48) and [50](#a50) to [56](#a56)). 23 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909, and at least ten more from 1910 and 1911; the last ones speak of a “season” and a theatre box. Here are only the 23 that have words in cipher and that we have seen on the page.
 - **The other five stand alone:** [1](#a1), [2](#a2), [25](#a25), [26](#a26) and [49](#a49). Number 49 is a letter signed “Zaragoza” in *Nuevo Mundo*, 1907, in a key found in no other notice.
 
@@ -205,6 +206,35 @@ zxqvz xzoñz en. C.
 It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · [↑ All the notices](#todos)
+
+---
+
+<a id="a57"></a>
+
+### 57 · 29 August 1907 · “Sole mistress of your love”
+
+**Nuevo Mundo**, Madrid, p. 27 (illustrated news weekly, no known political line)  
+*Signed: C. · Love message · Key: reversed alphabet · 16 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&amp;page=27"><img src="docs/img/57_1907-08-29.png" alt="Clipping of the notice in Nuevo Mundo, 29 August 1907"></a><br><sub>Photo: Biblioteca Nacional de España, Nuevo Mundo, 29 August 1907, p. 27, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Nqen ñlñunfl dejo pensar unfq. Satisfacción
+jlxzgqn verte, grandísima jlhguh veumz zyglo-
+efz vufe xzhqml. Queriéndote C.
+```
+
+**What it says**
+
+> Ni un momento dejo [de] pensar en ti. Satisfacción poca sin verte; grandísima por ser dueña absoluta de tu cariño. Queriéndote, C.
+>
+> *Not for a moment do I stop thinking of you. Little joy without seeing you; the greatest joy in being the sole mistress of your love. Loving you, C.*
+
+The third letter from C. that we have found. It turned up in a search on 30 December 2026, with the key already fixed on the June and July letters, and it reads with no change: all nine words in cipher come out letter for letter. As in the others, C. runs some words together (“niun”, “enti”, “pocasin”, “porser”, “detu”). A *de* is missing after *dejo*: that is how it is printed. *Dueña* (mistress) confirms that a woman is writing. It does not sit below a letter from Radamés.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&page=27) · [↑ All the notices](#todos)
 
 ---
 
@@ -1966,7 +1996,7 @@ Seven notices one after another. He puts into numbers only the sentence that hur
 
 **What can be seen.** People went on sending each other messages through the newspaper, but in clear. In *El Liberal* from 1914 to 1918 they are mixed in with the other notices. Later they have a section of their own, “Correspondencia” (correspondence): the first we have seen is of 23 May 1920, and it is still there on 18 July 1936. In the 1930s they seem fewer and shorter. That is an impression from a few days, not a count.
 
-**Other magazines (30 December 2026).** Personal messages also went on in *Mundo Gráfico* (from 1912 to 1928 at least) and in *La Tribuna* (from 1916 to 1921). We ran a program over the machine-read text of 8 pages with personal messages from 1914 to 1922 (*Mundo Gráfico*, *La Tribuna*, *La Nación* and *Nuevo Mundo*): no word in cipher came up, only the machine's errors. And we made 6 more searches with common words written in the number keys (for example `m5ñ5n5`, *mañana*): they gave letter [49](#a49), from 1907, and nothing after 1913.
+**Other magazines (30 December 2026).** Personal messages also went on in *Mundo Gráfico* (from 1912 to 1928 at least) and in *La Tribuna* (from 1916 to 1921). We ran a program over the machine-read text of 8 pages with personal messages from 1914 to 1922 (*Mundo Gráfico*, *La Tribuna*, *La Nación* and *Nuevo Mundo*): no word in cipher came up, only the machine's errors. And we made 6 more searches with common words written in the number keys (for example `m5ñ5n5`, *mañana*): they gave letter [49](#a49), from 1907, and nothing after 1913. Then we ran the program, with a list of Spanish words and our keys, over the 82 pages with personal messages from 1914 to 1935 that the search engine gives: none has a text in cipher that the program can see. It does not see new keys, nor pages that the machine reads very badly, so this does not prove there are none.
 
 **What cannot be said.** We have seen nothing that proves messages of conspiracy, but we cannot rule them out either. An ordinary sentence, agreed beforehand, looks just like any other notice. There may be notices in cipher on the days we have not looked at, or of a kind we failed to see.
 
@@ -1982,7 +2012,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
-| *Nuevo Mundo* | 28 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
+| *Nuevo Mundo* | 29 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
 | *El Liberal* | 25 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
@@ -2003,11 +2033,11 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 55 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 3,439 printed words, 16 are unread and 29 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
-- **The keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
+- **Checked.** The 56 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 3,455 printed words, 16 are unread and 29 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **The keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. A third letter from C. ([57](#a57)), found later, reads in full with the same key: its nine words in cipher, letter for letter. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
 - **Radamés in 1910 and 1911, with the key untouched.** These seven letters turned up later and were not used to find the key. Of their 18 words in cipher, 12 come out clean, such as *rayitas*, *fecha*, *cinco*, *llegaré* or *Aragón*. Four more come out one letter off, which we explain in each entry. Two remain doubtful: *Vejer*, which looks like a name, and “mimín”.
 - **Zaragoza's key (49) is the least tested.** It is a single, short letter. We found the key from its first eight words in cipher and then read the next twelve without changing it. But we had seen those twelve while copying: they were not set aside beforehand. A [program](analisis/leer_zaragoza.py) repeats this. On the twelve, the key gives 8 words that are in *Don Quixote*; the best of the other 119 ways of sharing out the vowels gives 7. The keys 54321 and 12345 give none of the 20. The margin is small because short words, such as *el*, *ella* or *ven*, also come out with other keys.
-- **All or almost.** 37 notices are read in full. The others have some gap or one of the 15 doubtful words, marked with [?].
+- **All or almost.** 38 notices are read in full. The others have some gap or one of the 15 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.

@@ -4,7 +4,7 @@
 
 «Escríbeme lo que te sucede; te adoro con locura.» El 4 de octubre de 1908 esa frase salió impresa en *El Liberal* de Madrid, a la vista de todo el mundo. Pero salió así: `Arucol noc oroda t4. Edecus t4 q14 ol 4scr3b4m4`.
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **56 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 54 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **57 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 55 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Ir a:** [Cómo están escritos](#clave) · [Todos los anuncios](#todos) · [Por tipo de mensaje](#amor) · [Uno a uno, por fecha](#uno) · [Después de 1913](#despues) · [Los periódicos y su línea política](#periodicos) · [Fiabilidad y límites](#limites) · [Durante la guerra →](guerra.es.md)
 
@@ -14,7 +14,7 @@ Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les que
 2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa, sin ningún mensaje cifrado por ahora. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
-> **Qué fiabilidad tienen.** Hemos mirado 55 de los 56 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
+> **Qué fiabilidad tienen.** Hemos mirado 56 de los 57 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
 <a id="clave"></a>
 
@@ -29,7 +29,7 @@ Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que
 | **Números 12345** | 1 = a, 2 = e, 3 = i, 4 = o, 5 = u. Solo en algunas palabras; el resto va en claro. | `c1r3ñ4` → cariño | 27 y 28 |
 | **Números 12345 y 7890** | Como la anterior, y además 7 = r, 8 = s, 9 = t, 0 = n. | `0202` → nene | 25 |
 | **Vocales y consonantes corridas** | Cada vocal se escribe con la que va dos puestos después (a → i, e → o, i → u, o → a, u → e). Cada consonante, con la que va tres puestos antes en b c d f g h j k l ll m n ñ p q r s t v x y z, donde la «ll» es una letra. Solo en algunas palabras. | `zui` → día | 33 a 48 y 50 a 56 |
-| **Alfabeto invertido** | a = z, b = y, c = x…, en un alfabeto de 25 letras sin k ni w. Casi todo el anuncio. | `zoñz` → alma | 29 y 30 |
+| **Alfabeto invertido** | a = z, b = y, c = x…, en un alfabeto de 25 letras sin k ni w. Casi todo el anuncio. | `zoñz` → alma | 29, 30 y 57 |
 | **Números 56789, con relleno** | 5 = a, 6 = e, 7 = i, 8 = o, 9 = u. Los números 1, 2, 3 y 4 no valen nada: se meten entre las letras para despistar. Solo en algunas palabras. | `42v6r1t6` → verte | 49 |
 | **Sin descubrir** | Grupos de letras que no salen con ninguna de estas claves ni con otras sencillas que probamos. | — | 31 y 32 |
 
@@ -52,12 +52,13 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 ## Todos los anuncios
 
-Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos, y del 29 al 56, los de *Nuevo Mundo*, que vinieron después.
+Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos, y del 29 al 57, los de *Nuevo Mundo*, que vinieron después.
 
 | N.º | Fecha | Periódico | Firma | De qué trata | Palabras | Qué se lee |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
 | 29 | 6&nbsp;jun&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Alegría al saber de él, todo en clave](#a29) | 15 | Entero |
 | 30 | 4&nbsp;jul&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [Que no vuelva a enfadarse](#a30) | 17 | Casi&nbsp;entero |
+| 57 | 29&nbsp;ago&nbsp;1907 | *Nuevo&nbsp;Mundo* | C. | [«Dueña absoluta de tu cariño»](#a57) | 16 | Entero |
 | 49 | 24&nbsp;oct&nbsp;1907 | *Nuevo&nbsp;Mundo* | Zaragoza | [«Tu retrato, ideal»](#a49) | 70 | Entero |
 | 31 | 9&nbsp;ene&nbsp;1908 | *Nuevo&nbsp;Mundo* | C. | [Sin leer: acaba «conseguiremos. Siempre»](#a31) | 15 | Sin&nbsp;leer |
 | 1 | 10&nbsp;ene&nbsp;1908 | *El&nbsp;Liberal* | F.&nbsp;F. | [Se despide de alguien que le parece indiferente](#a1) | 41 | Entero |
@@ -119,11 +120,11 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Por tipo de mensaje
 
-**Cartas de amor: 54.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cuatro historias que se siguen de un anuncio a otro:
+**Cartas de amor: 55.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cuatro historias que se siguen de un anuncio a otro:
 
 - **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo 7 de los 22 van firmados, y los 7, por «H. de S.».
 - **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
-- **C., en *Nuevo Mundo*, 1907** ([29](#a29) y [30](#a30)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los dos van justo debajo de una carta de Radamés. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después.
+- **C., en *Nuevo Mundo*, 1907** ([29](#a29), [30](#a30) y [57](#a57)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los de junio y julio van justo debajo de una carta de Radamés; el de agosto, no. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después. Con la misma clave hay al menos tres anuncios en *ABC* de agosto y septiembre de 1907; el buscador de la BNE da trozos que se leen («volver», «ilusión», «verte», «te quiero con verdadero…»), pero esas páginas solo se ven en la BNE y **no las hemos visto**.
 - **Radamés, en *Nuevo Mundo*, 1908-1911** ([33](#a33) a [48](#a48) y [50](#a50) a [56](#a56)). Son 23 cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909, y al menos otras diez de 1910 y 1911; las últimas hablan de una «temporada» y de un palco. Aquí van solo las 23 que tienen clave y hemos visto en la página.
 - **Los otros cinco van sueltos:** [1](#a1), [2](#a2), [25](#a25), [26](#a26) y [49](#a49). El 49 es una carta firmada «Zaragoza» en *Nuevo Mundo*, 1907, con una clave que no sale en ningún otro.
 
@@ -201,6 +202,33 @@ zxqvz xzoñz en. C.
 Va debajo de una carta de Radamés. Es el trozo que apartamos para probar la clave de C. antes de mirarlo: con la clave ya cerrada salen «vuelvas», «enfadarte», «renacida» y «calma». La primera palabra da «litomio». Cyphersolver propuso leerla «Lito mío», un apelativo cariñoso, porque C. escribe juntas otras palabras, como «mivida» y «demi» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). La ponemos como dudosa, y no cuenta en la prueba de la clave: la idea llegó después y es suya. En la página la coma va después de «no». Lo demás va en claro.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a0577ef-c016-4fd2-922a-8b897734ec16&page=27) · [↑ Todos los anuncios](#todos)
+
+---
+
+<a id="a57"></a>
+
+### 57 · 29 de agosto de 1907 · «Dueña absoluta de tu cariño»
+
+**Nuevo Mundo**, Madrid, p. 27 (revista gráfica de actualidad, sin línea política conocida)  
+*Firma: C. · Mensaje de amor · Clave: alfabeto invertido · 16 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&amp;page=27"><img src="docs/img/57_1907-08-29.png" alt="Recorte del anuncio en Nuevo Mundo, 29 de agosto de 1907"></a><br><sub>Foto: Biblioteca Nacional de España, Nuevo Mundo, 29 de agosto de 1907, p. 27, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+Nqen ñlñunfl dejo pensar unfq. Satisfacción
+jlxzgqn verte, grandísima jlhguh veumz zyglo-
+efz vufe xzhqml. Queriéndote C.
+```
+
+**Qué dice**
+
+> Ni un momento dejo [de] pensar en ti. Satisfacción poca sin verte; grandísima por ser dueña absoluta de tu cariño. Queriéndote, C.
+
+La tercera carta de C. que hemos encontrado. Salió en una búsqueda del 30 de diciembre de 2026, con la clave ya cerrada con las cartas de junio y julio, y se lee sin cambiar nada: las nueve palabras en clave salen letra a letra. Como en las otras, C. escribe juntas algunas palabras («niun», «enti», «pocasin», «porser», «detu»). Falta un «de» después de «dejo»: así está impreso. «Dueña» confirma que escribe una mujer. No va debajo de una carta de Radamés.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=4693374a-e893-4f4c-b878-62f2311e217b&page=27) · [↑ Todos los anuncios](#todos)
 
 ---
 
@@ -1776,7 +1804,7 @@ Siete anuncios seguidos. Solo pone en números la frase que más le duele: que e
 
 **Qué se ve.** La gente seguía mandándose mensajes por el periódico, pero en claro. En *El Liberal* de 1914 a 1918 van mezclados con los demás anuncios. Más tarde tienen un apartado propio, «Correspondencia»: el primero que hemos visto es del 23 de mayo de 1920, y sigue ahí el 18 de julio de 1936. En los años treinta parecen menos y más cortos. Es una impresión de pocos días, no un recuento.
 
-**Otras revistas (30 de diciembre de 2026).** Los mensajes personales siguieron también en *Mundo Gráfico* (de 1912 a 1928 por lo menos) y en *La Tribuna* (de 1916 a 1921). Hemos pasado un programa por el texto automático de 8 páginas con mensajes personales de 1914 a 1922 (*Mundo Gráfico*, *La Tribuna*, *La Nación* y *Nuevo Mundo*): no salió ninguna palabra en clave, solo errores de la máquina. Y hemos hecho 6 búsquedas más con palabras corrientes escritas con las claves de números (por ejemplo `m5ñ5n5`, mañana): dieron la carta [49](#a49), de 1907, y nada después de 1913.
+**Otras revistas (30 de diciembre de 2026).** Los mensajes personales siguieron también en *Mundo Gráfico* (de 1912 a 1928 por lo menos) y en *La Tribuna* (de 1916 a 1921). Hemos pasado un programa por el texto automático de 8 páginas con mensajes personales de 1914 a 1922 (*Mundo Gráfico*, *La Tribuna*, *La Nación* y *Nuevo Mundo*): no salió ninguna palabra en clave, solo errores de la máquina. Y hemos hecho 6 búsquedas más con palabras corrientes escritas con las claves de números (por ejemplo `m5ñ5n5`, mañana): dieron la carta [49](#a49), de 1907, y nada después de 1913. Después pasamos el programa, con una lista de palabras castellanas y nuestras claves, por las 82 páginas con mensajes personales de 1914 a 1935 que da el buscador: ninguna tiene un texto en clave que el programa pueda ver. No ve claves nuevas ni páginas donde la máquina lee muy mal, así que no prueba que no haya ninguno.
 
 **Qué no se puede decir.** No hemos visto nada que pruebe mensajes de conspiración, pero tampoco podemos descartarlos. Una frase normal, pactada de antemano, no se distingue de un anuncio corriente. Puede haber claves en los días que no hemos mirado, o de un tipo que no supimos ver.
 
@@ -1792,7 +1820,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 |:---:|:---:|:---:|:---|:---:|
 | *La Correspondencia de España* | Noticia de 1896 | 1859‑1925 | Informativa, monárquica, sin partido | Centro |
 | *El Nacional* | Noticia de 1896 | 1894‑1934 | No hemos encontrado fuente | Sin datos |
-| *Nuevo Mundo* | 28 | 1895‑1933 | Revista gráfica de actualidad y entretenimiento; la ficha no le da línea política | Sin datos |
+| *Nuevo Mundo* | 29 | 1895‑1933 | Revista gráfica de actualidad y entretenimiento; la ficha no le da línea política | Sin datos |
 | *El Liberal* | 25 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
 | *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
@@ -1813,11 +1841,11 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los 55 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 3.439 palabras impresas, 16 están sin leer y 29 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
-- **Las claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Cuatro cartas más, que solo miramos en la imagen después, dieron con la misma clave «iré», «anónimo» y «central». Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma». La quinta da «litomio»; después, Cyphersolver propuso leerla «Lito mío» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)) y la damos como dudosa. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
+- **Comprobado.** Los 56 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 3.455 palabras impresas, 16 están sin leer y 29 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Las claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Cuatro cartas más, que solo miramos en la imagen después, dieron con la misma clave «iré», «anónimo» y «central». Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma». La quinta da «litomio»; después, Cyphersolver propuso leerla «Lito mío» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)) y la damos como dudosa. Una tercera carta de C. ([57](#a57)), encontrada después, sale entera con la misma clave: sus nueve palabras en clave, letra a letra. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
 - **Radamés en 1910 y 1911, sin tocar la clave.** Estas siete cartas aparecieron después y no se usaron para sacar la clave. De sus 18 palabras en clave, 12 salen limpias, como «rayitas», «fecha», «cinco», «llegaré» o «Aragón». Otras cuatro salen con una letra de diferencia, que explicamos en cada ficha. Quedan dos dudosas: «Vejer», que parece un nombre, y «mimín».
 - **La clave de Zaragoza (49) es la menos probada.** Es una sola carta y corta. La sacamos con sus ocho primeras palabras en clave y después leímos las doce siguientes sin cambiarla. Pero esas doce las habíamos visto al copiar: no se apartaron antes. Un [programa](analisis/leer_zaragoza.py) lo repite. Con las doce, la clave da 8 palabras que están en el *Quijote*; la mejor de las otras 119 maneras de repartir las vocales da 7. Las claves 54321 y 12345 no dan ninguna de las 20. El margen es corto porque las palabras cortas, como «el», «ella» o «ven», salen también con otras claves.
-- **Entero o casi.** 37 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 15 palabras dudosas, marcadas con [?].
+- **Entero o casi.** 38 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 15 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.

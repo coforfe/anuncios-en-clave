@@ -54,6 +54,24 @@ nota_es = "Va debajo de una carta de Radamés. Es el trozo que apartamos para pr
 nota_en = "It sits below a letter from Radamés. This is the part we set aside to test C.'s key before looking at it: with the key already fixed it gives *vuelvas*, *enfadarte*, *renacida* and *calma*. The first word gives “litomio”. Cyphersolver suggested reading it as *Lito mío* (my Lito), a pet name, since C. writes other words together, such as *mivida* and *demi* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)). We give it as doubtful, and it does not count in the test of the key: the idea came later and is theirs. On the page the comma comes after *no*. The rest is in clear."
 
 [[anuncio]]
+n = 57
+fecha = "1907-08-29"
+periodico = "Nuevo Mundo"
+pagina = 27
+id = "4693374a-e893-4f4c-b878-62f2311e217b"
+sistema = "invertido"
+modo = "normal"
+grupo = "c-nm"
+firma = "C."
+asunto_es = "«Dueña absoluta de tu cariño»"
+asunto_en = "“Sole mistress of your love”"
+texto = '''Nqen ñlñunfl <<dejo pensar>> unfq<<. Satisfacción / >>jlxzgqn <<verte, grandísima>> jlhguh veumz zyglo- / efz vufe xzhqml<<. Queriéndote C.>>'''
+lectura = '''Ni un momento dejo [de] pensar en ti. Satisfacción poca sin verte; grandísima por ser dueña absoluta de tu cariño. Queriéndote, C.'''
+lectura_en = '''Not for a moment do I stop thinking of you. Little joy without seeing you; the greatest joy in being the sole mistress of your love. Loving you, C.'''
+nota_es = "La tercera carta de C. que hemos encontrado. Salió en una búsqueda del 30 de diciembre de 2026, con la clave ya cerrada con las cartas de junio y julio, y se lee sin cambiar nada: las nueve palabras en clave salen letra a letra. Como en las otras, C. escribe juntas algunas palabras («niun», «enti», «pocasin», «porser», «detu»). Falta un «de» después de «dejo»: así está impreso. «Dueña» confirma que escribe una mujer. No va debajo de una carta de Radamés."
+nota_en = "The third letter from C. that we have found. It turned up in a search on 30 December 2026, with the key already fixed on the June and July letters, and it reads with no change: all nine words in cipher come out letter for letter. As in the others, C. runs some words together (“niun”, “enti”, “pocasin”, “porser”, “detu”). A *de* is missing after *dejo*: that is how it is printed. *Dueña* (mistress) confirms that a woman is writing. It does not sit below a letter from Radamés."
+
+[[anuncio]]
 n = 49
 fecha = "1907-10-24"
 periodico = "Nuevo Mundo"
