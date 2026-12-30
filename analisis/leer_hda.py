@@ -34,6 +34,13 @@ Qué hace:
      como la c, que tiene dos signos) y contra el control B: leer cada paréntesis como la cifra de 1909 que lleva
      dentro ((9) m, (7) r, (2) o, (6) c). Escrito antes de medir: pasa si menos de 5 de 1000 claves al azar llegan a
      la clave y el control B da menos; se refuta si llegan 50 o más, o si el control B da tanto o más.
+ 12. mayo de 1910 (83 a 87), encontrados con el detector después de cerrar la clave de abril. Escrito antes de medir:
+     a) la clave de abril sin tocar (el 6 suelto, c) sobre los cinco, contra 1000 claves al azar como en el 11: pasa
+        si menos de 5 llegan a la clave; se refuta si llegan 50 o más;
+     b) el 6 suelto = b (o v), propuesto con el 83 y el 84 (en abril ya salía como errata en el 80 y el 82): se mide
+        solo en los tres encontrados después, 85, 86 y 87, probando las 25 letras para el 6 suelto con el resto de
+        la clave sin tocar. Pasa si la letra que más castellano da es b o v; se refuta si la c, el valor de 1909, da
+        tanto o más que la mejor de b y v.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -51,6 +58,8 @@ SIGNOS = "54321" "6789" "NT"                     # N = «(1)», T = «1¦2»
 ABRIL_AJUSTE, ABRIL_PRUEBA = (77,), (78, 79, 80, 81, 82)   # abril de 1910, con los signos entre paréntesis
 SIGNOS10 = SIGNOS + "σδκ"                       # en 1910 N = «(9)»; σ = «(7)», δ = «(2)», κ = «(6)»
 CLAVE10 = dict(zip(SIGNOS10, "aeiou" "crlm" "nt" "sdc"))
+MAYO, MAYO_PROPUESTO, MAYO_PRUEBA = (83, 84, 85, 86, 87), (83, 84), (85, 86, 87)   # mayo de 1910
+CLAVE10B = CLAVE10 | {"6": "b"}                  # mayo de 1910: el 6 suelto es b (que vale también v)
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
 MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
@@ -266,7 +275,49 @@ def main():
            "se refuta" if llegan11 >= 50 or b11 >= m11 else "no se puede decir")
     print(f"   La clave ampliada, en los cinco de prueba: {v11}.")
 
-    ok = iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
+    may = [t for n in MAYO for t in trozos(datos[n]["texto"])]
+    m12 = nota(may, lexico, CLAVE10)
+    rng7 = random.Random(SEED + 6)
+    otras12 = sorted(nota(may, lexico, dict(zip(SIGNOS10, (rng7.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan12 = sum(x >= m12 for x in otras12)
+    print(f"\n12a. Mayo de 1910, {', '.join(str(n) for n in MAYO)} ({sum(len(t) for t in may)} signos en clave), "
+          f"con la clave de abril sin tocar: {m12:.0%} en palabras")
+    for n in MAYO:
+        cif = trozos(datos[n]["texto"])
+        print(f"   {n} ({datos[n]['fecha']}): {nota(cif, lexico, CLAVE10):.0%}  " + " | ".join(leer(t, CLAVE10) for t in cif))
+    print(f"   1000 claves al azar: media {sum(otras12) / len(otras12):.0%}, la mejor {otras12[-1]:.0%}; "
+          f"con {m12:.0%} o más: {llegan12}.")
+    v12a = "pasa" if llegan12 < 5 else "se refuta" if llegan12 >= 50 else "no se puede decir"
+    print(f"   La clave de abril, en los cinco de mayo: {v12a}.")
+
+    pb = [t for n in MAYO_PRUEBA for t in trozos(datos[n]["texto"])]
+    seis = sum(t.count("6") for t in pb)
+    por_letra = sorted(((nota(pb, lexico, CLAVE10 | {"6": x}), x) for x in LETRAS), reverse=True)
+    puntos = dict((x, v) for v, x in por_letra)
+    mejor_bv = max(puntos["b"], puntos["v"])
+    print(f"12b. El 6 suelto, en los tres de después ({', '.join(str(n) for n in MAYO_PRUEBA)}; {seis} seises sueltos), "
+          f"con cada una de las 25 letras:")
+    puesto = {x: i + 1 for i, (_, x) in enumerate(por_letra)}
+    print("   " + ", ".join(f"{x} {v:.1%}" for v, x in por_letra[:6])
+          + f"; … b {puntos['b']:.1%} (puesto {puesto['b']}), c {puntos['c']:.1%} (puesto {puesto['c']})."
+          + "\n   El léxico escribe la v como hoy: «tranvía», «olvides», «veamos» solo los reconoce con v.")
+    for n in MAYO_PRUEBA:
+        cif = trozos(datos[n]["texto"])
+        print(f"   {n} ({datos[n]['fecha']}), con 6 = b: {nota(cif, lexico, CLAVE10B):.0%}  "
+              + " | ".join(leer(t, CLAVE10B) for t in cif))
+    frase = "no te olbides que te adoro y ben el sabado a berme con cuidado"
+    inv = {v: k for k, v in CLAVE10B.items()}
+    cif = "".join(inv.get(c, c) for c in frase.replace(" ", ""))
+    esp = "".join(c + (" " if rng7.random() < 0.25 else "") for c in cif)
+    vuelta = leer(esp.replace(" ", ""), CLAVE10B)
+    impresa = esp.replace("N", "(9)").replace("T", "1¦2").replace("σ", "(7)").replace("δ", "(2)").replace("κ", "(6)")
+    print(f"   Control positivo: «{frase}»\n   cifrada: {impresa}\n   leída: {vuelta} → {cubre(vuelta, lexico) / len(vuelta):.0%} en palabras")
+    v12b = ("pasa" if por_letra[0][1] in ("b", "v") else
+            "se refuta" if puntos["c"] >= mejor_bv else "no se puede decir")
+    print(f"   El 6 suelto = b o v, en los tres de después: {v12b} (la mejor letra es la {por_letra[0][1]}).")
+
+    ok = (iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
+          and v12a == "pasa" and v12b == "pasa")
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

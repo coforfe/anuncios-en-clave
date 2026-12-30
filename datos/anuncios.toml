@@ -1356,6 +1356,26 @@ nota_es = "La B es una inicial grande. Con la clave sin tocar salen «durar», �
 nota_en = "The B is a large initial. With the key untouched come *durar* (last), *esto* (this) and “te prodig”; the 6 in “g 6 (7)” is needed as an a, the usual misprint: *te prodigas* (you show yourself, literally you lavish yourself). “655” gives “caa”: we read *va a* (is going to), with doubts, because a v would be needed where a 6 is seen (the BNE's automatic text reads “665”). “816 H 2” gives “lucho”: with a 9 instead of the 8 it gives *mucho* (much). The h is in clear, as in other notices by H. de A."
 
 [[anuncio]]
+n = 83
+fecha = "1910-05-02"
+periodico = "El Liberal"
+pagina = 5
+id = "5107e616-38c3-447f-8417-161d4899d60e"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Tengo miedo por ti»"
+asunto_en = "“I am afraid for you”"
+texto = '''<<5.ª>> g~ 3 1¦2 4 (7) 1 (6) 4 (2) 4, / nfte~ 63 (7) 565~ (2) 2 1¦2 57 / (2) 4 <<ni>> 5,347 95 (9) 5 (9) 5 / ¿673~ (9)~ (6)~ 5?~ <<tengo>> 934 (2) 2 / p 772~ 1¦2 3. <<Siempre.>>'''
+erratas = { "g~" = "s", "nfte~" = "ni te", "772~" = "or" }
+sin_leer = ["673", "(9)", "(6)", "5"]
+lectura = '''5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[...]? Tengo miedo [?por] ti. Siempre.'''
+lectura_en = '''5th. [?If] anything happens to you, I did not see you on Saturday afternoon nor yesterday morning. [...]? I am afraid for you. Always.'''
+nota_es = "El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿crinca?»: no lo sabemos leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82."
+nota_en = "The 5 is a large initial, with a raised “ª”, in clear, like the “1.ª” and “3.ª” of April. With the April key untouched come *te sucede* (happens to you), *tarde* (afternoon), *ni ayer mañana* (nor yesterday morning) and *tengo miedo* (I am afraid). In this notice the bare 6 stands for b, and the b also stands for v: “63” gives “bi”, that is *vi* (I saw). The middle sign of *sábado* (Saturday) looks like a badly printed 6. We read the opening g as an s, with doubts (*si te sucede*, if anything happens to you). “nfte” is *ni te* badly printed. “¿673 (9) (6) 5?” gives “¿crinca?”: we cannot read it. At the end, “p 772 1¦2 3” needs “p 27 1¦2 3”, *por ti* (for you): doubtful. 2 May 1910 was a Monday: “Saturday afternoon” is 30 April, the day of notice 82."
+
+[[anuncio]]
 n = 52
 fecha = "1910-05-05"
 periodico = "Nuevo Mundo"
@@ -1373,6 +1393,84 @@ lectura_en = '''Try to answer almost by return of post with congratulations, so 
 erratas = { "bohuyuqi-yul" = "felicitación", "pollihuquip" = "señalitas" }
 nota_es = "Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, como en la carta 44. «Kukul» da «mimín», que no conocemos; puede ser de la familia de «mimosín», que usa en otras cartas. La damos como dudosa. En lo que va en claro, «tener» y «para» tienen una letra que no se ve."
 nota_en = "Three words in cipher. “bohuyuqi-yul” is missing an a: the key gives “felicita-cin”, and with “yual” it would give *felicitación* (congratulations); the page reads “yul”. “pollihuquip” has one u too many, as in letter 44. “kukul” gives “mimín”, a word we do not know; it may belong with *mimosín*, which he uses in other letters. We give it as doubtful. In the part in clear, *tener* and *para* each have a letter that cannot be seen."
+
+[[anuncio]]
+n = 84
+fecha = "1910-05-07"
+periodico = "El Liberal"
+pagina = 4
+id = "df45e870-153c-4524-b818-1c064bba9fd4"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Tanta desesperación en el alma como amor en el corazón»"
+asunto_en = "“As much despair in the soul as love in the heart”"
+texto = '''<<8.ª~>> 4 (9) 48 1¦2 75 (9) 635 <<de / arriba porque el otro con>> / (6) 73 (7) 1¦2 584 (7) 56347 1¦2 / 2 (7) <<está muy descarado. H>> / 9582 <<y con tanta>> (2) 4 (7) 4 (7) / p475 (6) 32 (9) 4 (9) 4~ 5895 (6) / 292 59274 (9) 48 <<corazón. No te>> / ...~ <<de>> 614 (9) 2 (7) 93~ (2)~ 2~ (7)~.'''
+erratas = { "4~" = "el" }
+sin_leer = ["...", "93", "(2)", "2", "(7)"]
+lectura = '''8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos [...].'''
+lectura_en = '''8th. On the upper tram, because the other one, with its windows open, is far too exposed. H., unwell, and with as much despair in the soul as love in the heart. Do not [...] of good [...].'''
+nota_es = "La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y «93 (2) 2 (7)» da «midos»: no lo sabemos leer («modos» pediría un 2 donde se ve un 3). La H, en claro, quizá es la inicial de quien firma."
+nota_en = "The large initial, with a raised “ª”, looks like an 8 with its top stroke broken; it may be another digit. With the April key untouched come “en el tran-ia”, *cristales* (windows), *malo* (unwell), *desesperación* (despair), *alma* (soul), *como amor en el* (as love in the) and “-uenos”. The three missing words need the bare 6 to stand for b: “tranbía” (*tranvía*, tram), *abiertos* (open) and *buenos* (good). In “en e alma” the 8 of *el* is missing. The first word of the last line is badly printed and cannot be read, and “93 (2) 2 (7)” gives “midos”: we cannot read it (*modos*, manners, would need a 2 where a 3 is seen). The H, in clear, may be the initial of the writer."
+
+[[anuncio]]
+n = 85
+fecha = "1910-05-08"
+periodico = "El Liberal"
+pagina = 4
+id = "e0b48e21-ef0a-436f-af0d-b24f8debac8b"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Te seré fiel hasta la locura»"
+asunto_en = "“I will be faithful to you to the point of madness”"
+texto = '''<<Hoy 1.ª>> j~ (9) 92 1¦2 2, <<después>> / 9162358~ (6) 69~ p2, <<solo, de / manera que no 2.ª 3.ª tuyo / mientras aliente y confía en>> / (2) 32 (7) 3 (9) 2 (2) 1 (2) 4 (7) / 1¦2 4 (7) 474 f343~ <<hasta la / locura.>>'''
+erratas = { "j~" = "e", "69~" = "am", "f343~" = "fiel" }
+sin_leer = ["9162358"]
+lectura = '''Hoy 1.ª [?en] moto; después [...] campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.'''
+lectura_en = '''Today 1st [?by] motorbike; afterwards [...] country, alone, so that no 2nd 3rd. Yours while I breathe, and trust in God and do not doubt: I will be faithful to you to the point of madness.'''
+nota_es = "La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «mucoial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren."
+nota_en = "The H is a large initial. With the April key untouched come *moto* (motorbike), *Dios y no dudes* (God and do not doubt) and *te seré* (I will be). The sign before “(9) 92 1¦2 2” is broken: we read it as a 4, *en moto* (by motorbike), with doubts; notice 86 has “4 (9) 92 1¦2 2” in full. “(6) 69 p2” gives “ccmpo”: with the usual 6 for 5, *campo* (country). “f343” gives “fiei”: with an 8 instead of the last 3, *fiel* (faithful); in this print they look alike. “9162358” gives “mucoial”: we cannot read it. The ordinals 1st, 2nd and 3rd are in clear; we do not know what they refer to."
+
+[[anuncio]]
+n = 86
+fecha = "1910-05-12"
+periodico = "El Liberal"
+pagina = 4
+id = "5268eabc-9c40-404c-8112-9e1560e2a5d6"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«No he tenido contestación»"
+asunto_en = "“I have had no answer”"
+texto = '''<<No he tenido contestación>> / 585 (9) 1 (9) (6) 32. <<Dice>> / 85p~ 27 1¦2 475 <<que no>> 563·(7) / 1¦2 25 (9) 52~ 34, <<ni tampoco H / entre 1.ª y 2.ª por cierto que / aquella>> 63asp~ (2) 4 (7) de (2) 3 / (7) 1¦2 5 (9) (6) 35 y 84 1¦2 5p4 / <<muy bien>> (6) 2 (9) p4 732 (2) 3 / (6) 2. <<2.ª fué>> 4 (9) 92 1¦2 2. <<Ma- / ñana>> (9) 2 (7) 58g 5 (7) 6347 (9)~ / 4 (7) 3 <<(13). ¿Te parece que>> (9) / 2 (7) 645 92 (7) 4 (7) 4~ (7) 565~ (2) / 2 <<con mucho>> (6) 13 (7)~ 5 (2) / 3~?; 1¦2 45 (2) 272.'''
+erratas = { "52~" = "ad", "4~" = "te", "(7)~" = "d", "3~" = "o" }
+sin_leer = ["63asp"]
+lectura = '''No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos este sábado con mucho cuidado? Te adoro.'''
+lectura_en = '''I have had no answer to the notice. The concierge says she has not seen anyone, nor H. either, between 1st and 2nd. By the way, that [...] from a distance, and I covered him up well with a newspaper. 2nd was by motorbike. Do not go out tomorrow: Friday the 13th. What do you think of our meeting this Saturday, with great care? I adore you.'''
+nota_es = "La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». «(6) 13 (7) 5 (2) 3» da «cuisadi»: leemos «cuidado», que pide (2) donde se ve (7) y 2 donde se ve 3. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85."
+nota_en = "The N is a large initial. With the April key untouched come *al anuncio* (to the notice), *la portera* (the concierge), *desde distancia* (from a distance), *le tape* (I covered him), *con periódico* (with a newspaper), *en moto* (by motorbike), *no salgas* (do not go out), “nos -eamos” and *te adoro* (I adore you). With the bare 6 as b come “abisto” (*ha visto*, has seen, without the h, like “asta” and “oi” in 1909), “biernes” (*viernes*, Friday) and “beamos” (*veamos*, let us see each other). 12 May 1910 was a Thursday: “tomorrow” is Friday the 13th. “52” has no brackets where “5 (2)”, *a nadie* (anyone), is needed. In “es e sábado” the 1¦2 of *este* (this) is missing. “(6) 13 (7) 5 (2) 3” gives “cuisadi”: we read *cuidado* (care), which needs (2) where (7) is seen and 2 where 3 is seen. “63asp” begins with “bi” (*vi*, I saw); we cannot read the rest. “2nd was by motorbike” repeats the words of notice 85."
+
+[[anuncio]]
+n = 87
+fecha = "1910-05-24"
+periodico = "El Liberal"
+pagina = 4
+id = "1b387b8f-2e7d-4d73-bd93-f764eb0e86bd"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Ten mucho cuidado con tranvías»"
+asunto_en = "“Take great care with trams”"
+texto = '''1¦2 4 (9) 91 (6) H 2 (6) 13 (2) 5 / (2) 2 (6) 2 (9) 1¦2 75 (9) 635 / (7), 5p 74 1¦2 175 (7) 3 1¦2 32 (7); / (9) 2 1¦2 4286 3 (2) 4 (7) (2) 4 / 82 <<que>> 1¦2 45 (2) 272.'''
+lectura = '''Ten mucho cuidado con tranvías, apreturas y tíos; no te olvides de lo que te adoro.'''
+lectura_en = '''Take great care with trams, crushes and fellows; do not forget how much I adore you.'''
+nota_es = "El 1 de «1¦2» es una inicial grande. Se lee entero, sin erratas. Con la clave de abril sin tocar salen «ten mucho cuidado con», «apreturas y tíos», «no te», «de lo que te adoro». Las dos palabras que faltan piden el 6 suelto como b: «tranbías» (tranvías) y «olbides» (olvides). Es la confirmación del signo: este anuncio se encontró después de proponerlo con los anuncios 83 y 84. La h de «mucho» va en claro."
+nota_en = "The 1 of “1¦2” is a large initial. It reads in full, with no misprints. With the April key untouched come *ten mucho cuidado con* (take great care with), *apreturas y tíos* (crushes and fellows), *no te* and *de lo que te adoro* (how much I adore you). The two missing words need the bare 6 as b: “tranbías” (*tranvías*, trams) and “olbides” (*olvides*, forget). This confirms the sign: the notice was found after the sign was proposed from notices 83 and 84. The h of *mucho* is in clear."
 
 [[anuncio]]
 n = 53

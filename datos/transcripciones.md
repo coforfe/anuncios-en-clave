@@ -1245,6 +1245,24 @@ Leído como errata o con otra grafía: `655` → «va a»; `1757816` → «urar 
 
 La B es una inicial grande. Con la clave sin tocar salen «durar», «esto» y «te prodig»; el 6 de «g 6 (7)» hace falta como a, la errata de siempre: «te prodigas». «655» da «caa»: leemos «va a», con dudas, porque haría falta una v donde se ve un 6 (el texto automático de la BNE lee «665»). «816 H 2» da «lucho»: con un 9 en lugar del 8 da «mucho». La h va en claro, como en otros anuncios de H. de A.
 
+## 83. 1910-05-02, *El Liberal*, p. 5
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5107e616-38c3-447f-8417-161d4899d60e&page=5) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+5.ª g(?) 3 1¦2 4 (7) 1 (6) 4 (2) 4,
+nfte(?) 63 (7) 565(?) (2) 2 1¦2 57
+(2) 4 ni 5,347 95 (9) 5 (9) 5
+¿673(?) (9)(?) (6)(?) 5?(?) tengo 934 (2) 2
+p 772(?) 1¦2 3. Siempre.
+```
+
+**Lectura.** 5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[...]? Tengo miedo [?por] ti. Siempre.
+
+Leído como errata o con otra grafía: `g` → «s»; `nfte` → «ni te»; `772` → «or».
+
+El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿crinca?»: no lo sabemos leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
+
 ## 52. 1910-05-05, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5ab3da2b-65a4-4ad3-abf3-0a3ecd50b57a&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
@@ -1258,6 +1276,90 @@ Procura contestar casi vuelta correo bohuyuqi-yul para tener(?) alegría recibir
 Leído como errata o con otra grafía: `bohuyuqi-yul` → «felicitación»; `pollihuquip` → «señalitas».
 
 Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, como en la carta 44. «Kukul» da «mimín», que no conocemos; puede ser de la familia de «mimosín», que usa en otras cartas. La damos como dudosa. En lo que va en claro, «tener» y «para» tienen una letra que no se ve.
+
+## 84. 1910-05-07, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=df45e870-153c-4524-b818-1c064bba9fd4&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+8.ª(?) 4 (9) 48 1¦2 75 (9) 635 de
+arriba porque el otro con
+(6) 73 (7) 1¦2 584 (7) 56347 1¦2
+2 (7) está muy descarado. H
+9582 y con tanta (2) 4 (7) 4 (7)
+p475 (6) 32 (9) 4 (9) 4(?) 5895 (6)
+292 59274 (9) 48 corazón. No te
+...(?) de 614 (9) 2 (7) 93(?) (2)(?) 2(?) (7)(?).
+```
+
+**Lectura.** 8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos [...].
+
+Leído como errata o con otra grafía: `4` → «el».
+
+La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y «93 (2) 2 (7)» da «midos»: no lo sabemos leer («modos» pediría un 2 donde se ve un 3). La H, en claro, quizá es la inicial de quien firma.
+
+## 85. 1910-05-08, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e0b48e21-ef0a-436f-af0d-b24f8debac8b&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Hoy 1.ª j(?) (9) 92 1¦2 2, después
+9162358(?) (6) 69(?) p2, solo, de
+manera que no 2.ª 3.ª tuyo
+mientras aliente y confía en
+(2) 32 (7) 3 (9) 2 (2) 1 (2) 4 (7)
+1¦2 4 (7) 474 f343(?) hasta la
+locura.
+```
+
+**Lectura.** Hoy 1.ª [?en] moto; después [...] campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.
+
+Leído como errata o con otra grafía: `j` → «e»; `69` → «am»; `f343` → «fiel».
+
+La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «mucoial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
+
+## 86. 1910-05-12, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5268eabc-9c40-404c-8112-9e1560e2a5d6&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+No he tenido contestación
+585 (9) 1 (9) (6) 32. Dice
+85p(?) 27 1¦2 475 que no 563·(7)
+1¦2 25 (9) 52(?) 34, ni tampoco H
+entre 1.ª y 2.ª por cierto que
+aquella 63asp(?) (2) 4 (7) de (2) 3
+(7) 1¦2 5 (9) (6) 35 y 84 1¦2 5p4
+muy bien (6) 2 (9) p4 732 (2) 3
+(6) 2. 2.ª fué 4 (9) 92 1¦2 2. Ma-
+ñana (9) 2 (7) 58g 5 (7) 6347 (9)(?)
+4 (7) 3 (13). ¿Te parece que (9)
+2 (7) 645 92 (7) 4 (7) 4(?) (7) 565(?) (2)
+2 con mucho (6) 13 (7)(?) 5 (2)
+3(?)?; 1¦2 45 (2) 272.
+```
+
+**Lectura.** No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos este sábado con mucho cuidado? Te adoro.
+
+Leído como errata o con otra grafía: `52` → «ad»; `4` → «te»; `(7)` → «d»; `3` → «o».
+
+La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». «(6) 13 (7) 5 (2) 3» da «cuisadi»: leemos «cuidado», que pide (2) donde se ve (7) y 2 donde se ve 3. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
+
+## 87. 1910-05-24, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=1b387b8f-2e7d-4d73-bd93-f764eb0e86bd&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+1¦2 4 (9) 91 (6) H 2 (6) 13 (2) 5
+(2) 2 (6) 2 (9) 1¦2 75 (9) 635
+(7), 5p 74 1¦2 175 (7) 3 1¦2 32 (7);
+(9) 2 1¦2 4286 3 (2) 4 (7) (2) 4
+82 que 1¦2 45 (2) 272.
+```
+
+**Lectura.** Ten mucho cuidado con tranvías, apreturas y tíos; no te olvides de lo que te adoro.
+
+El 1 de «1¦2» es una inicial grande. Se lee entero, sin erratas. Con la clave de abril sin tocar salen «ten mucho cuidado con», «apreturas y tíos», «no te», «de lo que te adoro». Las dos palabras que faltan piden el 6 suelto como b: «tranbías» (tranvías) y «olbides» (olvides). Es la confirmación del signo: este anuncio se encontró después de proponerlo con los anuncios 83 y 84. La h de «mucho» va en claro.
 
 ## 53. 1910-07-28, *Nuevo Mundo*, p. 38
 
