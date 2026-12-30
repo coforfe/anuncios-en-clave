@@ -805,7 +805,7 @@ vida.
 
 Leído como errata o con otra grafía: `s4(1)5865` → «señal ba»; `6` → «a»; `q3332` → «quilo».
 
-Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). Los dos 6 sueltos hacen falta como a: «tan», y quizá «verdad a M». «v1s1682» da «vusulco»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis».
+Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). Los dos 6 sueltos hacen falta como a: «tan», y quizá «verdad a M». «v1s1682» da «vusuclo»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis».
 
 ## 61. 1909-12-19, *El Liberal*, p. 4
 

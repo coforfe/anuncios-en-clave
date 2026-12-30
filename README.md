@@ -1697,7 +1697,7 @@ vida.
 >
 > *As I cannot see the flag signal well, put [...] theatre, the truth [?to] M, for I am uneasy, and today E too, 1st bis; for this, as desperate as I am mad with love for you, who are and always will be the only hope of my life.*
 
-This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). Both loose 6s are needed as an a: *tan*, and perhaps “verdad a M” (the truth to M). “v1s1682” gives “vusulco”: we do not understand it. We do not know what E, M or “1st bis” are.
+This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). Both loose 6s are needed as an a: *tan*, and perhaps “verdad a M” (the truth to M). “v1s1682” gives “vusuclo”: we do not understand it. We do not know what E, M or “1st bis” are.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=618b53f7-bb05-4cf8-abfa-797d742b4a5e&page=6) · [↑ All the notices](#todos)
 
