@@ -1487,6 +1487,26 @@ Leído como errata o con otra grafía: `x617c79` → «noticia»; `72pbrt9xt9` �
 
 Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»); en «07-29» la e final de «dime» va también con un 9, y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. «Paradero» lleva la e en claro, y «darse», la a; «darse» es dudosa porque la primera letra se ve mal. Sin leer: «deta-334» (empieza como «deta…», quizá «detalles», pero el 3 y el 4 no salen en ninguna otra palabra), «(80)», una palabra que empieza con un signo borroso y sigue con 8181 («…eses»: si el signo fuera un 2, «meses») y «t6d7830» («tod…e…»). «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes.
 
+## 94. 1910-09-16, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=02b13b31-47fb-4193-be64-8596ff6856da&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+72(?) (6)(5(7)3g1463(7)(?) 8(?) 1¦2(?) (?)
+(9)(?) (2)(?) x(?) do(?) modo que
+64 (7) (8) 292 últimos días. Ob1(?)
+2.(?) 1 (9) poco mejor. 1¦2 45 (2)
+272 (8) 2 (9) 183(?) (6) 175 63 (?)
+59 35 1¦244 (9) 6329 38 64 (7)
+2 (7).
+```
+
+**Lectura.** [...] [?de] modo que ves como últimos días. [...] [...] un poco mejor. Te adoro con [lo]cura, vi[d]a mía; te envío mil besos.
+
+Leído como errata o con otra grafía: `8` → «c»; `do` → «de».
+
+El «72» del principio es una inicial grande que ocupa dos renglones. Es el primero de H. de A. desde el 28 de junio. Con la clave de mayo sin tocar se lee «ves como», «un», «te adoro con», «…cura», «vi…a mía» y «te envío mil besos»; «modo que», «últimos días» y «poco mejor» van en claro. Erratas: dos veces sale «(8)», que no está en la clave, donde hace falta una c («como», «con»); en la página se ve un 8, no el (6) de «(6) 175», y puede ser un (6) mal impreso. «do» está en claro donde se espera «de». Sin leer: el primer renglón, «72 (6)(5(7)3g1463(7) 8 1¦2», que con la clave da «ro c(asiguebis l t»: se ven «casi» y «sigue», pero no sale una frase; el signo que lo cierra es un trazo suelto; «(9) (2) x» al principio del segundo («nd» y una x); «Ob1» al final del tercero y «2.» al principio del cuarto. Antes de «cura» va «183», que daría «uli»: por el sentido sería «locura» (82), y la ponemos nosotros. El signo que cierra el quinto renglón está empastado: la d de «vida» la ponemos por el sentido. «Te adoro con locura» ya salía en octubre de 1909 y en abril de 1910. No va firmado. El 16 de septiembre de 1910 fue viernes.
+
 ## 54. 1911-01-05, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés

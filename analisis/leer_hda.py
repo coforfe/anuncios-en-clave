@@ -46,6 +46,11 @@ Qué hace:
      de mayo sin tocar (el 6 suelto, b) sobre los cinco, contra 1000 claves al azar sobre los mismos 14 signos, como
      en el 11 y el 12a. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Se dan también, sin que
      decidan nada, la clave de abril (el 6 suelto, c) y un control positivo con una frase cifrada con la clave de mayo.
+ 14. septiembre de 1910 (94, 16 de septiembre), encontrado con par() al barrer septiembre el 31-12-2026 y copiado de
+     la página antes de medir (al copiar se reconocieron algunas palabras: la copia no es ciega). Escrito el
+     31-12-2026, antes de medir: la clave de mayo sin tocar sobre el 94, contra 1000 claves al azar sobre los mismos
+     14 signos, como en el 13. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Se lee la copia
+     tal cual, con sus dos «(8)» y sus signos sueltos, sin corregir nada.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -66,6 +71,7 @@ CLAVE10 = dict(zip(SIGNOS10, "aeiou" "crlm" "nt" "sdc"))
 MAYO, MAYO_PROPUESTO, MAYO_PRUEBA = (83, 84, 85, 86, 87), (83, 84), (85, 86, 87)   # mayo de 1910
 CLAVE10B = CLAVE10 | {"6": "b"}                  # mayo de 1910: el 6 suelto es b (que vale también v)
 JUNIO = (88, 89, 90, 91, 92)                     # junio de 1910: la clave de mayo sin tocar
+SEPT10 = (94,)                                   # septiembre de 1910: la clave de mayo sin tocar
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
 MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
@@ -345,8 +351,22 @@ def main():
     v13 = "pasa" if llegan13 < 5 else "se refuta" if llegan13 >= 50 else "no se puede decir"
     print(f"   La clave de mayo, en los cinco de junio: {v13}.")
 
+    sep = [t for n in SEPT10 for t in trozos(datos[n]["texto"])]
+    m14 = nota(sep, lexico, CLAVE10B)
+    rng9 = random.Random(SEED + 8)
+    otras14 = sorted(nota(sep, lexico, dict(zip(SIGNOS10, (rng9.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan14 = sum(x >= m14 for x in otras14)
+    print(f"\n14. Septiembre de 1910, {', '.join(str(n) for n in SEPT10)} ({sum(len(t) for t in sep)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m14:.0%} en palabras")
+    for n in SEPT10:
+        print("   " + " | ".join(leer(t, CLAVE10B) for t in trozos(datos[n]["texto"])))
+    print(f"   1000 claves al azar: media {sum(otras14) / len(otras14):.0%}, la mejor {otras14[-1]:.0%}; "
+          f"con {m14:.0%} o más: {llegan14}.")
+    v14 = "pasa" if llegan14 < 5 else "se refuta" if llegan14 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en el de septiembre: {v14}.")
+
     ok = (iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
-          and v12a == "pasa" and v12b == "pasa" and v13 == "pasa")
+          and v12a == "pasa" and v12b == "pasa" and v13 == "pasa" and v14 == "pasa")
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

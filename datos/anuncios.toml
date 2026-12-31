@@ -1605,6 +1605,26 @@ nota_es = "Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y
 nota_en = "A different key from H. de A.'s: 9 = a, 8 = e, 7 = i, 6 = o (and u in *enseguida*), 1 = s, 0 = d and x = n; t, r, p, g and c are in clear. We worked it out from line 3 and the start of line 4 (*enseguida*, at once; *triste*, sad; *sin*, without; *noticias*, news) and tested it on the rest (see “Reliability and limits”). Misprints: in “x617c79” there is a 1 (s) where the t of *noticia* (news) is needed; in “72pbrt9xt9” the o is a b and the final e a 9 (“importanta”); in “07-29” the final e of *dime* (tell me) is also a 9, and *noticias* is split between two lines with the t twice (“x6t-t7c791”). That 2 is m comes only from *importante* and *dime*: it is not tested. *Paradero* (whereabouts) has the e in clear, and *darse* (to give oneself) the a; *darse* is doubtful because its first letter is hard to see. Unread: “deta-334” (it starts like *deta…*, perhaps *detalles*, details, but 3 and 4 appear in no other word), “(80)”, a word that starts with a blurred sign followed by 8181 (“…eses”: if the sign were a 2, *meses*, months) and “t6d7830” (“tod…e…”). “M. G.” may be the person it is addressed to. It does not say it is a love message: we count it among the love messages because of *triste sin noticias* (sad without news), and that is a deduction. We found no other notice by “F. B.” from 14 to 20 August. 16 August 1910 was a Tuesday."
 
 [[anuncio]]
+n = 94
+fecha = "1910-09-16"
+periodico = "El Liberal"
+pagina = 4
+id = "02b13b31-47fb-4193-be64-8596ff6856da"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Te envío mil besos»"
+asunto_en = "“I send you a thousand kisses”"
+texto = '''72~ (6)(5(7)3g1463(7)~ 8~ 1¦2~ (?) / (9)~ (2)~ x~ do~ <<modo que>> / 64 (7) (8) 292 <<últimos días.>> Ob1~ / 2.~ 1 (9) <<poco mejor.>> 1¦2 45 (2) / 272 (8) 2 (9) 183~ (6) 175 63 (?) / 59 35 1¦244 (9) 6329 38 64 (7) / 2 (7).'''
+erratas = { "8" = "c", "do~" = "de" }
+sin_leer = ["72", "(6)(5(7)3g1463(7)", "8", "1¦2", "(9)", "(2)", "x", "Ob1", "2.", "183"]
+lectura = '''[...] [?de] modo que ves como últimos días. [...] [...] un poco mejor. Te adoro con [lo]cura, vi[d]a mía; te envío mil besos.'''
+lectura_en = '''[...] [?so] that you see as last days. [...] [...] a little better. I adore you to [mad]ness, my li[f]e; I send you a thousand kisses.'''
+nota_es = "El «72» del principio es una inicial grande que ocupa dos renglones. Es el primero de H. de A. desde el 28 de junio. Con la clave de mayo sin tocar se lee «ves como», «un», «te adoro con», «…cura», «vi…a mía» y «te envío mil besos»; «modo que», «últimos días» y «poco mejor» van en claro. Erratas: dos veces sale «(8)», que no está en la clave, donde hace falta una c («como», «con»); en la página se ve un 8, no el (6) de «(6) 175», y puede ser un (6) mal impreso. «do» está en claro donde se espera «de». Sin leer: el primer renglón, «72 (6)(5(7)3g1463(7) 8 1¦2», que con la clave da «ro c(asiguebis l t»: se ven «casi» y «sigue», pero no sale una frase; el signo que lo cierra es un trazo suelto; «(9) (2) x» al principio del segundo («nd» y una x); «Ob1» al final del tercero y «2.» al principio del cuarto. Antes de «cura» va «183», que daría «uli»: por el sentido sería «locura» (82), y la ponemos nosotros. El signo que cierra el quinto renglón está empastado: la d de «vida» la ponemos por el sentido. «Te adoro con locura» ya salía en octubre de 1909 y en abril de 1910. No va firmado. El 16 de septiembre de 1910 fue viernes."
+nota_en = "The “72” at the start is a large initial two lines deep. It is H. de A.'s first since 28 June. With the May key untouched it reads *ves como* (you see as), *un* (a), *te adoro con* (I adore you with), *…cura*, *vi…a mía* (my li…e) and *te envío mil besos* (I send you a thousand kisses); *modo que* (so that), *últimos días* (last days) and *poco mejor* (little better) are in clear. Misprints: twice there is a “(8)”, which is not in the key, where a c is needed (*como*, *con*); the page shows an 8, not the (6) of “(6) 175”, and it may be a badly printed (6). *do* is in clear where *de* is expected. Unread: the first line, “72 (6)(5(7)3g1463(7) 8 1¦2”, which with the key gives “ro c(asiguebis l t”: *casi* (almost) and *sigue* (goes on) can be seen, but no sentence comes out; the sign that ends it is a stray stroke; “(9) (2) x” at the start of the second line (“nd” and an x); “Ob1” at the end of the third and “2.” at the start of the fourth. Before *cura* comes “183”, which would give “uli”: the sense calls for *locura* (madness, 82), and we supply it. The sign that ends the fifth line is smudged: we supply the d of *vida* (life) from the sense. *Te adoro con locura* already appeared in October 1909 and April 1910. It is unsigned. 16 September 1910 was a Friday."
+
+[[anuncio]]
 n = 54
 fecha = "1911-01-05"
 periodico = "Nuevo Mundo"
