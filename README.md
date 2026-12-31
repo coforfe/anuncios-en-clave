@@ -3202,7 +3202,7 @@ g5891820. No te olvida tu Pepillo.
 >
 > *Pura. Delight of your little boy. If [?you] loved me as I love you, you would do things that pleased me. Your Pepillo does not forget you.*
 
-Three numbers do not fit the key and we take them as misprints: 90 (it should be 95, *tú*), the first 3 of q33832718 (it should be 5) and the final 6 of h17316 (it should be 8).
+Three numbers do not fit the key and we take them as misprints: 90 (it should be 95, *tú*), the first 3 of q33832718 (it should be 5) and the final 6 of h17316 (it should be 8). Checked in the BNE viewer, pixel by pixel, on 31 December 2026: the figures are old-style (3, 5, 7 and 9 go below the line; 6 and 8 rise above it). The 0 of “90” stops at the line, like those of “0202”, while the 5 of “q52” goes below it; the first 3 of “q33832718” has the arc and the right side of the other 3s, not the flat bar of the 5; and the last sign of “h17316” is a 6, a single stroke without the upper loop of the 8s in the same line. All three misprints are in print.
 
 **One we do not count.** The same issue of *El Gran Bufón* that carries Pepillo (22 February 1913, p. 15) says: «CAPAZ soy de no volver si estuviera seguro de 38910. Nez.» (I am capable of not coming back if I were sure of 38910.) The 38910 **remains unread**: with Pepillo's key it would give “istan”, which means nothing. We were not the only ones. Two weeks later ([no. 12](https://hemerotecadigital.bne.es/hd/es/viewer?id=76543223-cf6d-4f8f-a183-d7a962ad51c1&page=11), 8 March, p. 11) came a reply in the same paper: «NEZ. Tu anuncio del Gran Bufón del día 22 Febrero no lo pude entender. ¡Ni nadie! Te espera… sentada, tu Oreille.» (I could not understand your notice of 22 February. Nor could anyone! Waiting for you… sitting down, your Oreille.) *Nez* and *oreille* are French for “nose” and “ear”.
 
@@ -3304,7 +3304,7 @@ It was printed again a week later, in [no. 17](https://hemerotecadigital.bne.es/
 >
 > *do you not write to me all [?with] tú as the last paragraph but one Monday's letter, ending them with a strong embrace like the one sent to you by your C.*
 
-Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter. Looked at again on the page on 29 Dec 2026: “4r4” is clearly printed, but “oro” (gold) does not fit and we leave it unread; where we copied “2st2” the page seems to say “2st3”; and where we copied “q52r32nd4t2” it says “q52r32nd4 t5”, “queriendo tú” (if you wanted to).
+Eight notices one after another in the same column, all but the last ending in “(sigue)” (continued). Here each notice is one paragraph. He writes as in a telegram, leaving out many short words, so some sentences remain loose. From what C. says, Micape answers by letter. Looked at again on the page on 29 Dec 2026: “4r4” is clearly printed, but “oro” (gold) does not fit and we leave it unread; where we copied “2st2” the page says “2st3” (checked pixel by pixel on 31 December 2026: the last sign has a full right side, like the 3 of “5n3c1” in the same line, and not the flat foot of the 2 that opens the word); and where we copied “q52r32nd4t2” it says “q52r32nd4 t5”, “queriendo tú” (if you wanted to).
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5fbc8f63-1dc1-4842-9542-4e6d8b48fa1a&page=6) · [↑ All the notices](#todos)
 

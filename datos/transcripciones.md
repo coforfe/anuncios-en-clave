@@ -1630,7 +1630,7 @@ g5891820. No te olvida tu Pepillo.
 
 Leído como errata o con otra grafía: `90` → «tú»; `q33832718` → «quisieras»; `h17316` → «harías».
 
-Hay tres números que no cuadran con la clave y los tomamos por erratas: 90 (sería 95, «tú»), el primer 3 de q33832718 (sería 5) y el último 6 de h17316 (sería 8).
+Hay tres números que no cuadran con la clave y los tomamos por erratas: 90 (sería 95, «tú»), el primer 3 de q33832718 (sería 5) y el último 6 de h17316 (sería 8). Comprobado en la BNE, píxel a píxel, el 31-12-2026: las cifras son de estilo antiguo (el 3, el 5, el 7 y el 9 bajan de la línea; el 6 y el 8 suben). El 0 de «90» acaba en la línea, como los de «0202», y el 5 de «q52» baja; el primer 3 de «q33832718» tiene el arco y el lado derecho de los otros 3, no la barra plana del 5; y el último signo de «h17316» es un 6, de un solo trazo, sin el ojo de arriba de los 8 de la misma línea. Las tres erratas están en la página.
 
 ## 26. 1913-04-12, *El Gran Bufón*, n.º 16, p. 13
 
@@ -1686,7 +1686,7 @@ no me escribes todas ds tú como párrafo ante último carta lunes, terminándol
 
 Leído como errata o con otra grafía: `d3r3g3rm3` → «dirigirme»; `q52r2s` → «quieres»; `2st3` → «este».
 
-Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta. Vuelto a mirar en la página el 29-12-2026: «4r4» está bien impreso, pero «oro» no encaja y no lo leemos; donde copiamos «2st2» la página parece decir «2st3»; y donde copiamos «q52r32nd4t2» dice «q52r32nd4 t5», «queriendo tú».
+Son ocho anuncios seguidos en la misma columna; todos menos el último terminan en «(sigue)». Aquí va un párrafo por anuncio. Escribe como en un telegrama, sin muchas palabras cortas, y por eso algunas frases quedan sueltas. Por lo que dice C., Micape contesta por carta. Vuelto a mirar en la página el 29-12-2026: «4r4» está bien impreso, pero «oro» no encaja y no lo leemos; donde copiamos «2st2» la página dice «2st3» (comprobado píxel a píxel el 31-12-2026: el último signo tiene el lado derecho entero, como el 3 de «5n3c1» en la misma línea, y no la base plana del 2 que abre la palabra); y donde copiamos «q52r32nd4t2» dice «q52r32nd4 t5», «queriendo tú».
 
 ## 28. 1913-09-03, *El Liberal*, p. 6
 
