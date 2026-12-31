@@ -1585,6 +1585,26 @@ nota_es = "La única palabra en clave es «Aragón»."
 nota_en = "The only word in cipher is *Aragón* (Aragon)."
 
 [[anuncio]]
+n = 93
+fecha = "1910-08-16"
+periodico = "El Liberal"
+pagina = 4
+id = "9a65dac3-9c7b-45cc-8e86-78afcaca23e0"
+sistema = "fb"
+modo = "normal"
+grupo = "fb"
+firma = "F. B."
+asunto_es = "«Triste sin noticias»"
+asunto_en = "“Sad without news”"
+texto = '''<<M. G.>> x617c79~ 72pbrt9xt9~ 07- / 29~ p9r90er6 0ar18~ 08t9- / 334~ 8x18g6709, tr71t8 17x x6t- / t7c791~ (80)~ (?)8181~ 08 t6d7830~ <<F. B.>>'''
+erratas = { "x617c79~" = "noticia", "72pbrt9xt9~" = "importante", "0729~" = "dime", "x6tt7c791~" = "noticias" }
+sin_leer = ["08t9334", "(80)", "(?)8181", "t6d7830"]
+lectura = '''M. G.: Noticia importante. Dime paradero; [?darse] [...] enseguida. Triste sin noticias. [...] [...] de [...]. F. B.'''
+lectura_en = '''M. G.: Important news. Tell me where you are; [?to give] [...] at once. Sad without news. [...] [...] of [...]. F. B.'''
+nota_es = "Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»); en «07-29» la e final de «dime» va también con un 9, y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. «Paradero» lleva la e en claro, y «darse», la a; «darse» es dudosa porque la primera letra se ve mal. Sin leer: «deta-334» (empieza como «deta…», quizá «detalles», pero el 3 y el 4 no salen en ninguna otra palabra), «(80)», una palabra que empieza con un signo borroso y sigue con 8181 («…eses»: si el signo fuera un 2, «meses») y «t6d7830» («tod…e…»). «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes."
+nota_en = "A different key from H. de A.'s: 9 = a, 8 = e, 7 = i, 6 = o (and u in *enseguida*), 1 = s, 0 = d and x = n; t, r, p, g and c are in clear. We worked it out from line 3 and the start of line 4 (*enseguida*, at once; *triste*, sad; *sin*, without; *noticias*, news) and tested it on the rest (see “Reliability and limits”). Misprints: in “x617c79” there is a 1 (s) where the t of *noticia* (news) is needed; in “72pbrt9xt9” the o is a b and the final e a 9 (“importanta”); in “07-29” the final e of *dime* (tell me) is also a 9, and *noticias* is split between two lines with the t twice (“x6t-t7c791”). That 2 is m comes only from *importante* and *dime*: it is not tested. *Paradero* (whereabouts) has the e in clear, and *darse* (to give oneself) the a; *darse* is doubtful because its first letter is hard to see. Unread: “deta-334” (it starts like *deta…*, perhaps *detalles*, details, but 3 and 4 appear in no other word), “(80)”, a word that starts with a blurred sign followed by 8181 (“…eses”: if the sign were a 2, *meses*, months) and “t6d7830” (“tod…e…”). “M. G.” may be the person it is addressed to. It does not say it is a love message: we count it among the love messages because of *triste sin noticias* (sad without news), and that is a deduction. We found no other notice by “F. B.” from 14 to 20 August. 16 August 1910 was a Tuesday."
+
+[[anuncio]]
 n = 54
 fecha = "1911-01-05"
 periodico = "Nuevo Mundo"

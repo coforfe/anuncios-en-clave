@@ -13,7 +13,7 @@
 
 <sub>Imágenes: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 de octubre de 1908, p. 6, CC BY 4.0. El recuadro rojo es nuestro.</sub>
 
-Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **92 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 90 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
+Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les quedaba un recurso: poner un anuncio por palabras y disfrazarlo un poco. Aquí están reunidos los **93 anuncios en clave** que hemos encontrado en la prensa española anterior a la Guerra Civil: 91 leídos y 2 sin leer. Hemos buscado hasta julio de 1936, pero todos los encontrados son de entre 1907 y 1913. De cada uno se da la copia, la lectura y lo que no se entiende.
 
 **Por qué cuesta encontrarlos.** El anuncio ocupa menos del 0,3 % de la página, entre decenas de anuncios por palabras y de reclamos de comercios. No lleva ninguna marca que lo distinga. Y el texto que la máquina de la Biblioteca Nacional ha leído en esa página dice «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: confunde letras y números, así que buscar por palabras falla a menudo. Hay que dar con la página, mirarla y copiar el anuncio a mano.
 
@@ -25,13 +25,13 @@ Por lo que cuentan, sus autores no podían verse ni hablar con libertad. Les que
 2. **[Durante la guerra](guerra.es.md)**, del 18 de julio de 1936 al 1 de abril de 1939: una primera mirada a la prensa, sin ningún mensaje cifrado por ahora. En un capítulo aparte irán los mensajes militares en cifra.
 3. **Después de la guerra.**
 
-> **Qué fiabilidad tienen.** Hemos mirado 91 de los 92 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
+> **Qué fiabilidad tienen.** Hemos mirado 92 de los 93 anuncios en la página digitalizada, ampliada; el de *ABC* solo lo conocemos por un trozo. Las lecturas son de un modelo de Claude y **falta que las revise una persona experta**. No se intenta averiguar quiénes eran los firmantes, que usan iniciales o apodos.
 
 <a id="clave"></a>
 
 ## Cómo están escritos
 
-Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. En *El Liberal* y *El Gran Bufón* hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**. En *Nuevo Mundo* se **cambia cada letra por otra**, corriendo el alfabeto o dándole la vuelta; y en una carta las vocales van en números, **con otros números de relleno**. A finales de 1909, en *El Liberal*, alguien pasa a números **también algunas consonantes** y pone los espacios donde no van. En abril de 1910 añade **cifras entre paréntesis** para otras cuatro consonantes, y en mayo el 6 solo pasa a ser b.
+Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que bastaba con que un familiar o un vecino pasara de largo. En *El Liberal* y *El Gran Bufón* hay dos trucos, solos o juntos: **cambiar las vocales por números** y **escribir al revés**. En *Nuevo Mundo* se **cambia cada letra por otra**, corriendo el alfabeto o dándole la vuelta; y en una carta las vocales van en números, **con otros números de relleno**. A finales de 1909, en *El Liberal*, alguien pasa a números **también algunas consonantes** y pone los espacios donde no van. En abril de 1910 añade **cifras entre paréntesis** para otras cuatro consonantes, y en mayo el 6 solo pasa a ser b. En agosto de 1910, en el mismo periódico, otro anunciante, «F. B.», usa **otros números para las vocales** y escribe la n con una x.
 
 | Clave | Cómo funciona | Ejemplo | Anuncios |
 |:---:|:---|:---:|:---:|
@@ -45,6 +45,7 @@ Son claves muy sencillas. No resistían a un lector con paciencia. Suponemos que
 | **Números 54321 y 6789** | Las vocales como en la de 54321 (5 = a, 4 = e, 3 = i, 2 = o, 1 = u), y además 6 = c, 7 = r, 8 = l y 9 = m. Dos signos raros: (1) = n y 1¦2 (en la imprenta, la fracción ½) = t. Los espacios caen en cualquier sitio. Va mezclado con texto en claro. De septiembre al 4 de octubre, muchas palabras van además al revés. | `9294 (1) 1¦2 2` → momento | 58 a 76 |
 | **Números 54321 y 6789, con paréntesis** | La misma, con cifras solas entre paréntesis para cuatro consonantes: (9) = n, (7) = s, (2) = d y (6) = c. La n ya no es (1). | `(6) 2 (9)` → con | 77 a 82 |
 | **Números 54321 y 6789, con paréntesis y 6 = b** | La de abril, pero el 6 sin paréntesis es b, que vale también v: suenan igual. La c es siempre (6). | `1¦2 75 (9) 635 (7)` → tranvías | 83 a 92 |
+| **Números 9876, 1, 0 y x** | 9 = a, 8 = e, 7 = i, 6 = o (y también u), 1 = s, 0 = d y x = n. Las demás letras van en claro, dentro de la misma palabra. | `tr71t8` → triste | 93 |
 | **Sin descubrir** | Grupos de letras que no salen con ninguna de estas claves ni con otras sencillas que probamos. | — | 31 y 32 |
 
 ### Un ejemplo, paso a paso
@@ -67,7 +68,7 @@ El anuncio [17](#a17) empieza en claro y termina con esto: `Arucol noc oroda t4.
 
 ## Todos los anuncios
 
-Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos, del 29 al 57, los de *Nuevo Mundo*, que vinieron después, y del 58 al 92, la serie de H. de A., la última que ha aparecido.
+Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 son los primeros que encontramos, del 29 al 57, los de *Nuevo Mundo*, que vinieron después, del 58 al 92, la serie de H. de A., y el 93, de «F. B.», el último que ha aparecido.
 
 | N.º | Fecha | Periódico | Firma | De qué trata | Palabras | Qué se lee |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
@@ -156,6 +157,7 @@ Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 so
 | 91 | 27&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«No te verá nadie»](#a91) | 86 | Casi&nbsp;entero |
 | 92 | 28&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«Supuse que estarías peor»](#a92) | 52 | Casi&nbsp;entero |
 | 53 | 28&nbsp;jul&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [«Ese silencio tan inexplicable»](#a53) | 86 | Entero |
+| 93 | 16&nbsp;ago&nbsp;1910 | *El&nbsp;Liberal* | F.&nbsp;B. | [«Triste sin noticias»](#a93) | 18 | Casi&nbsp;entero |
 | 54 | 5&nbsp;ene&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [«Llegaré día cinco»](#a54) | 92 | Casi&nbsp;entero |
 | 55 | 19&nbsp;ene&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [«El verte solo así no satisface»](#a55) | 65 | Entero |
 | 56 | 13&nbsp;abr&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [«Tristezas que siento»](#a56) | 75 | Entero |
@@ -170,14 +172,14 @@ La copia completa está también en [datos/transcripciones.md](datos/transcripci
 
 ## Por tipo de mensaje
 
-**Cartas de amor: 90.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cinco historias que se siguen de un anuncio a otro:
+**Cartas de amor: 91.** No hemos forzado el reparto: todos los que se leen son mensajes de amor. El de *ABC* se pone aquí por el trozo que se conoce. Hay cinco historias que se siguen de un anuncio a otro:
 
 - **El novio de *El Liberal*, 1908-1909** ([3](#a3) a [24](#a24)). Son 22 anuncios en quince meses. Leídos seguidos cuentan una historia: un hombre pasa por delante de una casa esperando que ella se asome, se citan en un sitio que llama S, ella cae enferma, luego él, hay un disgusto serio, y meses después le pide una carta que irá a recoger a medianoche en mitad de la calle. Creemos que es siempre la misma pareja, pero es una deducción: coinciden la clave, el periódico, los lugares (S, C, H) y las frases. Solo 7 de los 22 van firmados, y los 7, por «H. de S.».
 - **H. de A., en *El Liberal*, septiembre de 1909 a junio de 1910** ([67](#a67) a [70](#a70), [65](#a65), [64](#a64), [66](#a66), [71](#a71), [72](#a72), [58](#a58), [73](#a73), [74](#a74), [59](#a59) a [62](#a62), [75](#a75), [63](#a63), [76](#a76), [77](#a77) a [82](#a82), [83](#a83) a [87](#a87) y [88](#a88) a [92](#a92)). 35 anuncios: diecinueve del 14 de septiembre al 31 de diciembre de 1909, el primero cinco semanas después del último de «H. de S.», seis de abril de 1910, cinco de mayo y cinco de junio. De enero a marzo de 1910 la BNE no tiene ejemplares en abierto de *El Liberal*. Escribe sin h («asta», «oi», «elado», «ambriento») y cita dos veces un sitio en claro, «plagran», que no sabemos qué es. Él está enfermo y desesperado. Hablan de un entierro, de unos «dichos», de la boda de una sobrina, de ir al teatro si H va «con capa» y no «con gabán», de una señal con una bandera, de una carta que él quiere entregarle y del bigote que se quemó al rizárselo. El del 31 de diciembre la llama «abuela», habla de un «rorro» y él se llama «abuelastro». En abril de 1910 la clave cambia un poco, pero las frases son las mismas («te adoro con delirio», «con locura», «Siempre»): él se va al campo, le pregunta si se hace «la interesante» y le dice que se prodiga demasiado. En mayo cuenta que la portera no ha visto a nadie, le pide que no salga «viernes y 13» y que tenga cuidado con «tranvías, apreturas y tíos»; dos veces dice que fue «en moto». En junio le dice que se volvió loco con tanto movimiento de «visillos» y que ha tomado una habitación «mientras dure la obra», en un sitio donde «no te verá nadie». Solo uno va firmado, «H. de A.». Puede ser el mismo novio de 1908-1909: el mismo periódico, los mismos números para las vocales y frases parecidas («no me olvides ni un momento», «delirio»), el sitio S y, en los primeros, palabras escritas al revés. Es una deducción.
 - **La carta a Micape, 1913** ([27](#a27) y [28](#a28)). Un hombre que firma «C.» escribe a «Micape» largas cartas partidas en siete u ocho anuncios seguidos. Casi todo va en claro, en estilo de telegrama. Solo pone en números lo que más le compromete o le duele.
 - **C., en *Nuevo Mundo*, 1907** ([29](#a29), [30](#a30) y [57](#a57)). Anuncios casi enteros en clave, firmados «C.» y escritos en femenino. Los de junio y julio van justo debajo de una carta de Radamés; el de agosto, no. Puede que sea ella quien le contesta, pero es una deducción. No hay nada que la una al C. de Micape, que escribe en otro periódico cinco años después. Con la misma clave hay al menos tres anuncios en *ABC* de agosto y septiembre de 1907; el buscador de la BNE da trozos que se leen («volver», «ilusión», «verte», «te quiero con verdadero…»), pero esas páginas solo se ven en la BNE y **no las hemos visto**.
 - **Radamés, en *Nuevo Mundo*, 1908-1911** ([33](#a33) a [48](#a48) y [50](#a50) a [56](#a56)). Son 23 cartas casi todas en claro, con unas pocas palabras en clave: el día en que llegará, una cama, unos pisotones y, sobre todo, las «señalitas» que ella debe poner en sus anuncios, como «un punto después del María de la firma». El buscador encuentra unas 33 cartas firmadas por Radamés entre junio de 1907 y diciembre de 1909, y al menos otras diez de 1910 y 1911; las últimas hablan de una «temporada» y de un palco. Aquí van solo las 23 que tienen clave y hemos visto en la página.
-- **Los otros cinco van sueltos:** [1](#a1), [2](#a2), [25](#a25), [26](#a26) y [49](#a49). El 49 es una carta firmada «Zaragoza» en *Nuevo Mundo*, 1907, con una clave que no sale en ningún otro.
+- **Los otros seis van sueltos:** [1](#a1), [2](#a2), [25](#a25), [26](#a26), [49](#a49) y [93](#a93). El 49 es una carta firmada «Zaragoza» en *Nuevo Mundo*, 1907, con una clave que no sale en ningún otro. El 93 lo firma «F. B.» en *El Liberal* el 16 de agosto de 1910, también con una clave propia: pide a «M. G.» que le diga dónde está y dice que está «triste sin noticias». No dice que sea de amor; es una deducción.
 
 **Sin leer: 2.** Uno de C. de 1908 ([31](#a31)), que solo termina en claro («conseguiremos. Siempre»), y quince grupos de letras sin firma ([32](#a32)).
 
@@ -2687,6 +2689,34 @@ La única palabra en clave es «Aragón».
 
 ---
 
+<a id="a93"></a>
+
+### 93 · 16 de agosto de 1910 · «Triste sin noticias»
+
+**El Liberal**, Madrid, p. 4 (republicano moderado, de izquierda)  
+*Firma: F. B. · Mensaje de amor · Clave: 9876, 1, 0 y x · 18 palabras*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9a65dac3-9c7b-45cc-8e86-78afcaca23e0&amp;page=4"><img src="docs/img/93_1910-08-16.png" alt="Recorte del anuncio en El Liberal, 16 de agosto de 1910"></a><br><sub>Foto: Biblioteca Nacional de España, El Liberal, 16 de agosto de 1910, p. 4, CC BY 4.0; recortada.</sub></p>
+
+**Cómo salió impreso**
+
+```text
+M. G. x617c79(?) 72pbrt9xt9(?) 07-
+29(?) p9r90er6 0ar18(?) 08t9-
+334(?) 8x18g6709, tr71t8 17x x6t-
+t7c791(?) (80)(?) (?)8181(?) 08 t6d7830(?) F. B.
+```
+
+**Qué dice**
+
+> M. G.: Noticia importante. Dime paradero; [?darse] [...] enseguida. Triste sin noticias. [...] [...] de [...]. F. B.
+
+Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»); en «07-29» la e final de «dime» va también con un 9, y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. «Paradero» lleva la e en claro, y «darse», la a; «darse» es dudosa porque la primera letra se ve mal. Sin leer: «deta-334» (empieza como «deta…», quizá «detalles», pero el 3 y el 4 no salen en ninguna otra palabra), «(80)», una palabra que empieza con un signo borroso y sigue con 8181 («…eses»: si el signo fuera un 2, «meses») y «t6d7830» («tod…e…»). «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes.
+
+➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a65dac3-9c7b-45cc-8e86-78afcaca23e0&page=4) · [↑ Todos los anuncios](#todos)
+
+---
+
 <a id="a54"></a>
 
 ### 54 · 5 de enero de 1911 · «Llegaré día cinco»
@@ -2955,7 +2985,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 | *La Correspondencia de España* | Noticia de 1896 | 1859‑1925 | Informativa, monárquica, sin partido | Centro |
 | *El Nacional* | Noticia de 1896 | 1894‑1934 | No hemos encontrado fuente | Sin datos |
 | *Nuevo Mundo* | 29 | 1895‑1933 | Revista gráfica de actualidad y entretenimiento; la ficha no le da línea política | Sin datos |
-| *El Liberal* | 60 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
+| *El Liberal* | 61 | 1879‑1939 | Republicana moderada, contra los conservadores de Maura | Izquierda moderada |
 | *ABC* | 1 | Desde&nbsp;1903 | Monárquica y conservadora | Derecha |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humor y sátira contra el poder, sin partido declarado | Crítico, sin partido |
 
@@ -2975,12 +3005,13 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 
 ## Fiabilidad y límites
 
-- **Comprobado.** Los 91 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 4.119 palabras impresas, 23 están sin leer y 57 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
+- **Comprobado.** Los 92 anuncios que tienen copia se han leído en la página, ampliada. Un [programa](analisis/comprobar_lecturas.py) aplica la clave a la copia y confirma que sale la lectura, palabra por palabra. De 4.119 palabras impresas, 23 están sin leer y 57 se leen como errata o con otra grafía. Eso prueba que la lectura sale de la copia, no que la copia sea perfecta.
 - **Las claves de *Nuevo Mundo*, probadas aparte.** Antes de buscar cada clave dejamos aparte unas palabras y no las usamos para sacarla. Con la clave ya cerrada, las de Radamés dieron «punto», «María», «firma», «reclamo» y «semanario»: las cinco encajan en su frase. Ninguna de las otras 109 claves del mismo tipo acierta más de una. Cuatro cartas más, que solo miramos en la imagen después, dieron con la misma clave «iré», «anónimo» y «central». Las de C. dieron «vuelvas», «enfadarte», «renacida» y «calma». La quinta da «litomio»; después, Cyphersolver propuso leerla «Lito mío» ([aviso 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)) y la damos como dudosa. Una tercera carta de C. ([57](#a57)), encontrada después, sale entera con la misma clave: sus nueve palabras en clave, letra a letra. Las pruebas las repite este [programa](analisis/leer_radames.py), que usa como muestra de castellano el *Quijote* del Proyecto Gutenberg.
 - **Radamés en 1910 y 1911, sin tocar la clave.** Estas siete cartas aparecieron después y no se usaron para sacar la clave. De sus 18 palabras en clave, 12 salen limpias, como «rayitas», «fecha», «cinco», «llegaré» o «Aragón». Otras cuatro salen con una letra de diferencia, que explicamos en cada ficha. Quedan dos dudosas: «Vejer», que parece un nombre, y «mimín».
 - **La clave de Zaragoza (49) es la menos probada.** Es una sola carta y corta. La sacamos con sus ocho primeras palabras en clave y después leímos las doce siguientes sin cambiarla. Pero esas doce las habíamos visto al copiar: no se apartaron antes. Un [programa](analisis/leer_zaragoza.py) lo repite. Con las doce, la clave da 8 palabras que están en el *Quijote*; la mejor de las otras 119 maneras de repartir las vocales da 7. Las claves 54321 y 12345 no dan ninguna de las 20. El margen es corto porque las palabras cortas, como «el», «ella» o «ven», salen también con otras claves.
 - **La clave de H. de A. (58 a 92), probada aparte.** La sacamos con cuatro anuncios de diciembre ([59](#a59) a [62](#a62)) y la dejamos escrita. Después la probamos sin tocarla con otros dos: el del 30 de diciembre ([63](#a63)), copiado antes de tener la clave, que no sirvió para sacar ningún signo, y el del 26 de noviembre ([58](#a58)), que encontramos ya con la clave escrita. Salen «entierro», «dichos», «va con capa», «con gabán», «con locura», «o más que tú» y «la niebla». Un [programa](analisis/leer_hda.py) lo repite: en esos dos anuncios, el 71 % de las letras forma palabras del *Quijote* de tres letras o más; con 1000 claves al azar de los mismos signos, la media es el 5 % y la mejor, el 28 %. Hay erratas de imprenta, explicadas en cada ficha: cuatro veces un 6 donde hace falta una a, y algún signo suelto. Después de publicar aparecieron tres más. El del 20 de octubre ([64](#a64)) y el del 23 ([66](#a66)) salen con la clave sin tocar («cure», «con locura», «salir cuando», «estoi desesperado»); de 1000 claves al azar, ninguna los iguala. El del 4 de octubre ([65](#a65)) tiene además palabras al revés: con la clave, y dejando que cada palabra vaya derecha o al revés, el 85 % de las letras forma palabras (el 46 % si no se deja); con 1000 claves al azar y la misma libertad, la mejor llega al 49 %. En los otros anuncios de la serie, dejar dar la vuelta sube como mucho 11 puntos; en este, 39. Luego probamos la vuelta, con la prueba escrita antes, en cuatro anuncios de septiembre que no se usaron para formularla ([67](#a67) a [70](#a70)): con la clave, el 75 % de sus letras forma palabras (el 46 % sin dar la vuelta); de 1000 claves al azar con la misma libertad, la mejor llega al 47 %. La vuelta pasa la prueba. Las lecturas del 65 y de los de septiembre siguen siendo en parte: hay grupos sin leer y signos que no cuadran. Al repasar noviembre y diciembre con un detector nuevo aparecieron seis más ([71](#a71) a [76](#a76)), que no se usaron para nada: con la clave sin tocar, el 66 % de sus letras forma palabras; con 1000 claves al azar, la media es el 5 % y la mejor, el 26 %. Llevan las mismas erratas de imprenta, explicadas en cada ficha. En abril de 1910 aparecieron seis más con cuatro signos nuevos: cifras solas entre paréntesis. Los sacamos de uno solo, el del 3 de abril ([77](#a77)): (9) = n, (7) = s, (2) = d y (6) = c. Los otros cinco ([78](#a78) a [82](#a82)) los copiamos después de escribir la clave: con ella, el 57 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 30 %. Si los paréntesis se leen como la cifra de 1909 que llevan dentro, baja al 35 %. La prueba estaba escrita antes de medir. En mayo de 1910 el detector encontró cinco más ([83](#a83) a [87](#a87)). Con la clave de abril sin tocar, el 64 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 28 %. En el del 7 de mayo ([84](#a84)) tres palabras piden que el 6 sin paréntesis sea b y no c: «tranbía», «abiertos» y «buenos». En abril ya había dos 6 así, apuntados como erratas ([80](#a80) y [82](#a82)). Lo probamos, con la prueba escrita antes, en los tres anuncios encontrados después ([85](#a85) a [87](#a87)): de las 25 letras, la que más palabras da para el 6 suelto es la v, con el 72 %; la c, la de 1909, da el 61 %. La b queda más abajo porque el *Quijote* escribe con v «tranvía», «olvides» o «veamos». Para H. de A. son la misma letra: escribe «abisto» por «ha visto». En junio de 1910 el detector encontró cinco más ([88](#a88) a [92](#a92)), que copiamos de la página antes de medir. Con la clave de mayo sin tocar, el 66 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 31 %. La prueba estaba escrita antes de medir.
-- **Entero o casi.** 51 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 38 palabras dudosas, marcadas con [?].
+- **La clave de F. B. (93), probada en parte.** Es un solo anuncio, así que la probamos dentro de él. Escribimos la clave solo con la línea 3 y el principio de la 4 («enseguida», «triste», «sin», «noticias») y la aplicamos sin tocarla al resto. El resto no estaba tapado: lo habíamos visto al copiarlo. Un [programa](analisis/leer_fb.py) lo mide: en el resto, el 44 % de las letras forma palabras del *Quijote* de tres letras o más; con 1000 claves al azar de los mismos signos, la media es el 5 % y la mejor, el 32 %. La prueba estaba escrita antes de medir. Salen «paradero», «darse» y «de»; «noticia», «importante» y «dime» llevan erratas. Tres cifras, el 2, el 3 y el 4, solo salen en palabras sin probar o sin leer.
+- **Entero o casi.** 51 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 39 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. Que H. de A. sea el mismo novio, y qué son los «dichos». En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.

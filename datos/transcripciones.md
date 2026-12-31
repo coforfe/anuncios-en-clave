@@ -1470,6 +1470,23 @@ Nada sé de ti, más sino que vas ir paseo iñical con cuñado. Me causa tristez
 
 La única palabra en clave es «Aragón».
 
+## 93. 1910-08-16, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9a65dac3-9c7b-45cc-8e86-78afcaca23e0&page=4) · Clave: vocales 9=a 8=e 7=i 6=o (y u); 1=s 0=d x=n; el resto en claro · Firma: F. B.
+
+```text
+M. G. x617c79(?) 72pbrt9xt9(?) 07-
+29(?) p9r90er6 0ar18(?) 08t9-
+334(?) 8x18g6709, tr71t8 17x x6t-
+t7c791(?) (80)(?) (?)8181(?) 08 t6d7830(?) F. B.
+```
+
+**Lectura.** M. G.: Noticia importante. Dime paradero; [?darse] [...] enseguida. Triste sin noticias. [...] [...] de [...]. F. B.
+
+Leído como errata o con otra grafía: `x617c79` → «noticia»; `72pbrt9xt9` → «importante»; `0729` → «dime»; `x6tt7c791` → «noticias».
+
+Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»); en «07-29» la e final de «dime» va también con un 9, y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. «Paradero» lleva la e en claro, y «darse», la a; «darse» es dudosa porque la primera letra se ve mal. Sin leer: «deta-334» (empieza como «deta…», quizá «detalles», pero el 3 y el 4 no salen en ninguna otra palabra), «(80)», una palabra que empieza con un signo borroso y sigue con 8181 («…eses»: si el signo fuera un 2, «meses») y «t6d7830» («tod…e…»). «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes.
+
 ## 54. 1911-01-05, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés

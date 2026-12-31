@@ -13,6 +13,7 @@ CLAVE = {
     "hda": dict(zip("54321", "aeiou")) | dict(zip("6789", "crlm")) | {"¹": "n", "²": "t"},   # H. de A. (1909)
     "hda10": dict(zip("54321", "aeiou")) | dict(zip("6789", "crlm")) | {"¹": "n", "²": "t", "ˢ": "s", "ᵈ": "d", "ᶜ": "c"},   # H. de A. (abril de 1910)
     "hda10b": dict(zip("54321", "aeiou")) | dict(zip("6789", "brlm")) | {"¹": "n", "²": "t", "ˢ": "s", "ᵈ": "d", "ᶜ": "c"},  # mayo de 1910: el 6 suelto es b (y v)
+    "fb": dict(zip("98761", "aeios")) | {"0": "d", "x": "n"},   # F. B. (agosto de 1910): el 6 vale o y u
     "reves": {},
     "radames": {},
     "invertido": {},
@@ -121,7 +122,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 93)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 94)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:
@@ -137,6 +138,8 @@ def main():
             da, dice = [p.replace("ñ", "n") for p in da], [p.replace("ñ", "n") for p in dice]
         if a["sistema"] == "hda10b":                  # y en mayo de 1910 la v con el mismo signo que la b
             da, dice = [p.replace("v", "b") for p in da], [p.replace("v", "b") for p in dice]
+        if a["sistema"] == "fb":                      # F. B. escribe la o y la u con el mismo 6
+            da, dice = [p.replace("u", "o") for p in da], [p.replace("u", "o") for p in dice]
         for v in (da, dice):                          # palabras que hoy se escriben juntas o separadas
             s = " ".join(v).replace("en seguida", "enseguida").replace("a menudo", "amenudo")
             s = re.sub(r"\bpor que\b", "porque", s).replace("a pesar", "apesar")

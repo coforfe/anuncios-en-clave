@@ -11,6 +11,7 @@ SISTEMA = {"B": "vocales 5=a 4=e 3=i 2=o 1=u, y al revés", "A": "vocales 1=a 2=
            "invertido": "alfabeto invertido de 25 letras, sin k ni w (a=z, b=y…)", "desconocida": "sin descubrir",
            "nulas": "vocales 5=a 6=e 7=i 8=o 9=u; 1, 2, 3 y 4 de relleno, sin valor",
            "hda": "vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar",
+           "fb": "vocales 9=a 8=e 7=i 6=o (y u); 1=s 0=d x=n; el resto en claro",
            "hda10": "vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar",
            "hda10b": "vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar"}
 raiz = pathlib.Path(sys.argv[1])
@@ -52,4 +53,4 @@ for a in datos:
 
 serie = [a for a in datos if a["grupo"] == "serie"]
 print(len(datos), "anuncios;", len(serie), "de la serie 1908-09;", sum(bool(a["texto"]) for a in datos), "vistos en la página")
-assert len(datos) == 92 and len(serie) == 22 and len({a["n"] for a in datos}) == 92
+assert len(datos) == 93 and len(serie) == 22 and len({a["n"] for a in datos}) == 93
