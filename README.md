@@ -1813,7 +1813,7 @@ As in number 46, the only word in cipher is *pisotón*, which was already known.
 ```text
 Contrarió mucho que no S,
 no lo esperaba, mientras no
-la acostumbres s6837615(1)d2
+la acostumbres s5837615(1)d2
 te convenga iremos de mal en
 peor, ella cuando quiere y tú
 no pides explicaciones. Cuan-
@@ -1836,7 +1836,7 @@ ejemplo.
 >
 > *It upset me greatly that there was no S; I did not expect it. Until you get her used to [your] going out when it suits you, we will go from bad to worse: she, when she wants, and you ask for no explanations. When L has nothing to do, in eight days there will be no theatre. You did not do this even in the bad times; it is true that now you make up for it by writing to me. I am desperate. If they try to besiege my will, to force my hand, I would quarrel even with my own family; but my will and my love have no equal.*
 
-It turned up in the October sweep, with the key already written down, and reads with it untouched. The cipher groups give *salir cuando* (going out when), *estoi desesperado* (I am desperate), *reñiría asta con los míos* (I would quarrel even with my own family) and *y mi cariño* (and my love). Three times there is a 6 where an a is needed, the misprint we already know from 60 and 62: “s6837” (*salir*), “…p476d2” (*desesperado*) and “…6s1¦2” (*asta*). The first sign of “3936573” is not clear. S and L are in clear: S was already a place in the series of “H. de S.”, and L also appears in 64. *Hacer la forzosa* is to force someone's hand. We do not know who “she” is.
+It turned up in the October sweep, with the key already written down, and reads with it untouched. The cipher groups give *salir cuando* (going out when), *estoi desesperado* (I am desperate), *reñiría asta con los míos* (I would quarrel even with my own family) and *y mi cariño* (and my love). Twice there is a 6 where an a is needed, the misprint we already know from 60 and 62: “…p476d2” (*desesperado*) and “…6s1¦2” (*asta*). In *salir* we had copied another 6, but it is a 5 (in the BNE viewer, pixel by pixel, on 31 December 2026, prompted by Cyphersolver, issue 5438): it has the flat bar and, below it, only the stem, like the 5 of *cuando* in the same line. In the other two the type is broken and cannot be decided. The first sign of “3936573” is not clear. S and L are in clear: S was already a place in the series of “H. de S.”, and L also appears in 64. *Hacer la forzosa* is to force someone's hand. We do not know who “she” is.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a161cdea-b16d-4d66-9469-87e8daae9b22&page=6) · [↑ All the notices](#todos)
 
@@ -2246,9 +2246,9 @@ cosas. No sabes lo que me ale-
 gro y deseo que 4872772 sea
 95sd36h2s2 que 824ss15b1485s-
 1¦2 72. Domingo p739475385s
-9 por si L puede 37593s6(?), es
+9 por si L puede 37593s5, es
 decir S. S349p74 1¦2 13262 (1)
-1¦2 2d6485895(?).
+1¦2 2d5485895.
 ```
 
 **What it says**
@@ -2257,7 +2257,7 @@ decir S. S349p74 1¦2 13262 (1)
 >
 > *Grandma!! Were it not for the grief the circumstances bring, I would tell you many things. You cannot imagine how glad I am, and I hope the baby will be happier than his step-grandfather is. Sunday, first and at 9, in case L can go to mass, that is, S. Ever yours with all my soul.*
 
-It turned up in the sweep with `cifn2()` (11 and 8 points) and `cifn()`; `cif()` did not flag it. The 5 and the ¡¡ are large initials. With the key untouched it gives *abuela* (grandma), *el rorro* (the baby), *más dichoso* (happier), *lo es su abuelastro* (his step-grandfather is), *primera y las* (first and at), *siempre* (ever) and *tuyo con* (yours with). Two groups have the usual 6 for 5 and are given as misprints: “37593s6” (*ir a misa*, go to mass) and “2d6485895” (*oda el alma*: *toda el alma*, all my soul). The S of “S349p74” looks like an 8 but is the capital S in clear: H. de A. writes the s in clear. The 9 of “las 9” is in clear. *Rorro* is a babe in arms. She is “grandma” and he is “step-grandfather”. We do not know who L or S are, or which circumstances he means. It is the last one of 1909 we have found.
+It turned up in the sweep with `cifn2()` (11 and 8 points) and `cifn()`; `cif()` did not flag it. The 5 and the ¡¡ are large initials. With the key untouched it gives *abuela* (grandma), *el rorro* (the baby), *más dichoso* (happier), *lo es su abuelastro* (his step-grandfather is), *primera y las* (first and at), *siempre* (ever) and *tuyo con* (yours with). In “37593s5” (*ir a misa*, go to mass) and “2d5485895” (*toda el alma*, all my soul) we had copied a 6 for 5 and given it as a misprint. Both are 5s (in the BNE viewer, pixel by pixel, on 31 December 2026, prompted by Cyphersolver, issue 5438): a wide flat bar on top and, below it, only the stem, like the 5 of *alma*; the 6 of *con*, in the line above, starts with an arc and has its ball on the right. The S of “S349p74” looks like an 8 but is the capital S in clear: H. de A. writes the s in clear. The 9 of “las 9” is in clear. *Rorro* is a babe in arms. She is “grandma” and he is “step-grandfather”. We do not know who L or S are, or which circumstances he means. It is the last one of 1909 we have found.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=48349f0c-d056-4b06-903d-1bdadc136f0f&page=4) · [↑ All the notices](#todos)
 
@@ -2337,7 +2337,7 @@ Aprovecho un momento des-
 pués de comer para poner
 te esto, repitiendo una vez
 más 823 (9) 94 (9) (7) 2 (2) 4 93
-(6) 573 (9) 2, 743 (9) 6(?) (2) ,493-
+(6) 573 (9) 2, 743 (9) 5 (2) ,493-
 5(?)895.
 ```
 
@@ -2347,7 +2347,7 @@ más 823 (9) 94 (9) (7) 2 (2) 4 93
 >
 > *I am taking a moment after lunch to write you this, telling you once more how immense my love is, queen of my soul.*
 
-It is the first one of April 1910. The A is a large two-line initial. The vowels and the consonants 6, 7, 8 and 9 are those H. de A. used in 1909, but four new signs appear: single digits in brackets. From the sense, (9) is n, (7) is s, (2) is d and (6) is c: this gives *lo inmenso de mi cariño* (how immense my love is) and *reina de mi alma* (queen of my soul). In 1909 the n was “(1)”. These four signs come from this same notice, so they are not tested here: the test is in the next five ([78](#a78) to [82](#a82)). The sign before “(2)” is hard to see; it looks like a 6 and an a is needed: it is the series' usual misprint of 6 for 5. The notice above it, signed “F. F.”, is in clear.
+It is the first one of April 1910. The A is a large two-line initial. The vowels and the consonants 6, 7, 8 and 9 are those H. de A. used in 1909, but four new signs appear: single digits in brackets. From the sense, (9) is n, (7) is s, (2) is d and (6) is c: this gives *lo inmenso de mi cariño* (how immense my love is) and *reina de mi alma* (queen of my soul). In 1909 the n was “(1)”. These four signs come from this same notice, so they are not tested here: the test is in the next five ([78](#a78) to [82](#a82)). We had copied the sign before “(2)” as a 6, a misprint for 5. It is a 5 (in the BNE viewer, pixel by pixel, on 31 December 2026, prompted by Cyphersolver, issue 5438): a flat bar on top, then only the stem for four rows and then the bowl, like the 5 of *cariño*; the 6 of “(6)” starts at the top right with an arc. The notice above it, signed “F. F.”, is in clear.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0f4422f5-f11a-487e-9741-6ab34bc2d3d7&page=4) · [↑ All the notices](#todos)
 
@@ -2588,16 +2588,16 @@ arriba porque el otro con
 9582 y con tanta (2) 4 (7) 4 (7)
 p475 (6) 32 (9) 4 (9) 4(?) 5895 (6)
 292 59274 (9) 48 corazón. No te
-...(?) de 614 (9) 2 (7) 93(?) (2)(?) 2(?) (7)(?).
+...(?) de 614 (9) 2 (7) 92 (2) 2 (7).
 ```
 
 **What it says**
 
-> 8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos [...].
+> 8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos modos.
 >
-> *8th. On the upper tram, because the other one, with its windows open, is far too exposed. H., unwell, and with as much despair in the soul as love in the heart. Do not [...] of good [...].*
+> *8th. On the upper tram, because the other one, with its windows open, is far too exposed. H., unwell, and with as much despair in the soul as love in the heart. Do not [...] of good manners.*
 
-The large initial, with a raised “ª”, looks like an 8 with its top stroke broken; it may be another digit. With the April key untouched come “en el tran-ia”, *cristales* (windows), *malo* (unwell), *desesperación* (despair), *alma* (soul), *como amor en el* (as love in the) and “-uenos”. The three missing words need the bare 6 to stand for b: “tranbía” (*tranvía*, tram), *abiertos* (open) and *buenos* (good). In “en e alma” the 8 of *el* is missing. The first word of the last line is badly printed and cannot be read, and “93 (2) 2 (7)” gives “midos”: we cannot read it (*modos*, manners, would need a 2 where a 3 is seen). The H, in clear, may be the initial of the writer.
+The large initial, with a raised “ª”, looks like an 8 with its top stroke broken; it may be another digit. With the April key untouched come “en el tran-ia”, *cristales* (windows), *malo* (unwell), *desesperación* (despair), *alma* (soul), *como amor en el* (as love in the) and “-uenos”. The three missing words need the bare 6 to stand for b: “tranbía” (*tranvía*, tram), *abiertos* (open) and *buenos* (good). In “en e alma” the 8 of *el* is missing. The first word of the last line is badly printed and cannot be read, and in “92 (2) 2 (7)” we had copied 3 for 2 (“midos”). It is a 2 (in the BNE viewer, pixel by pixel, on 31 December 2026, prompted by Cyphersolver, issue 5438), as Cyphersolver reads it: on this page the lower part of a 2 is solid (diagonal and base), like the 2 of *de* in the same line, while a 3 has a hole there. It reads *de buenos modos* (of good manners). The H, in clear, may be the initial of the writer.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=df45e870-153c-4524-b818-1c064bba9fd4&page=4) · [↑ All the notices](#todos)
 
@@ -2660,7 +2660,7 @@ muy bien (6) 2 (9) p4 732 (2) 3
 ñana (9) 2 (7) 58g 5 (7) 6347 (9)(?)
 4 (7) 3 (13). ¿Te parece que (9)
 2 (7) 645 92 (7) 4 (7) 4(?) (7) 565(?) (2)
-2 con mucho (6) 13 (7)(?) 5 (2)
+2 con mucho (6) 13 (2) 5 (2)
 3(?)?; 1¦2 45 (2) 272.
 ```
 
@@ -2670,7 +2670,7 @@ muy bien (6) 2 (9) p4 732 (2) 3
 >
 > *I have had no answer to the notice. The concierge says she has not seen anyone, nor H. either, between 1st and 2nd. By the way, that [...] from a distance, and I covered him up well with a newspaper. 2nd was by motorbike. Do not go out tomorrow: Friday the 13th. What do you think of our meeting this Saturday, with great care? I adore you.*
 
-The N is a large initial. With the April key untouched come *al anuncio* (to the notice), *la portera* (the concierge), *desde distancia* (from a distance), *le tape* (I covered him), *con periódico* (with a newspaper), *en moto* (by motorbike), *no salgas* (do not go out), “nos -eamos” and *te adoro* (I adore you). With the bare 6 as b come “abisto” (*ha visto*, has seen, without the h, like “asta” and “oi” in 1909), “biernes” (*viernes*, Friday) and “beamos” (*veamos*, let us see each other). 12 May 1910 was a Thursday: “tomorrow” is Friday the 13th. “52” has no brackets where “5 (2)”, *a nadie* (anyone), is needed. In “es e sábado” the 1¦2 of *este* (this) is missing. “(6) 13 (7) 5 (2) 3” gives “cuisadi”: we read *cuidado* (care), which needs (2) where (7) is seen and 2 where 3 is seen. “63asp” begins with “bi” (*vi*, I saw); we cannot read the rest. “2nd was by motorbike” repeats the words of notice 85.
+The N is a large initial. With the April key untouched come *al anuncio* (to the notice), *la portera* (the concierge), *desde distancia* (from a distance), *le tape* (I covered him), *con periódico* (with a newspaper), *en moto* (by motorbike), *no salgas* (do not go out), “nos -eamos” and *te adoro* (I adore you). With the bare 6 as b come “abisto” (*ha visto*, has seen, without the h, like “asta” and “oi” in 1909), “biernes” (*viernes*, Friday) and “beamos” (*veamos*, let us see each other). 12 May 1910 was a Thursday: “tomorrow” is Friday the 13th. “52” has no brackets where “5 (2)”, *a nadie* (anyone), is needed. In “es e sábado” the 1¦2 of *este* (this) is missing. In “(6) 13 (2) 5 (2) 3” we had copied (7) for (2). It is (2) (in the BNE viewer, pixel by pixel, on 31 December 2026, prompted by Cyphersolver, issue 5438): a ball at the top left, a diagonal and a flat base. The last sign, at the start of the next line, is still doubtful between 3 and 2: we read *cuidado* (care) with one misprint. “63asp” begins with “bi” (*vi*, I saw); we cannot read the rest. “2nd was by motorbike” repeats the words of notice 85.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5268eabc-9c40-404c-8112-9e1560e2a5d6&page=4) · [↑ All the notices](#todos)
 

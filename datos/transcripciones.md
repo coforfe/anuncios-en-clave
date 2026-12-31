@@ -844,7 +844,7 @@ Como en la ficha 46, la única palabra en clave es «pisotón», que ya se conoc
 ```text
 Contrarió mucho que no S,
 no lo esperaba, mientras no
-la acostumbres s6837615(1)d2
+la acostumbres s5837615(1)d2
 te convenga iremos de mal en
 peor, ella cuando quiere y tú
 no pides explicaciones. Cuan-
@@ -863,9 +863,9 @@ ejemplo.
 
 **Lectura.** Contrarió mucho que no S, no lo esperaba. Mientras no la acostumbres [a] salir cuando te convenga, iremos de mal en peor: ella, cuando quiere, y tú no pides explicaciones. Cuando L no tenga que hacer, en ocho días no habrá teatro. No has hecho esto ni en los tiempos malos; es verdad que ahora lo remedias escribiéndome. Estoi desesperado. Si intentan sitiar mi voluntad, hacerme la forzosa, reñiría asta con los míos; pero mi voluntad y mi cariño no tienen ejemplo.
 
-Leído como errata o con otra grafía: `s6837615(1)d2` → «salir cuando»; `23d4s4sp476d2` → «oi desesperado»; `37356s1¦2` → «iría ast».
+Leído como errata o con otra grafía: `23d4s4sp476d2` → «oi desesperado»; `37356s1¦2` → «iría ast».
 
-Salió en el barrido de octubre, con la clave ya escrita, y se lee con ella sin tocarla. Los grupos en clave dan «salir cuando», «estoi desesperado», «reñiría asta con los míos» y «y mi cariño». Tres veces hay un 6 donde hace falta una a, la errata que ya conocemos del 60 y del 62: «s6837» (salir), «…p476d2» (desesperado) y «…6s1¦2» (asta). El primer signo de «3936573» no se ve bien. S y L van en claro: S ya era un sitio en la serie de «H. de S.», y L sale también en el 64. «Hacer la forzosa» es obligar a alguien a algo. No sabemos quién es «ella».
+Salió en el barrido de octubre, con la clave ya escrita, y se lee con ella sin tocarla. Los grupos en clave dan «salir cuando», «estoi desesperado», «reñiría asta con los míos» y «y mi cariño». Dos veces hay un 6 donde hace falta una a, la errata que ya conocemos del 60 y del 62: «…p476d2» (desesperado) y «…6s1¦2» (asta). En «salir» habíamos copiado otro 6, pero es un 5 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): tiene la barra plana y, debajo, solo el asta, como el 5 de «cuando» en la misma línea. En los otros dos el tipo está roto y no se decide. El primer signo de «3936573» no se ve bien. S y L van en claro: S ya era un sitio en la serie de «H. de S.», y L sale también en el 64. «Hacer la forzosa» es obligar a alguien a algo. No sabemos quién es «ella».
 
 ## 71. 1909-11-10, *El Liberal*, p. 4
 
@@ -1102,16 +1102,14 @@ cosas. No sabes lo que me ale-
 gro y deseo que 4872772 sea
 95sd36h2s2 que 824ss15b1485s-
 1¦2 72. Domingo p739475385s
-9 por si L puede 37593s6(?), es
+9 por si L puede 37593s5, es
 decir S. S349p74 1¦2 13262 (1)
-1¦2 2d6485895(?).
+1¦2 2d5485895.
 ```
 
 **Lectura.** ¡¡Abuela!! Si no tuviera la pena propia de las circunstancias, te diría muchas cosas. No sabes lo que me alegro, y deseo que el rorro sea más dichoso que lo es su abuelastro. Domingo, primera y las 9, por si L puede ir a misa, es decir, S. Siempre tuyo con toda el alma.
 
-Leído como errata o con otra grafía: `37593s6` → «ir a misa»; `2d6485895` → «oda el alma».
-
-Salió en el repaso con `cifn2()` (11 y 8 puntos) y `cifn()`; `cif()` no. El 5 y los ¡¡ son iniciales grandes. Con la clave sin tocar salen «abuela», «el rorro», «más dichoso», «lo es su abuelastro», «primera y las», «siempre» y «tuyo con». Dos grupos llevan el 6 por 5 de siempre y se dan como errata: «37593s6» (ir a misa) y «2d6485895» (oda el alma: toda el alma). La S de «S349p74» parece un 8, pero es la S mayúscula en claro: H. de A. escribe la s en claro. El 9 de «las 9» va en claro. «Rorro» es el niño de pecho. Ella es «abuela» y él, «abuelastro». No sabemos quiénes son L ni S, ni de qué circunstancias habla. Es el último de 1909 que hemos encontrado.
+Salió en el repaso con `cifn2()` (11 y 8 puntos) y `cifn()`; `cif()` no. El 5 y los ¡¡ son iniciales grandes. Con la clave sin tocar salen «abuela», «el rorro», «más dichoso», «lo es su abuelastro», «primera y las», «siempre» y «tuyo con». En «37593s5» (ir a misa) y «2d5485895» (toda el alma) habíamos copiado un 6 por 5 y lo dábamos como errata. Son dos 5 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): barra plana y ancha arriba y, debajo, solo el asta, como el 5 de «alma»; el 6 de «con», en la línea de encima, empieza en arco y tiene la bola a la derecha. La S de «S349p74» parece un 8, pero es la S mayúscula en claro: H. de A. escribe la s en claro. El 9 de «las 9» va en claro. «Rorro» es el niño de pecho. Ella es «abuela» y él, «abuelastro». No sabemos quiénes son L ni S, ni de qué circunstancias habla. Es el último de 1909 que hemos encontrado.
 
 ## 50. 1910-01-13, *Nuevo Mundo*, p. 38
 
@@ -1148,15 +1146,13 @@ Aprovecho un momento des-
 pués de comer para poner
 te esto, repitiendo una vez
 más 823 (9) 94 (9) (7) 2 (2) 4 93
-(6) 573 (9) 2, 743 (9) 6(?) (2) ,493-
+(6) 573 (9) 2, 743 (9) 5 (2) ,493-
 5(?)895.
 ```
 
 **Lectura.** Aprovecho un momento después de comer para ponerte esto, repitiendo una vez más lo inmenso de mi cariño, reina de mi alma.
 
-Leído como errata o con otra grafía: `6` → «a».
-
-Es el primero de abril de 1910. La A es una inicial grande de dos líneas. Las vocales y las consonantes 6, 7, 8 y 9 son las de H. de A. en 1909, pero salen cuatro signos nuevos: cifras solas entre paréntesis. Por el sentido, (9) es n, (7) es s, (2) es d y (6) es c: así salen «lo inmenso de mi cariño» y «reina de mi alma». En 1909 la n era «(1)». Estos cuatro signos salen de este mismo anuncio, así que aquí no están probados: la prueba es en los cinco siguientes ([78](#a78) a [82](#a82)). El signo que va delante de «(2)» se ve mal; parece un 6 y hace falta una a: es la errata 6 por 5 de la serie. El anuncio de encima, firmado «F. F.», va en claro.
+Es el primero de abril de 1910. La A es una inicial grande de dos líneas. Las vocales y las consonantes 6, 7, 8 y 9 son las de H. de A. en 1909, pero salen cuatro signos nuevos: cifras solas entre paréntesis. Por el sentido, (9) es n, (7) es s, (2) es d y (6) es c: así salen «lo inmenso de mi cariño» y «reina de mi alma». En 1909 la n era «(1)». Estos cuatro signos salen de este mismo anuncio, así que aquí no están probados: la prueba es en los cinco siguientes ([78](#a78) a [82](#a82)). El signo que va delante de «(2)» lo habíamos copiado como 6, errata por 5. Es un 5 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): barra plana arriba, debajo solo el asta durante cuatro filas y luego la panza, como el 5 de «cariño»; el 6 de «(6)» empieza arriba a la derecha, en arco. El anuncio de encima, firmado «F. F.», va en claro.
 
 ## 78. 1910-04-17, *El Liberal*, p. 4
 
@@ -1289,14 +1285,14 @@ arriba porque el otro con
 9582 y con tanta (2) 4 (7) 4 (7)
 p475 (6) 32 (9) 4 (9) 4(?) 5895 (6)
 292 59274 (9) 48 corazón. No te
-...(?) de 614 (9) 2 (7) 93(?) (2)(?) 2(?) (7)(?).
+...(?) de 614 (9) 2 (7) 92 (2) 2 (7).
 ```
 
-**Lectura.** 8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos [...].
+**Lectura.** 8.ª En el tranvía de arriba, porque el otro, con cristales abiertos, está muy descarado. H., malo, y con tanta desesperación en el alma como amor en el corazón. No te [...] de buenos modos.
 
 Leído como errata o con otra grafía: `4` → «el».
 
-La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y «93 (2) 2 (7)» da «midos»: no lo sabemos leer («modos» pediría un 2 donde se ve un 3). La H, en claro, quizá es la inicial de quien firma.
+La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y en «92 (2) 2 (7)» habíamos copiado 3 por 2 («midos»). Es un 2 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438), como lee Cyphersolver: en esta página la parte baja del 2 es maciza (diagonal y base), como en el 2 de «de» en la misma línea, y la del 3 tiene un hueco. Se lee «de buenos modos». La H, en claro, quizá es la inicial de quien firma.
 
 ## 85. 1910-05-08, *El Liberal*, p. 4
 
@@ -1335,15 +1331,15 @@ muy bien (6) 2 (9) p4 732 (2) 3
 ñana (9) 2 (7) 58g 5 (7) 6347 (9)(?)
 4 (7) 3 (13). ¿Te parece que (9)
 2 (7) 645 92 (7) 4 (7) 4(?) (7) 565(?) (2)
-2 con mucho (6) 13 (7)(?) 5 (2)
+2 con mucho (6) 13 (2) 5 (2)
 3(?)?; 1¦2 45 (2) 272.
 ```
 
 **Lectura.** No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos este sábado con mucho cuidado? Te adoro.
 
-Leído como errata o con otra grafía: `52` → «ad»; `4` → «te»; `(7)` → «d»; `3` → «o».
+Leído como errata o con otra grafía: `52` → «ad»; `4` → «te»; `3` → «o».
 
-La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». «(6) 13 (7) 5 (2) 3» da «cuisadi»: leemos «cuidado», que pide (2) donde se ve (7) y 2 donde se ve 3. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
+La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». En «(6) 13 (2) 5 (2) 3» habíamos copiado (7) por (2). Es (2) (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): bola arriba a la izquierda, diagonal y base plana. El último signo, al principio de la línea siguiente, sigue dudoso entre 3 y 2: leemos «cuidado» con una errata. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
 
 ## 87. 1910-05-24, *El Liberal*, p. 4
 
