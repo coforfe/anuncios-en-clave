@@ -1476,16 +1476,16 @@ La única palabra en clave es «Aragón».
 
 ```text
 M. G. x617c79(?) 72pbrt9xt9(?) 07-
-29(?) p9r90er6 0ar18(?) 08t9-
+28(?) p9r908r6 0ar18(?) 08t9-
 334(?) 8x18g6709, tr71t8 17x x6t-
-t7c791(?) (80)(?) (?)8181(?) 08 t6d7830(?) F. B.
+t7c791(?) (80)(?) (?)8161(?) 08 t6d7830(?) F. B.
 ```
 
-**Lectura.** M. G.: Noticia importante. Dime paradero; [?darse] [...] enseguida. Triste sin noticias. [...] [...] de [...]. F. B.
+**Lectura.** M. G.: Noticia importante. Dime paradero, [?darte] [?detalles] enseguida. Triste sin noticias. [...] [?besos] de [...]. F. B.
 
-Leído como errata o con otra grafía: `x617c79` → «noticia»; `72pbrt9xt9` → «importante»; `0729` → «dime»; `x6tt7c791` → «noticias».
+Leído como errata o con otra grafía: `x617c79` → «noticia»; `72pbrt9xt9` → «importante»; `0728` → «dime»; `0ar18` → «darte»; `08t9334` → «detalles»; `x6tt7c791` → «noticias»; `8161` → «besos».
 
-Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»); en «07-29» la e final de «dime» va también con un 9, y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. «Paradero» lleva la e en claro, y «darse», la a; «darse» es dudosa porque la primera letra se ve mal. Sin leer: «deta-334» (empieza como «deta…», quizá «detalles», pero el 3 y el 4 no salen en ninguna otra palabra), «(80)», una palabra que empieza con un signo borroso y sigue con 8181 («…eses»: si el signo fuera un 2, «meses») y «t6d7830» («tod…e…»). «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes.
+Otra clave, distinta de la de H. de A.: 9 = a, 8 = e, 7 = i, 6 = o (y u en «enseguida»), 1 = s, 0 = d y x = n; la t, la r, la p, la g y la c van en claro. La sacamos de la línea 3 y del principio de la 4 («enseguida», «triste», «sin», «noticias») y la probamos en el resto (ver «Fiabilidad y límites»). Erratas: en «x617c79» hay un 1 (s) donde hace falta la t de «noticia»; en «72pbrt9xt9» la o va con una b y la e final con un 9 («importanta»), y «noticias» sale partida entre dos renglones con la t dos veces («x6t-t7c791»). Que el 2 sea m sale solo de «importante» y «dime»: no está probado. Cyphersolver propuso que el 3 sea l y leer «darte detalles», «besos» y «tu cielo» ([aviso 5651](https://github.com/dbourdeau/cyphersolver/issues/5651)). Volvimos a mirar esos signos en la BNE, píxel a píxel, el 31-12-2026; cada letra mide unos 10 píxeles, y no todo se puede decidir. En «0ar18» el cuarto signo es un 1, igual que el de «tr71t8», y da «darse»; «darte» pide la misma errata que «noticia», un 1 por la t, y es la que tiene sentido. Tras «deta-33» se ve un 4 y un trazo fino roto: con el 3 = l, «detalles» pide un 8 donde se ve el 4 y un 1 en el trazo. El grupo antes de «de» es «(?)8161», no «(?)8181» como habíamos copiado, y da «…esos»; su primer signo es una mancha, y la b es la propuesta de Cyphersolver. Las tres van como dudosas. En «t6d7830» el tercer signo es una d y el último un 0: «tu cielo» pediría cambiar dos signos, y la dejamos sin leer. «(80)» parece 80 (Cyphersolver leía 90) y puede ser un número en claro. En «07-28» el último signo parece más un 8 que el 9 que copiamos. «Paradero» va toda con la clave: lo que copiamos como una e es un 8. «M. G.» puede ser a quien va dirigido. No dice que sea de amor: lo contamos con los de amor por «triste sin noticias», y es una deducción. No hemos encontrado otro anuncio de «F. B.» del 14 al 20 de agosto. El 16 de agosto de 1910 fue martes.
 
 ## 94. 1910-09-16, *El Liberal*, p. 4
 
