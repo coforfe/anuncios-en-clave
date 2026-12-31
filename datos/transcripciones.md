@@ -740,14 +740,14 @@ Salió en el barrido de septiembre, con el detector nuevo. Es el primero de la s
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a8a84099-c06e-4ce8-af89-a6fd922ded8d&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=c 7=r 8=l 9=m; (1)=n, 1¦2=t; espacios al azar · Sin firma
 
 ```text
-¿62(1)q134(1) 4s1¦25b5? 2.ª 41q
+¿62(1)q134(1) 4s1¦25b5s 2.ª 41q
 (1)3 94 9375s1¦24 o(?) 72p 4s2 5b6-
 (1)6(?). 1¦24 272d5.
 ```
 
-**Lectura.** ¿Con quién estaba? 2.ª [vez] que ni me miraste [?o]. Por eso [...]. Te adoro.
+**Lectura.** ¿Con quién estabas? 2.ª [vez] que ni me miraste [?o]. Por eso [...]. Te adoro.
 
-Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cif()`, no `cifn()`. Son tres líneas muy empastadas. Con la clave sin tocar salen «con quién estaba», «ni me miraste», «eso» y «te». Van al revés «que» («euq»), «por» («rop») y «adoro» («oroda»), como en el 70. «2.ª» va en claro, igual que en el 64. El primer signo puede ser 6 o una C, y el de «9375s1¦24» (miraste) un 9 o un 0. No leemos la «o» que sigue ni «5b6(1)6». Lectura en parte.
+Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cif()`, no `cifn()`. Son tres líneas muy empastadas. Con la clave sin tocar salen «con quién estabas», «ni me miraste», «eso» y «te». Van al revés «que» («euq»), «por» («rop») y «adoro» («oroda»), como en el 70. «2.ª» va en claro, igual que en el 64. El primer signo puede ser 6 o una C, y el de «9375s1¦24» (miraste) un 9 o un 0. No leemos la «o» que sigue ni «5b6(1)6». Tras «4s1¦25b5» va una s minúscula, de la altura de la otra s, y no el cierre de la pregunta: «estabas» (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)). Lectura en parte.
 
 ## 69. 1909-09-26, *El Liberal*, p. 4
 
@@ -756,17 +756,17 @@ Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cif()`, no `cifn()`
 ```text
 De 7 1¦2 á 8 1¦2 plagran, (1)2
 4s 4d(1)2d s2 94 1¦2 43s; si
-fueras 6292 s53b1d(?) 94 hs673-
+fueras 6292 s53b4d 94 hs673-
 b3766s(?) 23 d3634(1)d294 31q(?)
 hicisteis. 59b734(1)1¦2 2
 6523635s(?) 6573 1¦25.
 ```
 
-**Lectura.** De 7 ½ a 8 ½ [?plagran]: no es donde os metéis. Si fueras como [...], me escribirías [h]oy diciéndome qué hicisteis. [H]ambriento [de] caricias, carita.
+**Lectura.** De 7 ½ a 8 ½ [?plagran]: no es donde os metéis. Si fueras como debías, me escribirías [h]oy diciéndome qué hicisteis. [H]ambriento [de] caricias, carita.
 
 Leído como errata o con otra grafía: `hs673b3766s` → «escribirías»; `31q` → «que»; `6523635s` → «caricias».
 
-Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cifn()`, no `cif()`. Impresión muy empastada. Con la clave sin tocar salen «no es», «metéis», «como», «me», «oi» (hoy, sin h), «diciéndome», «ambriento» (hambriento, sin h) y «carita». Van al revés «donde» («ednod») y «os» («so»). Tres grupos necesitan un signo cambiado y se dan como errata: «hs673b3766s» (escribirías: h por 4, y 66 donde van 35), «31q» (que: 3 por 4) y «6523635s» (caricias: 2 por 7). No leemos «s53b1d». «Plagran» va en claro y sale también en el 67. Lectura en parte y dudosa.
+Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cifn()`, no `cif()`. Impresión muy empastada. Con la clave sin tocar salen «no es», «metéis», «como», «me», «oi» (hoy, sin h), «diciéndome», «ambriento» (hambriento, sin h) y «carita». Van al revés «donde» («ednod») y «os» («so»). Tres grupos necesitan un signo cambiado y se dan como errata: «hs673b3766s» (escribirías: h por 4, y 66 donde van 35), «31q» (que: 3 por 4) y «6523635s» (caricias: 2 por 7). «s53b4d», al revés, da «debías»: habíamos copiado un 1 donde la página tiene un 4 roto (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)). «Plagran» va en claro y sale también en el 67. Lectura en parte y dudosa.
 
 ## 70. 1909-09-30, *El Liberal*, p. 6
 
@@ -775,15 +775,15 @@ Salió en el barrido de septiembre: lo marcaron `cifn2()` y `cifn()`, no `cif()`
 ```text
 2(1) 49 562h6(?) 41q 2(1) 2.ª 3s
 5 1¦2 3s3v, 274p 41q72p
-s2d57746 s(1)2?35b(?); 4 1¦2 272d6(?)
-2(1)3756 2823b67(?), 5637.
+s2d57746 s4(1)2685b; 4 1¦2 272d6(?)
+2(1)3756 2s23b57, 5637.
 ```
 
-**Lectura.** No me choca que no 2.ª y visitas, pero porque cerrados [...]; te adoro, cariño [...], rica.
+**Lectura.** No me choca que no 2.ª y visitas, pero porque cerrados balcones; te adoro, cariño rabioso, rica.
 
 Leído como errata o con otra grafía: `272d6` → «adoro».
 
-Salió en el barrido de septiembre: lo marcaron los tres detectores. Lleva una inicial grande, «2». Casi todo va al revés: «on» (no), «em» (me), «acohc» (choca), «euq» (que), «isatisiv» (y visitas, como en el 65), «orep» (pero), «euqrop» (porque), «sodarrec» (cerrados), «et» (te), «oñirac» (cariño) y «acir» (rica). En «272d6» (adoro) hay un 6 donde va un 5, la errata de siempre. El signo de «562h6» puede ser h o b. No leemos «s(1)2?35b» (quizá balcones, con dos signos que no cuadran) ni «2823b67». El sentido de la primera frase no está claro. Lectura en parte.
+Salió en el barrido de septiembre: lo marcaron los tres detectores. Lleva una inicial grande, «2». Casi todo va al revés: «on» (no), «em» (me), «acohc» (choca), «euq» (que), «isatisiv» (y visitas, como en el 65), «orep» (pero), «euqrop» (porque), «sodarrec» (cerrados), «et» (te), «oñirac» (cariño) y «acir» (rica). En «272d6» (adoro) hay un 6 donde va un 5, la errata de siempre. El signo de «562h6» puede ser h o b. «s4(1)2685b» (balcones) y «2s23b57» (rabioso) tienen signos rotos que habíamos copiado mal (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)): en el primero hay un 4 roto tras la s, y el 6 y el 8 han perdido media figura; en el segundo, la s va a la altura de las minúsculas (no es un 8) y tras la b va un 5. El sentido de la primera frase no está claro. Lectura en parte.
 
 ## 65. 1909-10-04, *El Liberal*, p. 6
 
@@ -794,13 +794,13 @@ Salió en el barrido de septiembre: lo marcaron los tres detectores. Lleva una i
 5 (1) 1¦2 2 (1) 3s, 62 (1) 41
 2 1¦2 (1) 5s 3 s5 1¦2 3s3v (1)2
 1¦2 4 s4d3v12 4d 21 41q 4 1¦2
-27955(?). 7365, 321¦2 s4 2d(1)54s4d
+272d5. 7365, 321¦2 s4 2d(1)54s4d
 62947 1¦2 4.
 ```
 
-**Lectura.** Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te [?ormaa], rica. Estoi deseando comerte.
+**Lectura.** Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te adoro, rica. Estoi deseando comerte.
 
-Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis» ni «ormaa»; puede que haya erratas. «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. La vuelta de las palabras se probó después en los cuatro anuncios de septiembre (67 a 70), que no se usaron para formularla, y pasó la prueba. Lectura en parte.
+Salió en el barrido de octubre, con la clave ya escrita. Está casi entero en clave y lleva una inicial grande, «5». Con la clave sin tocar salen derechas «alma mía», «corazón», «con el», «no te», «rica» y «comer te». Otras palabras salen al revés: «otnas» (santo), «satisiv» (visitas), «sedivlo» (olvides), «euq» (que), «iotse» (estoi) y «odnaesed» (deseando). Escribir palabras al revés era lo que hacía «H. de S.» en 1908 y 1909, en este mismo periódico. Aquí el 1 vale u o la letra l, que en esta letra de imprenta son iguales: «5195» es «alma». No leemos «antonis»; puede que haya una errata. «272d5» (al revés, «adoro», como en el 68) lo habíamos copiado «27955»: en la página hay un 2 y una d (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)). «Con el santo y visitas» puede ser el día del santo de alguien, con sus visitas: el 4 de octubre es San Francisco. Es una deducción. La vuelta de las palabras se probó después en los cuatro anuncios de septiembre (67 a 70), que no se usaron para formularla, y pasó la prueba. Lectura en parte.
 
 ## 64. 1909-10-20, *El Liberal*, p. 6
 
@@ -998,7 +998,7 @@ El único firmado de la serie. Con él se sacaron el 7 (r), el 6 (c), la raya 1�
 ```text
 Como no veo bien s4(1)5865
 (1) d475p2 (1) v1s1682(?) tea-
-tro verdad 6 M pues estoy
+tro verdad ó M pues estoy
 3 (1) 1¦2 75 (1) q3332, y hoy E
 también 1.ª bis por esto 1¦2 6
 (1)d4s4sp475d262928262 de 5927
@@ -1007,11 +1007,11 @@ pre 851 (1) 3c5 381s32 (1) d493
 vida.
 ```
 
-**Lectura.** Como no veo bien señal bandera, pon [...] teatro, verdad [?a] M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
+**Lectura.** Como no veo bien señal bandera, pon [...] teatro, verdad ó M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
 
 Leído como errata o con otra grafía: `s4(1)5865` → «señal ba»; `6` → «a»; `q3332` → «quilo».
 
-Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). Los dos 6 sueltos hacen falta como a: «tan», y quizá «verdad a M». «v1s1682» da «vusuclo»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis».
+Con este y el 62 se sacó el 9 (m): «de 5927», «de amor». «s4(1)5865» da «señalca», y con lo que sigue, «señal candera». Al día siguiente (61) se corrige: «en lugar oandera, bandera». Debe de ser esta errata, aunque en la imagen el signo parece un 6 y no una o. «q3332» da «qiiio» donde hace falta «quilo» (intranquilo). El 6 suelto de «1¦2 6» hace falta como a: «tan». Lo que tras «verdad» copiamos como otro 6 es una «ó» con tilde, en la letra fina del texto en claro (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)). «v1s1682» da «vusuclo»: no lo entendemos. No sabemos qué son E, M ni «1.ª bis».
 
 ## 61. 1909-12-19, *El Liberal*, p. 4
 
@@ -1036,17 +1036,17 @@ Con este se sacó la (1) (n): «93s2b73 (1) 5» es «mi sobrina». «d483732», 
 
 ```text
 Muy 1¦2 73s1¦23 (1) s583 de
-3(?); pero 9139262d4(?) 5927 co-
+S; pero 9139262d4(?) 5927 co-
 mo siempre, siendo mi d483732
 93 65731¦2 6, no el 1¦2 32 del
 g5b5 (1). Siempre.
 ```
 
-**Lectura.** Muy [?tristín] salí de [...]; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
+**Lectura.** Muy [?tristín] salí de S.; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
 
 Leído como errata o con otra grafía: `9139262d4` → «muy loco de»; `6` → «a».
 
-«9139262d4» da «muimocode»; en la imagen el cuarto signo parece un 9 o un 3, y hace falta un 8 (l) para «muy loco de». El 6 de «65731¦2 6» hace falta como a: «carita». «1¦2 73s1¦23 (1)» da «tristin», quizá «tristín», de «triste». El 3 que sigue a «de» no lo entendemos.
+«9139262d4» da «muimocode»; en la imagen el cuarto signo parece un 9 o un 3, y hace falta un 8 (l) para «muy loco de». El 6 de «65731¦2 6» hace falta como a: «carita». «1¦2 73s1¦23 (1)» da «tristin», quizá «tristín», de «triste». Tras «de» va una S, con el trazo fino de las letras y no el grueso de las cifras (en la BNE, el 31-12-2026, a propuesta de Cyphersolver (aviso 5438)); antes la copiamos como un 3. Puede ser la inicial de un lugar (inferido).
 
 ## 75. 1909-12-28, *El Liberal*, p. 4
 

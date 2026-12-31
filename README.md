@@ -118,7 +118,7 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 67 | 14&nbsp;Sep&nbsp;1909 | *El&nbsp;Liberal* | — | [“I will show you a portrait”](#a67) | 28 | Almost&nbsp;all |
 | 68 | 19&nbsp;Sep&nbsp;1909 | *El&nbsp;Liberal* | — | [“Who was I with?”](#a68) | 13 | Almost&nbsp;all |
 | 69 | 26&nbsp;Sep&nbsp;1909 | *El&nbsp;Liberal* | — | [“That is not where you go”](#a69) | 29 | Almost&nbsp;all |
-| 70 | 30&nbsp;Sep&nbsp;1909 | *El&nbsp;Liberal* | — | [“I adore you, darling”](#a70) | 20 | Almost&nbsp;all |
+| 70 | 30&nbsp;Sep&nbsp;1909 | *El&nbsp;Liberal* | — | [“I adore you, darling”](#a70) | 20 | All |
 | 65 | 4&nbsp;Oct&nbsp;1909 | *El&nbsp;Liberal* | — | [“My soul, my heart”](#a65) | 40 | Almost&nbsp;all |
 | 64 | 20&nbsp;Oct&nbsp;1909 | *El&nbsp;Liberal* | — | [“Since Sunday I am not living”](#a64) | 65 | Almost&nbsp;all |
 | 48 | 21&nbsp;Oct&nbsp;1909 | *Nuevo&nbsp;Mundo* | Radamés | [“The ever feeble tread on the foot”](#a48) | 50 | All |
@@ -1609,18 +1609,18 @@ It turned up in the September sweep, with the new detector. It is the first of t
 **As printed**
 
 ```text
-¿62(1)q134(1) 4s1¦25b5? 2.ª 41q
+¿62(1)q134(1) 4s1¦25b5s 2.ª 41q
 (1)3 94 9375s1¦24 o(?) 72p 4s2 5b6-
 (1)6(?). 1¦24 272d5.
 ```
 
 **What it says**
 
-> ¿Con quién estaba? 2.ª [vez] que ni me miraste [?o]. Por eso [...]. Te adoro.
+> ¿Con quién estabas? 2.ª [vez] que ni me miraste [?o]. Por eso [...]. Te adoro.
 >
-> *Who was I with? The 2nd [time] that you did not even look at me [?o]. That is why [...]. I adore you.*
+> *Who were you with? The 2nd [time] that you did not even look at me [?o]. That is why [...]. I adore you.*
 
-It turned up in the September sweep: `cifn2()` and `cif()` flagged it, `cifn()` did not. Three heavily inked lines. With the key untouched it gives *con quién estaba* (who was I with), *ni me miraste* (you did not even look at me), *eso* and *te*. *Que* (“euq”), *por* (“rop”) and *adoro* (“oroda”) run backwards, as in 70. “2.ª” is in clear, as in 64. The first sign may be a 6 or a C, and the first of “9375s1¦24” (*miraste*) a 9 or a 0. We do not read the “o” after it or “5b6(1)6”. A partial reading.
+It turned up in the September sweep: `cifn2()` and `cif()` flagged it, `cifn()` did not. Three heavily inked lines. With the key untouched it gives *con quién estabas* (who were you with), *ni me miraste* (you did not even look at me), *eso* and *te*. *Que* (“euq”), *por* (“rop”) and *adoro* (“oroda”) run backwards, as in 70. “2.ª” is in clear, as in 64. The first sign may be a 6 or a C, and the first of “9375s1¦24” (*miraste*) a 9 or a 0. We do not read the “o” after it or “5b6(1)6”. After “4s1¦25b5” comes a small s, as tall as the other s, not the closing question mark: *estabas* (were you), checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438). A partial reading.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a8a84099-c06e-4ce8-af89-a6fd922ded8d&page=6) · [↑ All the notices](#todos)
 
@@ -1640,7 +1640,7 @@ It turned up in the September sweep: `cifn2()` and `cif()` flagged it, `cifn()` 
 ```text
 De 7 1¦2 á 8 1¦2 plagran, (1)2
 4s 4d(1)2d s2 94 1¦2 43s; si
-fueras 6292 s53b1d(?) 94 hs673-
+fueras 6292 s53b4d 94 hs673-
 b3766s(?) 23 d3634(1)d294 31q(?)
 hicisteis. 59b734(1)1¦2 2
 6523635s(?) 6573 1¦25.
@@ -1648,11 +1648,11 @@ hicisteis. 59b734(1)1¦2 2
 
 **What it says**
 
-> De 7 ½ a 8 ½ [?plagran]: no es donde os metéis. Si fueras como [...], me escribirías [h]oy diciéndome qué hicisteis. [H]ambriento [de] caricias, carita.
+> De 7 ½ a 8 ½ [?plagran]: no es donde os metéis. Si fueras como debías, me escribirías [h]oy diciéndome qué hicisteis. [H]ambriento [de] caricias, carita.
 >
-> *From 7.30 to 8.30 [?plagran]: that is not where you go. If you were like [...], you would write to me today telling me what you did. Hungry [for] caresses, little face.*
+> *From 7.30 to 8.30 [?plagran]: that is not where you go. If you were as you should be, you would write to me today telling me what you did. Hungry [for] caresses, little face.*
 
-It turned up in the September sweep: `cifn2()` and `cifn()` flagged it, `cif()` did not. Heavily inked print. With the key untouched it gives *no es*, *metéis*, *como*, *me*, *oi* (*hoy*, today, without the h), *diciéndome* (telling me), *ambriento* (*hambriento*, hungry, without the h) and *carita*. *Donde* (“ednod”) and *os* (“so”) run backwards. Three groups need one sign changed and are given as misprints: “hs673b3766s” (*escribirías*: h for 4, and 66 where 35 is needed), “31q” (*que*: 3 for 4) and “6523635s” (*caricias*: 2 for 7). We do not read “s53b1d”. *Plagran* is in clear and also appears in 67. A partial and doubtful reading.
+It turned up in the September sweep: `cifn2()` and `cifn()` flagged it, `cif()` did not. Heavily inked print. With the key untouched it gives *no es*, *metéis*, *como*, *me*, *oi* (*hoy*, today, without the h), *diciéndome* (telling me), *ambriento* (*hambriento*, hungry, without the h) and *carita*. *Donde* (“ednod”) and *os* (“so”) run backwards. Three groups need one sign changed and are given as misprints: “hs673b3766s” (*escribirías*: h for 4, and 66 where 35 is needed), “31q” (*que*: 3 for 4) and “6523635s” (*caricias*: 2 for 7). “s53b4d”, read backwards, gives *debías* (as you should): we had copied a 1 where the page has a broken 4 (checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438)). *Plagran* is in clear and also appears in 67. A partial and doubtful reading.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a1993d75-0e72-4755-a6ae-053dcbc0725c&page=4) · [↑ All the notices](#todos)
 
@@ -1672,17 +1672,17 @@ It turned up in the September sweep: `cifn2()` and `cifn()` flagged it, `cif()` 
 ```text
 2(1) 49 562h6(?) 41q 2(1) 2.ª 3s
 5 1¦2 3s3v, 274p 41q72p
-s2d57746 s(1)2?35b(?); 4 1¦2 272d6(?)
-2(1)3756 2823b67(?), 5637.
+s2d57746 s4(1)2685b; 4 1¦2 272d6(?)
+2(1)3756 2s23b57, 5637.
 ```
 
 **What it says**
 
-> No me choca que no 2.ª y visitas, pero porque cerrados [...]; te adoro, cariño [...], rica.
+> No me choca que no 2.ª y visitas, pero porque cerrados balcones; te adoro, cariño rabioso, rica.
 >
-> *It does not surprise me that not 2.ª and visits, but because closed [...]; I adore you, darling [...], my lovely.*
+> *It does not surprise me that not 2.ª and visits, but because closed balconies; I adore you, raging love, my lovely.*
 
-It turned up in the September sweep: all three detectors flagged it. It has a large initial, “2”. Almost everything runs backwards: “on” (*no*), “em” (*me*), “acohc” (*choca*, surprises), “euq” (*que*), “isatisiv” (*y visitas*, and visits, as in 65), “orep” (*pero*), “euqrop” (*porque*), “sodarrec” (*cerrados*, closed), “et” (*te*), “oñirac” (*cariño*) and “acir” (*rica*). In “272d6” (*adoro*) there is a 6 where a 5 is needed, the usual misprint. The sign in “562h6” may be h or b. We do not read “s(1)2?35b” (perhaps *balcones*, with two signs that do not fit) or “2823b67”. The sense of the first sentence is not clear. A partial reading.
+It turned up in the September sweep: all three detectors flagged it. It has a large initial, “2”. Almost everything runs backwards: “on” (*no*), “em” (*me*), “acohc” (*choca*, surprises), “euq” (*que*), “isatisiv” (*y visitas*, and visits, as in 65), “orep” (*pero*), “euqrop” (*porque*), “sodarrec” (*cerrados*, closed), “et” (*te*), “oñirac” (*cariño*) and “acir” (*rica*). In “272d6” (*adoro*) there is a 6 where a 5 is needed, the usual misprint. The sign in “562h6” may be h or b. “s4(1)2685b” (*balcones*, balconies) and “2s23b57” (*rabioso*, raging) have broken signs that we had copied wrongly (checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438)): in the first there is a broken 4 after the s, and the 6 and the 8 have lost half their shape; in the second the s is as tall as the small letters (it is not an 8), and after the b comes a 5. The sense of the first sentence is not clear. A partial reading.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=da1de93e-896a-403f-8518-37009f6bf1fe&page=6) · [↑ All the notices](#todos)
 
@@ -1704,17 +1704,17 @@ It turned up in the September sweep: all three detectors flagged it. It has a la
 5 (1) 1¦2 2 (1) 3s, 62 (1) 41
 2 1¦2 (1) 5s 3 s5 1¦2 3s3v (1)2
 1¦2 4 s4d3v12 4d 21 41q 4 1¦2
-27955(?). 7365, 321¦2 s4 2d(1)54s4d
+272d5. 7365, 321¦2 s4 2d(1)54s4d
 62947 1¦2 4.
 ```
 
 **What it says**
 
-> Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te [?ormaa], rica. Estoi deseando comerte.
+> Alma mía, corazón: de tu [?antonis] con el santo y visitas, no te olvides de lo que te adoro, rica. Estoi deseando comerte.
 >
-> *My soul, my heart: of your [?antonis]; with the saint's day and the visits, do not forget what I [?ormaa] you, my lovely. I am longing to eat you up.*
+> *My soul, my heart: of your [?antonis]; with the saint's day and the visits, do not forget how much I adore you, my lovely. I am longing to eat you up.*
 
-It turned up in the October sweep, with the key already written down. It is almost wholly in cipher and has a large initial, “5”. With the key untouched, *alma mía* (my soul), *corazón* (heart), *con el*, *no te*, *rica* and *comer te* come out the right way round. Other words come out backwards: “otnas” (*santo*), “satisiv” (*visitas*), “sedivlo” (*olvides*), “euq” (*que*), “iotse” (*estoi*) and “odnaesed” (*deseando*). Writing words backwards is what “H. de S.” did in 1908 and 1909, in this same newspaper. Here the 1 stands for u or for the letter l, which look the same in this type: “5195” is *alma*. We do not read “antonis” or “ormaa”; there may be misprints. *Con el santo y visitas* may be someone's saint's day, with its visits: 4 October is Saint Francis's day. That is a deduction. Turning the words round was later tested on the four September notices (67 to 70), which were not used to formulate it, and passed. A partial reading.
+It turned up in the October sweep, with the key already written down. It is almost wholly in cipher and has a large initial, “5”. With the key untouched, *alma mía* (my soul), *corazón* (heart), *con el*, *no te*, *rica* and *comer te* come out the right way round. Other words come out backwards: “otnas” (*santo*), “satisiv” (*visitas*), “sedivlo” (*olvides*), “euq” (*que*), “iotse” (*estoi*) and “odnaesed” (*deseando*). Writing words backwards is what “H. de S.” did in 1908 and 1909, in this same newspaper. Here the 1 stands for u or for the letter l, which look the same in this type: “5195” is *alma*. We do not read “antonis”; there may be a misprint. “272d5” (*adoro* backwards, as in 68) we had copied as “27955”: the page has a 2 and a d (checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438)). *Con el santo y visitas* may be someone's saint's day, with its visits: 4 October is Saint Francis's day. That is a deduction. Turning the words round was later tested on the four September notices (67 to 70), which were not used to formulate it, and passed. A partial reading.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e54a1bc8-935b-4a9e-bf70-eec467404d41&page=6) · [↑ All the notices](#todos)
 
@@ -2063,7 +2063,7 @@ The only signed one in the series. It gave the 7 (r), the 6 (c), the barred sign
 ```text
 Como no veo bien s4(1)5865
 (1) d475p2 (1) v1s1682(?) tea-
-tro verdad 6 M pues estoy
+tro verdad ó M pues estoy
 3 (1) 1¦2 75 (1) q3332, y hoy E
 también 1.ª bis por esto 1¦2 6
 (1)d4s4sp475d262928262 de 5927
@@ -2074,11 +2074,11 @@ vida.
 
 **What it says**
 
-> Como no veo bien señal bandera, pon [...] teatro, verdad [?a] M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
+> Como no veo bien señal bandera, pon [...] teatro, verdad ó M, pues estoy intranquilo, y hoy E también 1.ª bis; por esto, tan desesperado como loco de amor por ti, que eres y serás siempre la única ilusión de mi vida.
 >
-> *As I cannot see the flag signal well, put [...] theatre, the truth [?to] M, for I am uneasy, and today E too, 1st bis; for this, as desperate as I am mad with love for you, who are and always will be the only hope of my life.*
+> *As I cannot see the flag signal well, put [...] theatre, truth or M, for I am uneasy, and today E too, 1st bis; for this, as desperate as I am mad with love for you, who are and always will be the only hope of my life.*
 
-This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). Both loose 6s are needed as an a: *tan*, and perhaps “verdad a M” (the truth to M). “v1s1682” gives “vusuclo”: we do not understand it. We do not know what E, M or “1st bis” are.
+This one and number 62 gave the 9 (m): “de 5927”, *de amor* (of love). “s4(1)5865” gives “señalca”, and with what follows, “señal candera”. The next day (61) there is a correction: “instead of *oandera*, *bandera*”. It must be this misprint, although in the scan the sign looks like a 6, not an o. “q3332” gives “qiiio” where “quilo” is needed (*intranquilo*, uneasy). The loose 6 in “1¦2 6” is needed as an a: *tan*. What we copied as another 6 after *verdad* is an *ó* (or) with an accent, in the thin type of the text in clear (checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438)). “v1s1682” gives “vusuclo”: we do not understand it. We do not know what E, M or “1st bis” are.
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=618b53f7-bb05-4cf8-abfa-797d742b4a5e&page=6) · [↑ All the notices](#todos)
 
@@ -2129,7 +2129,7 @@ This one gave the (1) (n): “93s2b73 (1) 5” is *mi sobrina* (my niece). “d4
 
 ```text
 Muy 1¦2 73s1¦23 (1) s583 de
-3(?); pero 9139262d4(?) 5927 co-
+S; pero 9139262d4(?) 5927 co-
 mo siempre, siendo mi d483732
 93 65731¦2 6, no el 1¦2 32 del
 g5b5 (1). Siempre.
@@ -2137,11 +2137,11 @@ g5b5 (1). Siempre.
 
 **What it says**
 
-> Muy [?tristín] salí de [...]; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
+> Muy [?tristín] salí de S.; pero muy loco de amor como siempre, siendo mi delirio mi carita, no el tío del gabán. Siempre.
 >
-> *Very [?sad] I left [...]; but as mad with love as ever, my delirium being my little face, not the fellow in the overcoat. Always.*
+> *Very [?sad] I left S.; but as mad with love as ever, my delirium being my little face, not the fellow in the overcoat. Always.*
 
-“9139262d4” gives “muimocode”; in the scan the fourth sign looks like a 9 or a 3, and an 8 (l) is needed for *muy loco de* (as mad … with). The 6 in “65731¦2 6” is needed as an a: *carita* (little face). “1¦2 73s1¦23 (1)” gives “tristin”, perhaps *tristín*, from *triste* (sad). We do not understand the 3 after *de*.
+“9139262d4” gives “muimocode”; in the scan the fourth sign looks like a 9 or a 3, and an 8 (l) is needed for *muy loco de* (as mad … with). The 6 in “65731¦2 6” is needed as an a: *carita* (little face). “1¦2 73s1¦23 (1)” gives “tristin”, perhaps *tristín*, from *triste* (sad). After *de* comes an S, in the thin stroke of the letters, not the heavy stroke of the figures (checked in the BNE viewer, on 31 December 2026, as Cyphersolver suggested (issue 5438)); we had copied it as a 3. It may be the initial of a place (inferred).
 
 ➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=d3f952b2-c5f4-48a9-aeb4-70888f872091&page=4) · [↑ All the notices](#todos)
 
@@ -3069,7 +3069,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 - **Radamés in 1910 and 1911, with the key untouched.** These seven letters turned up later and were not used to find the key. Of their 18 words in cipher, 12 come out clean, such as *rayitas*, *fecha*, *cinco*, *llegaré* or *Aragón*. Four more come out one letter off, which we explain in each entry. Two remain doubtful: *Vejer*, which looks like a name, and “mimín”.
 - **Zaragoza's key (49) is the least tested.** It is a single, short letter. We found the key from its first eight words in cipher and then read the next twelve without changing it. But we had seen those twelve while copying: they were not set aside beforehand. A [program](analisis/leer_zaragoza.py) repeats this. On the twelve, the key gives 8 words that are in *Don Quixote*; the best of the other 119 ways of sharing out the vowels gives 7. The keys 54321 and 12345 give none of the 20. The margin is small because short words, such as *el*, *ella* or *ven*, also come out with other keys.
 - **H. de A.'s key (58 to 87), tested apart.** We found it from four December notices ([59](#a59) to [62](#a62)) and wrote it down. Then we tested it, untouched, on two more: the one of 30 December ([63](#a63)), copied before we had the key and not used to obtain any sign, and the one of 26 November ([58](#a58)), which we found with the key already written down. Out come *entierro* (funeral), *dichos*, *va con capa* (wears a cape), *con gabán* (with an overcoat), *con locura* (madly), *o más que tú* (or more than you) and *la niebla* (the fog). A [program](analisis/leer_hda.py) repeats this: in those two notices, 71% of the letters form words of three letters or more found in *Don Quixote*; with 1000 random keys over the same signs, the average is 5% and the best 28%. There are printing errors, explained in each entry: four times a 6 where an a is needed, and a few stray signs. After we published, three more turned up. Those of 20 October ([64](#a64)) and 23 October ([66](#a66)) come out with the key untouched (*cure*, *con locura*, *salir cuando*, *estoi desesperado*); none of 1000 random keys matches them. The one of 4 October ([65](#a65)) also has words written backwards: with the key, letting each word run either way, 85% of the letters form words (46% if not); with 1000 random keys and the same freedom, the best reaches 49%. In the other notices of the series, letting words run backwards adds at most 11 points; in this one, 39. We then tested the turning round, with the test written down first, on four September notices not used to formulate it ([67](#a67) to [70](#a70)): with the key, 75% of their letters form words (46% without turning round); with 1000 random keys and the same freedom, the best reaches 47%. Turning words round passes the test. The readings of 65 and of the September notices are still partial: some groups are unread and some signs do not fit. When November and December were swept again with a new detector, six more turned up ([71](#a71) to [76](#a76)), not used for anything: with the key untouched, 66% of their letters form words; with 1000 random keys, the mean is 5% and the best 26%. They carry the same printing misprints, explained in each entry. In April 1910 six more turned up with four new signs: single digits in brackets. We worked them out from one notice only, that of 3 April ([77](#a77)): (9) = n, (7) = s, (2) = d and (6) = c. We copied the other five ([78](#a78) to [82](#a82)) after writing the key down: with it, 57% of their letters form words; with 1000 random keys, the mean is 6% and the best 30%. Reading the brackets as the 1909 digit inside them brings it down to 35%. The test was written down before measuring. In May 1910 the detector found five more ([83](#a83) to [87](#a87)). With the April key untouched, 64% of their letters form words; with 1000 random keys, the mean is 6% and the best 28%. In the one of 7 May ([84](#a84)) three words need the 6 without brackets to be b, not c: “tranbía” (tram), *abiertos* (open) and *buenos* (good). April already had two such 6s, recorded as misprints ([80](#a80) and [82](#a82)). We tested it, with the test written down first, on the three notices found afterwards ([85](#a85) to [87](#a87)): of the 25 letters, the one that gives most words for the bare 6 is v, with 72%; c, the 1909 value, gives 61%. The b ranks lower because *Don Quixote* spells *tranvía*, *olvides* or *veamos* with a v. For H. de A. they are the same letter: he writes “abisto” for *ha visto* (has seen).
-- **All or almost.** 48 notices are read in full. The others have some gap or one of the 38 doubtful words, marked with [?].
+- **All or almost.** 49 notices are read in full. The others have some gap or one of the 36 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. That H. de A. is the same sweetheart, and what the *dichos* are. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.
