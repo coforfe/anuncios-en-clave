@@ -51,6 +51,26 @@ Qué hace:
      31-12-2026, antes de medir: la clave de mayo sin tocar sobre el 94, contra 1000 claves al azar sobre los mismos
      14 signos, como en el 13. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Se lee la copia
      tal cual, con sus dos «(8)» y sus signos sueltos, sin corregir nada.
+ 15. octubre de 1910 (95, 3 de octubre), encontrado con par() al barrer octubre el 31-12-2026 y copiado de la página
+     antes de medir (al copiar se reconocieron casi todas las palabras: la copia no es ciega). Escrito el 31-12-2026,
+     antes de medir: la clave de mayo sin tocar sobre el 95, contra 1000 claves al azar sobre los mismos 14 signos,
+     como en el 13 y el 14. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Se lee la copia tal
+     cual, con su «(9» sin cerrar, su signo como una c al revés y su «6634», sin corregir nada.
+ 16. octubre de 1910 (96, 4 de octubre), encontrado con cif() al barrer octubre el 31-12-2026, medio en claro, y
+     copiado de la página antes de medir (al copiar se reconoció la frase: la copia no es ciega). Escrito el
+     31-12-2026, antes de medir: la clave de mayo sin tocar sobre los 18 grupos en clave del 96, contra 1000 claves al
+     azar sobre los mismos 14 signos. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Es corto:
+     si no pasa, se dice que con tan poco no se puede decir. Se lee la copia tal cual, con su «(3)» y su signo
+     empastado, sin corregir nada.
+ 17. octubre de 1910 (97, 19 de octubre), encontrado con par() y cifn5() al barrer octubre el 31-12-2026, medio en
+     claro, y copiado de la página antes de medir (al copiar se reconoció la frase: la copia no es ciega). Escrito
+     el 31-12-2026, antes de medir: lo mismo que en el 16, sobre los grupos en clave del 97. Pasa si menos de 5 de
+     1000 claves al azar llegan a la clave; se refuta si llegan 50 o más; si no, con tan poco no se puede decir. Se
+     lee la copia tal cual, con su signo ilegible entre paréntesis, sin corregir nada.
+ 18. octubre de 1910 (98, 27 de octubre), encontrado con par() al barrer octubre el 31-12-2026, casi todo en claro,
+     y copiado de la página antes de medir (la copia no es ciega). Escrito el 31-12-2026, antes de medir: lo mismo
+     que en el 16 y el 17, sobre sus grupos en clave. Pasa si menos de 5 de 1000 claves al azar llegan; se refuta si
+     llegan 50 o más; si no, con tan poco no se puede decir. Se lee la copia tal cual, con su «(2,».
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -72,6 +92,10 @@ MAYO, MAYO_PROPUESTO, MAYO_PRUEBA = (83, 84, 85, 86, 87), (83, 84), (85, 86, 87)
 CLAVE10B = CLAVE10 | {"6": "b"}                  # mayo de 1910: el 6 suelto es b (que vale también v)
 JUNIO = (88, 89, 90, 91, 92)                     # junio de 1910: la clave de mayo sin tocar
 SEPT10 = (94,)                                   # septiembre de 1910: la clave de mayo sin tocar
+OCT10 = (95,)                                    # octubre de 1910: la clave de mayo sin tocar
+OCT10B = (96,)                                   # el del 4 de octubre, aparte (prueba 16)
+OCT10C = (97,)                                   # el del 19 de octubre, aparte (prueba 17)
+OCT10D = (98,)                                   # el del 27 de octubre, aparte (prueba 18)
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
 MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
@@ -365,8 +389,64 @@ def main():
     v14 = "pasa" if llegan14 < 5 else "se refuta" if llegan14 >= 50 else "no se puede decir"
     print(f"   La clave de mayo, en el de septiembre: {v14}.")
 
+    octu = [t for n in OCT10 for t in trozos(datos[n]["texto"])]
+    m15 = nota(octu, lexico, CLAVE10B)
+    rng10 = random.Random(SEED + 9)
+    otras15 = sorted(nota(octu, lexico, dict(zip(SIGNOS10, (rng10.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan15 = sum(x >= m15 for x in otras15)
+    print(f"\n15. Octubre de 1910, {', '.join(str(n) for n in OCT10)} ({sum(len(t) for t in octu)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m15:.0%} en palabras")
+    for n in OCT10:
+        print("   " + " | ".join(leer(t, CLAVE10B) for t in trozos(datos[n]["texto"])))
+    print(f"   1000 claves al azar: media {sum(otras15) / len(otras15):.0%}, la mejor {otras15[-1]:.0%}; "
+          f"con {m15:.0%} o más: {llegan15}.")
+    v15 = "pasa" if llegan15 < 5 else "se refuta" if llegan15 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en el de octubre: {v15}.")
+
+    oct2 = [t for n in OCT10B for t in trozos(datos[n]["texto"])]
+    m16 = nota(oct2, lexico, CLAVE10B)
+    rng11 = random.Random(SEED + 10)
+    otras16 = sorted(nota(oct2, lexico, dict(zip(SIGNOS10, (rng11.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan16 = sum(x >= m16 for x in otras16)
+    print(f"\n16. Octubre de 1910, {', '.join(str(n) for n in OCT10B)} ({sum(len(t) for t in oct2)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m16:.0%} en palabras")
+    for n in OCT10B:
+        print("   " + " | ".join(leer(t, CLAVE10B) for t in trozos(datos[n]["texto"])))
+    print(f"   1000 claves al azar: media {sum(otras16) / len(otras16):.0%}, la mejor {otras16[-1]:.0%}; "
+          f"con {m16:.0%} o más: {llegan16}.")
+    v16 = "pasa" if llegan16 < 5 else "se refuta" if llegan16 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en el del 4 de octubre: {v16}.")
+
+    oct3 = [t for n in OCT10C for t in trozos(datos[n]["texto"])]
+    m17 = nota(oct3, lexico, CLAVE10B)
+    rng12 = random.Random(SEED + 11)
+    otras17 = sorted(nota(oct3, lexico, dict(zip(SIGNOS10, (rng12.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan17 = sum(x >= m17 for x in otras17)
+    print(f"\n17. Octubre de 1910, {', '.join(str(n) for n in OCT10C)} ({sum(len(t) for t in oct3)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m17:.0%} en palabras")
+    for n in OCT10C:
+        print("   " + " | ".join(leer(t, CLAVE10B) for t in trozos(datos[n]["texto"])))
+    print(f"   1000 claves al azar: media {sum(otras17) / len(otras17):.0%}, la mejor {otras17[-1]:.0%}; "
+          f"con {m17:.0%} o más: {llegan17}.")
+    v17 = "pasa" if llegan17 < 5 else "se refuta" if llegan17 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en el del 19 de octubre: {v17}.")
+
+    oct4 = [t for n in OCT10D for t in trozos(datos[n]["texto"])]
+    m18 = nota(oct4, lexico, CLAVE10B)
+    rng13 = random.Random(SEED + 12)
+    otras18 = sorted(nota(oct4, lexico, dict(zip(SIGNOS10, (rng13.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan18 = sum(x >= m18 for x in otras18)
+    print(f"\n18. Octubre de 1910, {', '.join(str(n) for n in OCT10D)} ({sum(len(t) for t in oct4)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m18:.0%} en palabras")
+    for n in OCT10D:
+        print("   " + " | ".join(leer(t, CLAVE10B) for t in trozos(datos[n]["texto"])))
+    print(f"   1000 claves al azar: media {sum(otras18) / len(otras18):.0%}, la mejor {otras18[-1]:.0%}; "
+          f"con {m18:.0%} o más: {llegan18}.")
+    v18 = "pasa" if llegan18 < 5 else "se refuta" if llegan18 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en el del 27 de octubre: {v18}.")
+
     ok = (iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
-          and v12a == "pasa" and v12b == "pasa" and v13 == "pasa" and v14 == "pasa")
+          and v12a == "pasa" and v12b == "pasa" and v13 == "pasa" and v14 == "pasa" and v15 == "pasa" and v16 != "se refuta" and v17 != "se refuta" and v18 != "se refuta")
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

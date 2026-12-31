@@ -86,8 +86,9 @@ def descifrar(a):
                     continue
                 if dudoso and (q in sin_leer or p in sin_leer):
                     grupo.append((q, None, "sin leer"))
-                elif n in erratas or (dudoso and n + "~" in erratas):
-                    grupo.append((q, erratas.get(n) or erratas[n + "~"], "errata"))
+                elif p.lower() in erratas or n in erratas or (dudoso and n + "~" in erratas):
+                    # p.lower(): un signo impreso mal, con su puntuación («(2,» por «(2)», 27-10-1910)
+                    grupo.append((q, erratas.get(p.lower()) or erratas.get(n) or erratas[n + "~"], "errata"))
                 elif claro or entero:
                     grupo.append((q, q, "claro"))
                 else:
@@ -122,7 +123,7 @@ def suena(p):
 def main():
     raiz = pathlib.Path(sys.argv[1])
     datos = tomllib.loads((raiz / "datos/anuncios.toml").read_text(encoding="utf-8"))["anuncio"]
-    assert sorted(a["n"] for a in datos) == list(range(1, 95)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
+    assert sorted(a["n"] for a in datos) == list(range(1, 99)) and [a["fecha"] for a in datos] == sorted(a["fecha"] for a in datos)
     malos = tot = huecos = erratas = 0
     for a in datos:
         if not a["texto"]:

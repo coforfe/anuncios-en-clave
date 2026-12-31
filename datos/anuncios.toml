@@ -1625,6 +1625,81 @@ nota_es = "El «72» del principio es una inicial grande que ocupa dos renglones
 nota_en = "The “72” at the start is a large initial two lines deep. It is H. de A.'s first since 28 June. With the May key untouched it reads *ves como* (you see as), *un* (a), *te adoro con* (I adore you with), *…cura*, *vi…a mía* (my li…e) and *te envío mil besos* (I send you a thousand kisses); *modo que* (so that), *últimos días* (last days) and *poco mejor* (little better) are in clear. Misprints: twice there is a “(8)”, which is not in the key, where a c is needed (*como*, *con*); the page shows an 8, not the (6) of “(6) 175”, and it may be a badly printed (6). *do* is in clear where *de* is expected. Unread: the first line, “72 (6)(5(7)3g1463(7) 8 1¦2”, which with the key gives “ro c(asiguebis l t”: *casi* (almost) and *sigue* (goes on) can be seen, but no sentence comes out; the sign that ends it is a stray stroke; “(9) (2) x” at the start of the second line (“nd” and an x); “Ob1” at the end of the third and “2.” at the start of the fourth. Before *cura* comes “183”, which would give “uli”: the sense calls for *locura* (madness, 82), and we supply it. The sign that ends the fifth line is smudged: we supply the d of *vida* (life) from the sense. *Te adoro con locura* already appeared in October 1909 and April 1910. It is unsigned. 16 September 1910 was a Friday."
 
 [[anuncio]]
+n = 95
+fecha = "1910-10-03"
+periodico = "El Liberal"
+pagina = 4
+id = "a49c518c-1461-4ea1-9b50-cd7172fafdae"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Dos noches sin verte»"
+asunto_en = "“Two nights without seeing you”"
+texto = '''(2) 2 (7) (9 2 (ɔ) h4 (7) (7) 3 / (9) 647 1¦2 4, ¿354 (7) 1¦2 / 6634 (9)? ¿942863 (2) 5 (7)? 2t4 / (7) p4724 (7) 4; 1¦2 132 (6) 2 / (9) (2) 483732.'''
+erratas = { "9" = "n", "ɔ" = "c", "6634" = "abie" }
+lectura = '''Dos noches sin verte; ¿ya está bien? ¿Me olvidas? O te [e]spero; [?ese], tuyo con delirio.'''
+lectura_en = '''Two nights without seeing you; is that enough now? Do you forget me? Or I wait for you; [?S], yours with delirium.'''
+nota_es = "La «(2)» del principio es una inicial grande que ocupa dos renglones: es la d de «dos». Es el segundo de H. de A. después del verano, diecisiete días después del 16 de septiembre. Se lee entero con la clave de mayo sin tocar. La h de «noches», la p de «espero» y una t van en claro; la y se escribe con el 3 de la i («ia», «tuio»), como en otros anuncios suyos, y la v con el 6 de la b («ber», «olbidas»). Erratas: «(9» sin cerrar donde va la n de «noches»; un signo como una c al revés entre paréntesis donde va la c de «noches» (en la clave, «(6)»); y «6634» donde hace falta «5634», «a bien» (la clave da «bbien»). En «647» («ver») el 4 sale medio borrado. «2t4 (7) p4724 (7) 4» da «otespero ese»: «o te espero», con una sola e para las dos palabras (la otra la ponemos nosotros), y «ese», que puede ser el nombre de la letra S, el sitio que en otros anuncios llama «S»: así se entiende en el del 19 de octubre. Es una deducción. Antes ponía «te adoro con delirio» (noviembre de 1909, abril de 1910); aquí, «tuyo con delirio». No va firmado. El 3 de octubre de 1910 fue lunes."
+nota_en = "The “(2)” at the start is a large initial two lines deep: it is the d of *dos* (two). It is H. de A.'s second after the summer, seventeen days after 16 September. It reads in full with the May key untouched. The h of *noches* (nights), the p of *espero* (I wait) and a t are in clear; the y is written with the 3 of the i (*ia*, *tuio*), as in other notices of his, and the v with the 6 of the b (*ber*, *olbidas*). Misprints: “(9” left open where the n of *noches* goes; a sign like a reversed c in brackets where the c of *noches* goes (in the key, “(6)”); and “6634” where “5634”, *a bien*, is needed (the key gives “bbien”). In “647” (*ver*, to see) the 4 is half worn away. “2t4 (7) p4724 (7) 4” gives “otespero ese”: *o te espero* (or I wait for you), with a single e for the two words (we supply the other), and *ese*, which may be the name of the letter S, the place he calls “S” in other notices: that is how it reads in the one of 19 October. That is a deduction. Before he wrote *te adoro con delirio* (I adore you with delirium; November 1909, April 1910); here, *tuyo con delirio* (yours with delirium). It is unsigned. 3 October 1910 was a Monday."
+
+[[anuncio]]
+n = 96
+fecha = "1910-10-04"
+periodico = "El Liberal"
+pagina = 4
+id = "fb360d03-b304-45d6-86ab-383d4bb8a2c0"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Se divierte la suerte conmigo»"
+asunto_en = "“Luck makes sport of me”"
+texto = '''<<Cuando>> 95 (7) (2) 4 (7) 42 (7) / <<tengo de>> 64 7 1¦2 4 (7) 4 (3) / 3634 7 1¦2 4(?)5 <<suerte conmigo; / anoche lo ansiaba para saber / qué hiciste.>>'''
+erratas = { "3" = "d" }
+lectura = '''Cuando más deseos tengo de verte, se divierte [l]a suerte conmigo; anoche lo ansiaba para saber qué hiciste.'''
+lectura_en = '''Just when I most long to see you, luck makes sport of me; last night I longed for it, to know what you did.'''
+nota_es = "Sale al día siguiente del anterior, en la misma página 4. Medio en claro, como otros suyos de junio: van en clave «más deseos», «verte», «se divierte» y la a de «la»; el resto, en claro. Se lee con la clave de mayo sin tocar. La v de «verte» y «divierte» va con el 6 de la b. La d de «divierte» sale como «(3)», que no está en la clave: en la página se ve un 3 flojo, y puede ser un (2) mal impreso. El signo entre la e y la a de «te la» está empastado: la l la ponemos por el sentido. El 4 que sigue a «1¦2» en el segundo renglón también sale empastado. Los dos últimos «(7)» del primer renglón salen flojos. No va firmado. El 4 de octubre de 1910 fue martes."
+nota_en = "It appeared the day after the previous one, on the same page 4. Half in clear, like others of his from June: *más deseos* (most longing), *verte* (to see you), *se divierte* (makes sport) and the a of *la* (the) are in cipher; the rest is in clear. It reads with the May key untouched. The v of *verte* and *divierte* is written with the 6 of the b. The d of *divierte* comes out as “(3)”, which is not in the key: the page shows a faint 3, and it may be a badly printed (2). The sign between the e and the a of *te la* is smudged: we supply the l from the sense. The 4 after “1¦2” in the second line is smudged too. The last two “(7)” of the first line are faint. It is unsigned. 4 October 1910 was a Tuesday."
+
+[[anuncio]]
+n = 97
+fecha = "1910-10-19"
+periodico = "El Liberal"
+pagina = 4
+id = "809847b7-1d1d-4a52-bbe1-b596c653ca70"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Te lo advierto para que no vayas»"
+asunto_en = "“I warn you so that you do not go”"
+texto = '''<<Hoy por la mañana se>> 4 (7) / 1¦2 4754 (?) 4 (7) 4; <<te lo ad- / vierto para que>> (9) 26535 (7); / <<por la tarde sí está libre>> 4 (7) / 4, 1¦2 45 (2) 272.'''
+lectura = '''Hoy por la mañana se estera e[n] ese; te lo advierto para que no vayas; por la tarde sí está libre ese, te adoro.'''
+lectura_en = '''This morning they are laying the mats i[n] S; I warn you so that you do not go; in the afternoon S is free, I adore you.'''
+nota_es = "Medio en claro. Con la clave de mayo sin tocar se leen «estera e…», «ese» dos veces, «no vayas» y «te adoro». «Se estera» es que ponen esteras en el suelo, cosa del otoño. «Ese» es, seguramente, el nombre de la letra S: el sitio que en otros anuncios llama «S». Es una deducción, y explicaría también el «ese» del 3 de octubre. El signo entre paréntesis después de «4754» no se lee (son unos trazos sueltos): por el sentido sería «(9)», la n de «en», y la ponemos nosotros. En «4754» el 5 podría ser un 3; con el 5 sale «erae», que cuadra. La y de «vayas» va con el 3 de la i y la v con el 6 de la b, como siempre. No va firmado. El 19 de octubre de 1910 fue miércoles."
+nota_en = "Half in clear. With the May key untouched it reads *estera e…* (lay mats i…), *ese* twice, *no vayas* (do not go) and *te adoro* (I adore you). *Se estera* means they are laying mats on the floor, an autumn task. *Ese* is most likely the name of the letter S: the place he calls “S” in other notices. That is a deduction, and it would also explain the *ese* of 3 October. The bracketed sign after “4754” cannot be read (a few stray strokes): the sense calls for “(9)”, the n of *en* (in), and we supply it. In “4754” the 5 could be a 3; the 5 gives *erae*, which fits. The y of *vayas* is written with the 3 of the i and the v with the 6 of the b, as always. It is unsigned. 19 October 1910 was a Wednesday."
+
+[[anuncio]]
+n = 98
+fecha = "1910-10-27"
+periodico = "El Liberal"
+pagina = 4
+id = "31c60832-d37e-491c-b278-a56f0af5948e"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Tan desgraciado como siempre»"
+asunto_en = "“As wretched as ever”"
+texto = '''<<Otro día no me hubiera im- / portado tanto tu ausencia / como ayer, por varias cir- / cunstancias.>> 1¦2 5 (9) (2) 4 (7) / g 75 (6) 35 (2, 2 (6) 292. / <<Siempre.>>'''
+erratas = { "(2," = "d" }
+lectura = '''Otro día no me hubiera importado tanto tu ausencia como ayer, por varias circunstancias. Tan desgraciado como siempre.'''
+lectura_en = '''Another day your absence would not have mattered to me as much as yesterday, for several reasons. As wretched as ever.'''
+nota_es = "Casi todo en claro: solo va en clave «tan desgraciado como». Se lee con la clave de mayo sin tocar; la g de «desgraciado» va en claro, como otras letras sueltas en sus anuncios. Errata: «(2,», con una coma en lugar del paréntesis de cierre, donde va la d de «desgraciado». «Siempre.» va en claro en el último renglón, con mayúscula y tras un punto: puede cerrar la frase («tan desgraciado como siempre») o ser su despedida, como en otros anuncios suyos («Siempre», «Siempre delirio»). No va firmado. El 27 de octubre de 1910 fue jueves."
+nota_en = "Almost all in clear: only *tan desgraciado como* (as wretched as) is in cipher. It reads with the May key untouched; the g of *desgraciado* is in clear, like other single letters in his notices. Misprint: “(2,”, with a comma instead of the closing bracket, where the d of *desgraciado* goes. *Siempre.* (always) is in clear on the last line, capitalised and after a full stop: it may end the sentence (*tan desgraciado como siempre*, as wretched as ever) or be his sign-off, as in other notices of his (*Siempre*, *Siempre delirio*). It is unsigned. 27 October 1910 was a Thursday."
+
+[[anuncio]]
 n = 54
 fecha = "1911-01-05"
 periodico = "Nuevo Mundo"

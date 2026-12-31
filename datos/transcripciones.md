@@ -1507,6 +1507,77 @@ Leído como errata o con otra grafía: `8` → «c»; `do` → «de».
 
 El «72» del principio es una inicial grande que ocupa dos renglones. Es el primero de H. de A. desde el 28 de junio. Con la clave de mayo sin tocar se lee «ves como», «un», «te adoro con», «…cura», «vi…a mía» y «te envío mil besos»; «modo que», «últimos días» y «poco mejor» van en claro. Erratas: dos veces sale «(8)», que no está en la clave, donde hace falta una c («como», «con»); en la página se ve un 8, no el (6) de «(6) 175», y puede ser un (6) mal impreso. «do» está en claro donde se espera «de». Sin leer: el primer renglón, «72 (6)(5(7)3g1463(7) 8 1¦2», que con la clave da «ro c(asiguebis l t»: se ven «casi» y «sigue», pero no sale una frase; el signo que lo cierra es un trazo suelto; «(9) (2) x» al principio del segundo («nd» y una x); «Ob1» al final del tercero y «2.» al principio del cuarto. Antes de «cura» va «183», que daría «uli»: por el sentido sería «locura» (82), y la ponemos nosotros. El signo que cierra el quinto renglón está empastado: la d de «vida» la ponemos por el sentido. «Te adoro con locura» ya salía en octubre de 1909 y en abril de 1910. No va firmado. El 16 de septiembre de 1910 fue viernes.
 
+## 95. 1910-10-03, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=a49c518c-1461-4ea1-9b50-cd7172fafdae&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+(2) 2 (7) (9 2 (ɔ) h4 (7) (7) 3
+(9) 647 1¦2 4, ¿354 (7) 1¦2
+6634 (9)? ¿942863 (2) 5 (7)? 2t4
+(7) p4724 (7) 4; 1¦2 132 (6) 2
+(9) (2) 483732.
+```
+
+**Lectura.** Dos noches sin verte; ¿ya está bien? ¿Me olvidas? O te [e]spero; [?ese], tuyo con delirio.
+
+Leído como errata o con otra grafía: `9` → «n»; `ɔ` → «c»; `6634` → «abie».
+
+La «(2)» del principio es una inicial grande que ocupa dos renglones: es la d de «dos». Es el segundo de H. de A. después del verano, diecisiete días después del 16 de septiembre. Se lee entero con la clave de mayo sin tocar. La h de «noches», la p de «espero» y una t van en claro; la y se escribe con el 3 de la i («ia», «tuio»), como en otros anuncios suyos, y la v con el 6 de la b («ber», «olbidas»). Erratas: «(9» sin cerrar donde va la n de «noches»; un signo como una c al revés entre paréntesis donde va la c de «noches» (en la clave, «(6)»); y «6634» donde hace falta «5634», «a bien» (la clave da «bbien»). En «647» («ver») el 4 sale medio borrado. «2t4 (7) p4724 (7) 4» da «otespero ese»: «o te espero», con una sola e para las dos palabras (la otra la ponemos nosotros), y «ese», que puede ser el nombre de la letra S, el sitio que en otros anuncios llama «S»: así se entiende en el del 19 de octubre. Es una deducción. Antes ponía «te adoro con delirio» (noviembre de 1909, abril de 1910); aquí, «tuyo con delirio». No va firmado. El 3 de octubre de 1910 fue lunes.
+
+## 96. 1910-10-04, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=fb360d03-b304-45d6-86ab-383d4bb8a2c0&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Cuando 95 (7) (2) 4 (7) 42 (7)
+tengo de 64 7 1¦2 4 (7) 4 (3)
+3634 7 1¦2 4(?)5 suerte conmigo;
+anoche lo ansiaba para saber
+qué hiciste.
+```
+
+**Lectura.** Cuando más deseos tengo de verte, se divierte [l]a suerte conmigo; anoche lo ansiaba para saber qué hiciste.
+
+Leído como errata o con otra grafía: `3` → «d».
+
+Sale al día siguiente del anterior, en la misma página 4. Medio en claro, como otros suyos de junio: van en clave «más deseos», «verte», «se divierte» y la a de «la»; el resto, en claro. Se lee con la clave de mayo sin tocar. La v de «verte» y «divierte» va con el 6 de la b. La d de «divierte» sale como «(3)», que no está en la clave: en la página se ve un 3 flojo, y puede ser un (2) mal impreso. El signo entre la e y la a de «te la» está empastado: la l la ponemos por el sentido. El 4 que sigue a «1¦2» en el segundo renglón también sale empastado. Los dos últimos «(7)» del primer renglón salen flojos. No va firmado. El 4 de octubre de 1910 fue martes.
+
+## 97. 1910-10-19, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=809847b7-1d1d-4a52-bbe1-b596c653ca70&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Hoy por la mañana se 4 (7)
+1¦2 4754 (?) 4 (7) 4; te lo ad-
+vierto para que (9) 26535 (7);
+por la tarde sí está libre 4 (7)
+4, 1¦2 45 (2) 272.
+```
+
+**Lectura.** Hoy por la mañana se estera e[n] ese; te lo advierto para que no vayas; por la tarde sí está libre ese, te adoro.
+
+Medio en claro. Con la clave de mayo sin tocar se leen «estera e…», «ese» dos veces, «no vayas» y «te adoro». «Se estera» es que ponen esteras en el suelo, cosa del otoño. «Ese» es, seguramente, el nombre de la letra S: el sitio que en otros anuncios llama «S». Es una deducción, y explicaría también el «ese» del 3 de octubre. El signo entre paréntesis después de «4754» no se lee (son unos trazos sueltos): por el sentido sería «(9)», la n de «en», y la ponemos nosotros. En «4754» el 5 podría ser un 3; con el 5 sale «erae», que cuadra. La y de «vayas» va con el 3 de la i y la v con el 6 de la b, como siempre. No va firmado. El 19 de octubre de 1910 fue miércoles.
+
+## 98. 1910-10-27, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=31c60832-d37e-491c-b278-a56f0af5948e&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Otro día no me hubiera im-
+portado tanto tu ausencia
+como ayer, por varias cir-
+cunstancias. 1¦2 5 (9) (2) 4 (7)
+g 75 (6) 35 (2, 2 (6) 292.
+Siempre.
+```
+
+**Lectura.** Otro día no me hubiera importado tanto tu ausencia como ayer, por varias circunstancias. Tan desgraciado como siempre.
+
+Leído como errata o con otra grafía: `(2,` → «d».
+
+Casi todo en claro: solo va en clave «tan desgraciado como». Se lee con la clave de mayo sin tocar; la g de «desgraciado» va en claro, como otras letras sueltas en sus anuncios. Errata: «(2,», con una coma en lugar del paréntesis de cierre, donde va la d de «desgraciado». «Siempre.» va en claro en el último renglón, con mayúscula y tras un punto: puede cerrar la frase («tan desgraciado como siempre») o ser su despedida, como en otros anuncios suyos («Siempre», «Siempre delirio»). No va firmado. El 27 de octubre de 1910 fue jueves.
+
 ## 54. 1911-01-05, *Nuevo Mundo*, p. 34
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=bf2f1f7b-b547-4d8c-b6fc-abfc8208d22f&page=34) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
