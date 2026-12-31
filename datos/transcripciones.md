@@ -57,7 +57,7 @@ R6c7b72 23c5rt5 45y62r, que deseaba con toda el
 315l3m5, pues me tenía p1r68c9p5d8, tanto tiem-
 po sin 326l2l5. Tu 4r6t2r5t8, 72d65l, estoy 4l8c28,
 con 2346l, porque 6s2t531 6nc5nt25d84r5. Sigo 7n-
-v5r75bl2l6 en todo, menos en 996r6rt26 que eso au-
+v5r75b2l6 en todo, menos en 996r6rt26 que eso au-
 menta por momentos, como el d6s628 de 42v6r1t6.
 ¿Lo conseguiremos pronto? ¡Qué d7c2h5! Espero
 con ansia el día que me digas 42v63n. Estoy algo
@@ -67,9 +67,9 @@ Tuyo—Zaragoza.
 
 **Lectura.** Recibí carta ayer, que deseaba con toda el alma, pues me tenía preocupado tanto tiempo sin ella. Tu retrato, ideal; estoy loco con él, porque está encantadora. Sigo invariable en todo, menos en quererte, que eso aumenta por momentos, como el deseo de verte. ¿Lo conseguiremos pronto? ¡Qué dicha! Espero con ansia el día que me digas «ven». Estoy algo acatarrado; no es nada. Está aquí Miss Dutton. Tuyo, Zaragoza.
 
-Leído como errata o con otra grafía: `7nv5r75bl2l6` → «invariable»; `996r6rt26` → «quererte».
+Leído como errata o con otra grafía: `996r6rt26` → «quererte».
 
-Clave nueva: las vocales van en números del 5 al 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) y los números 1, 2, 3 y 4 no valen nada: están de relleno, para despistar. Lo demás va en claro. De 20 palabras en clave, 18 salen letra a letra. En dos hay que cambiar un signo: «7nv5r75bl2l6» da «invariablle» (en esta letra el 1 y la l casi no se distinguen, y una de las dos tiene que ser un 1) y «996r6rt26» empieza con lo que parece un 9 donde hace falta una q («quererte»). Firma «Zaragoza», que puede ser un apodo o la ciudad desde la que escribe. «Miss Dutton» es un nombre; no intentamos saber quién era. Es la única carta con esta clave que hemos encontrado.
+Clave nueva: las vocales van en números del 5 al 9 (5 = a, 6 = e, 7 = i, 8 = o, 9 = u) y los números 1, 2, 3 y 4 no valen nada: están de relleno, para despistar. Lo demás va en claro. De 20 palabras en clave, 19 salen letra a letra. En una hay que cambiar un signo: «996r6rt26» empieza con lo que parece un 9 donde hace falta una q («quererte»). «7nv5r75b2l6» da «invariable»; en la primera copia pusimos una l de más, y Cyphersolver nos lo señaló (aviso 5260). Firma «Zaragoza», que puede ser un apodo o la ciudad desde la que escribe. «Miss Dutton» es un nombre; no intentamos saber quién era. Es la única carta con esta clave que hemos encontrado.
 
 ## 31. 1908-01-09, *Nuevo Mundo*, p. 30
 
@@ -1271,11 +1271,11 @@ El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el �
 Procura contestar casi vuelta correo bohuyuqi-yul para tener(?) alegría recibir noticias directas tuyas antes salir viaje viendo pollihuquip que son mi vida. Que lo deseo mucho y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte kukul de lo que eres para(?) mí y lo que me enamoras y te quiero desenfrenadamente cada día más. Tuyísimo muy celoso hoy tu—Radamés.
 ```
 
-**Lectura.** Procura contestar casi vuelta correo felicitación, para tener alegría recibir noticias directas tuyas antes salir viaje, viendo señalitas, que son mi vida. Que lo deseo mucho, y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte [?mimín] de lo que eres para mí y lo que me enamoras, y te quiero desenfrenadamente cada día más. Tuyísimo, muy celoso hoy, tu Radamés.
+**Lectura.** Procura contestar casi vuelta correo felicitación, para tener alegría recibir noticias directas tuyas antes salir viaje, viendo señalitas, que son mi vida. Que lo deseo mucho, y consuelan tristeza del temor que desde hace algún tiempo sabes tanto me hace sufrir. No he de dejar añadir decirte, mimín, de lo que eres para mí y lo que me enamoras, y te quiero desenfrenadamente cada día más. Tuyísimo, muy celoso hoy, tu Radamés.
 
 Leído como errata o con otra grafía: `bohuyuqi-yul` → «felicitación»; `pollihuquip` → «señalitas».
 
-Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, como en la carta 44. «Kukul» da «mimín», que no conocemos; puede ser de la familia de «mimosín», que usa en otras cartas. La damos como dudosa. En lo que va en claro, «tener» y «para» tienen una letra que no se ve.
+Tres palabras en clave. A «bohuyuqi-yul» le falta una a: la clave da «felicita-cin», y con «yual» daría «felicitación»; en la página se lee «yul». «Pollihuquip» lleva una u de más, igual que en la carta 44 (diciembre de 1909); antes de esa fecha escribía «pollihuqip», cinco veces. «Kukul» da «mimín» letra a letra. No viene en los diccionarios, pero se forma como los cariños que él usa con -ín: en clave escribe «kukapul» (mimosín) cuatro veces, de febrero de 1909 a abril de 1911, y en claro, «mimosín», «celosín», «angelín» y «Nandín». «Mimín» sería «mimo» + -ín (inferido). En lo que va en claro, «tener» y «para» tienen una letra que no se ve.
 
 ## 84. 1910-05-07, *El Liberal*, p. 4
 

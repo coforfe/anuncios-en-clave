@@ -21,7 +21,8 @@ import itertools, pathlib, random, re, sys, unicodedata
 
 SEED = 20261230
 AJUSTE = ["R6c7b72", "23c5rt5", "45y62r", "315l3m5", "p1r68c9p5d8", "4r6t2r5t8", "72d65l", "4l8c28"]
-SIGUIENTES = ["326l2l5", "2346l", "6s2t531", "6nc5nt25d84r5", "7nv5r75bl2l6", "996r6rt26",
+SIGUIENTES = ["326l2l5", "2346l", "6s2t531", "6nc5nt25d84r5", "7nv5r75b2l6", "996r6rt26",
+              # «7nv5r75b2l6»: corregido el 2026-12-31 tras el aviso 5260 (antes copiamos una l de más).
               "d6s628", "42v6r1t6", "d7c2h5", "42v63n", "5c5t5r2r5d48", "42d9t2t8n"]
 # Léxico neutral: el Quijote más la misma lista de palabras de hacia 1900 de leer_radames.py.
 # No se añade ninguna palabra sacada de esta lectura.
