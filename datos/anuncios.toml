@@ -1473,6 +1473,100 @@ nota_es = "El 1 de «1¦2» es una inicial grande. Se lee entero, sin erratas. C
 nota_en = "The 1 of “1¦2” is a large initial. It reads in full, with no misprints. With the April key untouched come *ten mucho cuidado con* (take great care with), *apreturas y tíos* (crushes and fellows), *no te* and *de lo que te adoro* (how much I adore you). The two missing words need the bare 6 as b: “tranbías” (*tranvías*, trams) and “olbides” (*olvides*, forget). This confirms the sign: the notice was found after the sign was proposed from notices 83 and 84. The h of *mucho* is in clear."
 
 [[anuncio]]
+n = 88
+fecha = "1910-06-02"
+periodico = "El Liberal"
+pagina = 4
+id = "019daf26-3c1f-4b17-aa05-2988f6163fe3"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Respirando tu aliento»"
+asunto_en = "“Breathing your breath”"
+texto = '''<<Es indudable que>> 1¦2 45 (2) 2 / 72 95 (7) (6) 15 (9) 1¦2 2 95 / (7) <<estoy á tu lado>> 63 (2) 5 935, / 74 (7) p 375 (9) (2) 2 1¦2 1 5834 / (9) 1¦2 2, <<junto á>> 4 (7) 4 (6) 147 / p 2 932 1¦2 5 (9) 3 (2) 458 <<que>> / <<tan>> 82-(6) 2 94 p 2 (9) 4. <<Fuí á>> / <<la 1 cha de ohi>> 2~, <<pero no vi.>>'''
+sin_leer = ["2"]
+lectura = '''Es indudable que te adoro más cuanto más estoy á tu lado, vida mía, respirando tu aliento, junto á ese cuerpo mío tan ideal, que tan loco me pone. Fuí á la [?1 cha de ohi] [...], pero no vi.'''
+lectura_en = '''There is no doubt that I adore you more the more I am at your side, my life, breathing your breath, next to that body of mine so ideal, that drives me so mad. I went to the [?1 cha de ohi] […], but did not see.'''
+nota_es = "La E es una inicial grande. Con la clave de mayo sin tocar se lee todo lo cifrado menos el último signo: «te adoro más cuanto más», «vida mía», «respirando tu aliento», «ese cuerpo mío tan ideal», «loco me pone». La p va en claro dentro de lo cifrado, como en mayo. El final, «Fuí á la 1 cha de ohi 2», no lo sabemos leer: «1 cha de ohi» va en claro y el 2 suelto daría una o. «cha» sale también, en claro, el 28 de junio (anuncio 92). El 2 de junio de 1910 fue jueves."
+nota_en = "The E is a large initial. With the May key untouched, all the cipher reads except the last sign: *te adoro más cuanto más* (I adore you more the more), *vida mía* (my life), *respirando tu aliento* (breathing your breath), *ese cuerpo mío tan ideal* (that body of mine so ideal), *loco me pone* (drives me mad). The p is in clear inside the cipher, as in May. We cannot read the end, “Fuí á la 1 cha de ohi 2”: “1 cha de ohi” is in clear and the bare 2 would give an o. *cha* also appears, in clear, on 28 June (notice 92). 2 June 1910 was a Thursday."
+
+[[anuncio]]
+n = 89
+fecha = "1910-06-03"
+periodico = "El Liberal"
+pagina = 4
+id = "9485d908-082a-438f-87f1-2563ce0efd3e"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Me volví loco»"
+asunto_en = "“I went mad”"
+texto = '''<<Con tanta variación>> (2) 463 / (7) 3862~ (7) <<me volví loco; / me daba el corazón que no / te iba á ver; tú has tenido / la culpa, pues debiste desde / el primer momento asegurar>> / (6) 5774 1¦2 475.'''
+erratas = { "3862~" = "illo" }
+lectura = '''Con tanta variación de visillos me volví loco; me daba el corazón que no te iba á ver; tú has tenido la culpa, pues debiste desde el primer momento asegurar carretera.'''
+lectura_en = '''With so much shifting of the net curtains I went mad; my heart told me I was not going to see you; it was your fault, for you should have secured the road from the very first moment.'''
+nota_es = "La C es una inicial grande. Casi todo va en claro. Lo cifrado, con la clave de mayo sin tocar, da «debisilbos» y «carretera». El tercer signo de «3862» parece un 6 o un 8 roto: con un 8 sale «de visillos», que es lo que pide la frase; en mayo la b vale también v. No sabemos qué quiere decir «asegurar carretera». El 3 de junio de 1910 fue viernes."
+nota_en = "The C is a large initial. Almost everything is in clear. The cipher, with the May key untouched, gives “debisilbos” and *carretera* (road). The third sign of “3862” looks like a 6 or a broken 8: with an 8 it gives *de visillos* (of the net curtains), which the sentence needs; in May the b also stands for v. We do not know what *asegurar carretera* (secure the road) means. 3 June 1910 was a Friday."
+
+[[anuncio]]
+n = 90
+fecha = "1910-06-22"
+periodico = "El Liberal"
+pagina = 6
+id = "466f3be2-96d9-4bac-b808-07e47f8ea72e"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«¿Te acuerdas de mí?»"
+asunto_en = "“Do you remember me?”"
+texto = '''(2) 463592 (7) 64 7 (9) 2 (7) 233- / 48 6347 (9) 4 (7); 1¦2 4 5 (2) / 272 ¿1¦2 45 (6) 14 7 (2) 5 (7) (2) / 493?'''
+lectura = '''Debíamos vernos [h]oy y el viernes; te adoro. ¿Te acuerdas de mí?'''
+lectura_en = '''We were to see each other today and on Friday; I adore you. Do you remember me?'''
+nota_es = "El (2) del principio es una inicial grande. Va todo cifrado y se lee entero con la clave de mayo sin tocar, sin erratas: el 6 suelto es la b de «debíamos» y la v de «vernos» y «viernes». La h de «hoy» no se escribe. El 9 de «493» está roto. El 22 de junio de 1910 fue miércoles."
+nota_en = "The (2) at the start is a large initial. It is all in cipher and reads in full with the May key untouched, with no misprints: the bare 6 is the b of *debíamos* (we were to) and the v of *vernos* (see each other) and *viernes* (Friday). The h of *hoy* (today) is not written. The 9 of “493” is broken. 22 June 1910 was a Wednesday."
+
+[[anuncio]]
+n = 91
+fecha = "1910-06-27"
+periodico = "El Liberal"
+pagina = 4
+id = "0961d21d-26e0-48b9-b072-95fbd5f35605"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«No te verá nadie»"
+asunto_en = "“Nobody will see you”"
+texto = '''<<No podemos en unos días>> / 376~ Sp~ 2758-66~ (9)~ 3~ 94~ (7)~; / <<hoy>> (7) 365 (7) 1¦2 44 (7) p47574 / (6) 5775 (9) z5 <<para que veas>> / (2) 2 (9) (2) 4 (9) 2 (7) 647492 / (7), <<pues ya tengo tomadas>> / 56 3 1¦2 5 (6) 32 (9) 934 (9) 1¦2 / 75 (7) <<dure>> 852676~; <<no lo dejes / si puedes mira que>> 852675 (2) / 17575 <<quince>> (2) 35 (7) 4 (7) 1 / (9) <<buen>> (7) 3 1¦2 323 (9) 2 1¦2 / 46475 (9) 5 (2) 84~.'''
+erratas = { "852676~" = "la obra", "84~" = "ie" }
+sin_leer = ["376", "Sp", "2758-66", "(9)", "3", "94", "(7)"]
+lectura = '''No podemos en unos días [...]; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.'''
+lectura_en = '''We cannot in a few days […]; today, if you go, I will wait for you [in] Carranza so that you see where we will meet, for I have already taken a room while the work lasts; do not miss it, if you can; mind that the work will last fifteen days. It is a good place and nobody will see you.'''
+nota_es = "La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea, «376 Sp 2758-66 (9) 3 94 (7)», da «irb Sp oral-bb nimes»: no la sabemos leer. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes."
+nota_en = "The N is a large initial. With the May key untouched come *si vas te esperaré* (if you go I will wait for you), *donde nos veremos* (where we will meet), *habitación mientras* (a room while), *la obra durará* (the work will last), *días; es un* (days; it is a) and *sitio y no te verá nadie* (place and nobody will see you). The second line, “376 Sp 2758-66 (9) 3 94 (7)”, gives “irb Sp oral-bb nimes”: we cannot read it. “852676” gives “laobrb”: with a 5 at the end, *la obra* (the work), as it comes two lines below. “84” gives “le”: with a 3 instead of the 8, *nadie* (nobody); in this print the 3 and the 8 look alike. The z and the p are in clear inside the cipher. The h of *habitación* is not written; *tomadas* (taken) is printed like that, in the plural, in clear. 27 June 1910 was a Monday."
+
+[[anuncio]]
+n = 92
+fecha = "1910-06-28"
+periodico = "El Liberal"
+pagina = 4
+id = "87633b9a-c498-482a-934d-2877709c3afd"
+sistema = "hda10b"
+modo = "normal"
+grupo = "hda"
+firma = ""
+asunto_es = "«Supuse que estarías peor»"
+asunto_en = "“I supposed you would be worse”"
+texto = '''(6) 292 <<2.ª>> (7) 4 (9) 58 (6) 5884 / 4 (7) 1¦2 1 645 (7) 1¦2 5 <<las / 9; me fuí contrariado porque / supuse que>> 4 (7) 1¦2 5735 (7) / p427. <<En cha>> 1¦2 4 (2) 4 (6) 35 / (7) 3 <<habías>> 72 1¦2 285 <<nota que / te dí por la mañana.>>'''
+lectura = '''Como 2.ª señal, calle; estuve [h]asta las 9; me fuí contrariado porque supuse que estarías peor. En [?cha] te decía si habías roto la nota que te dí por la mañana.'''
+lectura_en = '''As 2nd signal, street; I was there until 9; I left upset because I supposed you would be worse. In [?cha] I asked you whether you had torn up the note I gave you in the morning.'''
+nota_es = "El (6) del principio es una inicial grande. Con la clave de mayo sin tocar se lee todo lo cifrado: «como», «señal, calle», «estuve hasta», «estarías peor», «te decía si» y «roto la». «2.ª» va en claro, como el «2.ª» y el «3.ª» de mayo. La h de «hasta» no se escribe. «cha» va en claro y no sabemos qué es; sale también el 2 de junio (anuncio 88). El 28 de junio de 1910 fue martes."
+nota_en = "The (6) at the start is a large initial. With the May key untouched all the cipher reads: *como* (as), *señal, calle* (signal, street), *estuve hasta* (I was there until), *estarías peor* (you would be worse), *te decía si* (I asked you whether) and *roto la* (torn the). “2.ª” is in clear, like the “2.ª” and “3.ª” of May. The h of *hasta* (until) is not written. *cha* is in clear and we do not know what it is; it also appears on 2 June (notice 88). 28 June 1910 was a Tuesday."
+
+[[anuncio]]
 n = 53
 fecha = "1910-07-28"
 periodico = "Nuevo Mundo"

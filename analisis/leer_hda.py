@@ -41,6 +41,11 @@ Qué hace:
         solo en los tres encontrados después, 85, 86 y 87, probando las 25 letras para el 6 suelto con el resto de
         la clave sin tocar. Pasa si la letra que más castellano da es b o v; se refuta si la c, el valor de 1909, da
         tanto o más que la mejor de b y v.
+ 13. junio de 1910 (88 a 92: 2, 3, 22, 27 y 28 de junio), encontrados con el detector el 30-12-2026, después de
+     cerrar la clave de mayo, y copiados de la página antes de medir. Escrito el 31-12-2026, antes de medir: la clave
+     de mayo sin tocar (el 6 suelto, b) sobre los cinco, contra 1000 claves al azar sobre los mismos 14 signos, como
+     en el 11 y el 12a. Pasa si menos de 5 llegan a la clave; se refuta si llegan 50 o más. Se dan también, sin que
+     decidan nada, la clave de abril (el 6 suelto, c) y un control positivo con una frase cifrada con la clave de mayo.
 Qué la refutaría (escrito antes de ejecutar): que en los anuncios de prueba la clave no diera más castellano que
 la mayoría de las claves al azar, o que alguna clave al azar diera tanto como ella.
 Lee la copia de datos/anuncios.toml tal cual, con sus erratas de imprenta, sin corregir nada.
@@ -60,6 +65,7 @@ SIGNOS10 = SIGNOS + "σδκ"                       # en 1910 N = «(9)»; σ = �
 CLAVE10 = dict(zip(SIGNOS10, "aeiou" "crlm" "nt" "sdc"))
 MAYO, MAYO_PROPUESTO, MAYO_PRUEBA = (83, 84, 85, 86, 87), (83, 84), (85, 86, 87)   # mayo de 1910
 CLAVE10B = CLAVE10 | {"6": "b"}                  # mayo de 1910: el 6 suelto es b (que vale también v)
+JUNIO = (88, 89, 90, 91, 92)                     # junio de 1910: la clave de mayo sin tocar
 CLAVE = dict(zip(SIGNOS, "aeiou" "crlm" "nt"))
 LETRAS = "abcdefghijlmnñopqrstuvxyz"            # 25 letras, sin k ni w, como en los anuncios de la época
 MODERNAS = """tren tranvía teléfono telegrama correo anuncio periódico escríbeme contéstame espérame recuerdos besos beso
@@ -316,8 +322,31 @@ def main():
             "se refuta" if puntos["c"] >= mejor_bv else "no se puede decir")
     print(f"   El 6 suelto = b o v, en los tres de después: {v12b} (la mejor letra es la {por_letra[0][1]}).")
 
+    jun = [t for n in JUNIO for t in trozos(datos[n]["texto"])]
+    m13 = nota(jun, lexico, CLAVE10B)
+    rng8 = random.Random(SEED + 7)
+    otras13 = sorted(nota(jun, lexico, dict(zip(SIGNOS10, (rng8.choice(LETRAS) for _ in SIGNOS10)))) for _ in range(1000))
+    llegan13 = sum(x >= m13 for x in otras13)
+    print(f"\n13. Junio de 1910, {', '.join(str(n) for n in JUNIO)} ({sum(len(t) for t in jun)} signos en clave), "
+          f"con la clave de mayo sin tocar: {m13:.0%} en palabras")
+    for n in JUNIO:
+        cif = trozos(datos[n]["texto"])
+        print(f"   {n} ({datos[n]['fecha']}): {nota(cif, lexico, CLAVE10B):.0%}  " + " | ".join(leer(t, CLAVE10B) for t in cif))
+    print(f"   1000 claves al azar: media {sum(otras13) / len(otras13):.0%}, la mejor {otras13[-1]:.0%}; "
+          f"con {m13:.0%} o más: {llegan13}.")
+    print(f"   Sin decidir nada: la clave de abril (6 suelto = c) da {nota(jun, lexico, CLAVE10):.0%} en palabras.")
+    frase = "te espero el sabado en la calle de siempre y no olbides que te adoro"
+    inv = {v: k for k, v in CLAVE10B.items()}
+    cif = "".join(inv.get(c, c) for c in frase.replace(" ", ""))
+    esp = "".join(c + (" " if rng8.random() < 0.25 else "") for c in cif)
+    vuelta = leer(esp.replace(" ", ""), CLAVE10B)
+    impresa = esp.replace("N", "(9)").replace("T", "1¦2").replace("σ", "(7)").replace("δ", "(2)").replace("κ", "(6)")
+    print(f"   Control positivo: «{frase}»\n   cifrada: {impresa}\n   leída: {vuelta} → {cubre(vuelta, lexico) / len(vuelta):.0%} en palabras")
+    v13 = "pasa" if llegan13 < 5 else "se refuta" if llegan13 >= 50 else "no se puede decir"
+    print(f"   La clave de mayo, en los cinco de junio: {v13}.")
+
     ok = (iguales == 0 and buena > azar[len(azar) // 2] and llegan10 < 5 and v11 == "pasa"
-          and v12a == "pasa" and v12b == "pasa")
+          and v12a == "pasa" and v12b == "pasa" and v13 == "pasa")
     print("\nResultado:", "la clave pasa la prueba." if ok else "LA CLAVE NO PASA LA PRUEBA.")
     sys.exit(0 if ok else 1)
 

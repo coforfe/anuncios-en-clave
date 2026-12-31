@@ -52,4 +52,4 @@ for a in datos:
 
 serie = [a for a in datos if a["grupo"] == "serie"]
 print(len(datos), "anuncios;", len(serie), "de la serie 1908-09;", sum(bool(a["texto"]) for a in datos), "vistos en la página")
-assert len(datos) == 87 and len(serie) == 22 and len({a["n"] for a in datos}) == 87
+assert len(datos) == 92 and len(serie) == 22 and len({a["n"] for a in datos}) == 92

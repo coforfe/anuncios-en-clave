@@ -13,7 +13,7 @@
 
 <sub>Images: Biblioteca Nacional de España, Hemeroteca Digital, *El Liberal*, 4 October 1908, p. 6, CC BY 4.0. The red box is ours.</sub>
 
-From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **87 notices in cipher** we have found in the Spanish press before the Civil War: 85 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
+From what they say, the writers could not meet or talk freely. They had one way out: to place a classified notice and disguise it a little. This page gathers the **92 notices in cipher** we have found in the Spanish press before the Civil War: 90 read and 2 unread. We have searched up to July 1936, but all those found date from 1907 to 1913. For each one we give the copy, the reading and whatever is not understood.
 
 **Why they are hard to find.** The notice takes up less than 0.3% of the page, among dozens of classified ads and shop advertisements. Nothing marks it out. And the text that the National Library's machine has read on that page says «Arucol noc oroda t i . Edecus t4 ql4 ol 43cr3b4m4;»: it mixes up letters and numbers, so searching by words often fails. One has to find the page, look at it and copy the notice by hand.
 
@@ -25,7 +25,7 @@ From what they say, the writers could not meet or talk freely. They had one way 
 2. **[During the war](guerra.md)**, from 18 July 1936 to 1 April 1939: a first look at the press, with no message in cipher so far. Military messages in cipher will go in a separate chapter.
 3. **After the war.**
 
-> **How reliable they are.** We have looked at 86 of the 87 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
+> **How reliable they are.** We have looked at 91 of the 92 notices on the digitised page, enlarged; the one in *ABC* we know only from a fragment. The readings are by a Claude model and **have yet to be reviewed by an expert**. No attempt is made to find out who the writers were; they use initials or nicknames.
 
 <a id="clave"></a>
 
@@ -44,7 +44,7 @@ The keys are very simple. They would not hold out against a patient reader. We s
 | **Numbers 56789, padded** | 5 = a, 6 = e, 7 = i, 8 = o, 9 = u. The numbers 1, 2, 3 and 4 stand for nothing: they are slipped between the letters to throw the reader off. Only in some words. | `42v6r1t6` → verte | 49 |
 | **Numbers 54321 and 6789** | The vowels as in 54321 (5 = a, 4 = e, 3 = i, 2 = o, 1 = u), plus 6 = c, 7 = r, 8 = l and 9 = m. Two odd signs: (1) = n and 1¦2 (the printer's fraction ½) = t. The spaces fall anywhere. Mixed with plain text. From September to 4 October, many words are also written backwards. | `9294 (1) 1¦2 2` → momento | 58 to 76 |
 | **Numbers 54321 and 6789, with brackets** | The same, with single digits in brackets for four consonants: (9) = n, (7) = s, (2) = d and (6) = c. The n is no longer (1). | `(6) 2 (9)` → con | 77 to 82 |
-| **Numbers 54321 and 6789, with brackets and 6 = b** | The April key, but the 6 without brackets is b, which also stands for v: in Spanish they sound the same. The c is always (6). | `1¦2 75 (9) 635 (7)` → tranvías | 83 to 87 |
+| **Numbers 54321 and 6789, with brackets and 6 = b** | The April key, but the 6 without brackets is b, which also stands for v: in Spanish they sound the same. The c is always (6). | `1¦2 75 (9) 635 (7)` → tranvías | 83 to 92 |
 | **Not found** | Groups of letters that do not come out with any of these keys or with other simple ones we tried. | — | 31 and 32 |
 
 ### An example, step by step
@@ -67,7 +67,7 @@ Notice [17](#a17) begins in clear and ends with this: `Arucol noc oroda t4. Edec
 
 ## All the notices
 
-They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, 29 to 57 are those in *Nuevo Mundo*, which came later, and 58 to 87 are H. de A.'s series, the latest to turn up.
+They are in date order. Each notice keeps its number when others are added: 1 to 28 are the first ones we found, 29 to 57 are those in *Nuevo Mundo*, which came later, and 58 to 92 are H. de A.'s series, the latest to turn up.
 
 | No. | Date | Newspaper | Signed | What it says | Words | How much is read |
 |:---:|:---:|:---:|:---:|:---|:---:|:---:|
@@ -150,6 +150,11 @@ They are in date order. Each notice keeps its number when others are added: 1 to
 | 85 | 8&nbsp;May&nbsp;1910 | *El&nbsp;Liberal* | — | [“I will be faithful to you to the point of madness”](#a85) | 44 | Almost&nbsp;all |
 | 86 | 12&nbsp;May&nbsp;1910 | *El&nbsp;Liberal* | — | [“I have had no answer”](#a86) | 110 | Almost&nbsp;all |
 | 87 | 24&nbsp;May&nbsp;1910 | *El&nbsp;Liberal* | — | [“Take great care with trams”](#a87) | 46 | All |
+| 88 | 2&nbsp;Jun&nbsp;1910 | *El&nbsp;Liberal* | — | [“Breathing your breath”](#a88) | 74 | Almost&nbsp;all |
+| 89 | 3&nbsp;Jun&nbsp;1910 | *El&nbsp;Liberal* | — | [“I went mad”](#a89) | 37 | All |
+| 90 | 22&nbsp;Jun&nbsp;1910 | *El&nbsp;Liberal* | — | [“Do you remember me?”](#a90) | 28 | All |
+| 91 | 27&nbsp;Jun&nbsp;1910 | *El&nbsp;Liberal* | — | [“Nobody will see you”](#a91) | 86 | Almost&nbsp;all |
+| 92 | 28&nbsp;Jun&nbsp;1910 | *El&nbsp;Liberal* | — | [“I supposed you would be worse”](#a92) | 52 | Almost&nbsp;all |
 | 53 | 28&nbsp;Jul&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [“That silence, so inexplicable”](#a53) | 86 | All |
 | 54 | 5&nbsp;Jan&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [“I shall arrive on the fifth”](#a54) | 92 | Almost&nbsp;all |
 | 55 | 19&nbsp;Jan&nbsp;1911 | *Nuevo&nbsp;Mundo* | Radamés | [“Seeing you only like that does not satisfy”](#a55) | 65 | All |
@@ -165,10 +170,10 @@ The complete copy is also in [datos/transcripciones.md](datos/transcripciones.md
 
 ## By type of message
 
-**Love letters: 85.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Five stories run on from one notice to the next:
+**Love letters: 90.** We have not forced the sorting: every one that can be read is a love message. The one in *ABC* is placed here because of the fragment that is known. Five stories run on from one notice to the next:
 
 - **The sweetheart of *El Liberal*, 1908-1909** ([3](#a3) to [24](#a24)). These are 22 notices in fifteen months. Read one after another they tell a story: a man walks past a house hoping that she will look out, they meet at a place he calls S, she falls ill, then he does, there is a serious quarrel, and months later he asks her for a letter that he will pick up at midnight in the middle of the street. We believe it is always the same couple, but that is a deduction: the key, the newspaper, the places (S, C, H) and the phrases all match. Only 7 of the 22 are signed, and all 7 by “H. de S.”.
-- **H. de A., in *El Liberal*, September 1909 to May 1910** ([67](#a67) to [70](#a70), [65](#a65), [64](#a64), [66](#a66), [71](#a71), [72](#a72), [58](#a58), [73](#a73), [74](#a74), [59](#a59) to [62](#a62), [75](#a75), [63](#a63), [76](#a76), [77](#a77) to [82](#a82) and [83](#a83) to [87](#a87)). 30 notices: nineteen from 14 September to 31 December 1909, the first five weeks after the last one by “H. de S.”, six from April 1910 and five from May. The BNE has no open copies of *El Liberal* for January to March 1910. He writes without the h (*asta*, *oi*, *elado*, *ambriento*) and twice names a place in clear, *plagran*, which we cannot identify. He is ill and desperate. They speak of a funeral, of some *dichos* (a formal promise of marriage), of a niece's wedding, of going to the theatre if H wears “a cape” and not “an overcoat”, of a signal with a flag, of a letter he wants to give her and of the moustache he burnt while curling it. The one of 31 December calls her “grandma”, speaks of a *rorro* (a baby) and calls him “step-grandfather”. In April 1910 the key changes a little, but the phrases are the same (“I adore you to distraction”, “madly”, “Always”): he goes off to the country, asks whether she is playing hard to get and tells her she shows herself too much. In May he says the concierge has seen no one, asks her not to go out on “Friday the 13th” and to beware of “trams, crushes and fellows”; twice he says he went “by motorbike”. Only one is signed, “H. de A.”. He may be the same sweetheart as in 1908-1909: the same newspaper, the same numbers for the vowels and similar phrases (“do not forget me for a moment”, “delirium”), the place S and, in the first ones, words written backwards. That is a deduction.
+- **H. de A., in *El Liberal*, September 1909 to June 1910** ([67](#a67) to [70](#a70), [65](#a65), [64](#a64), [66](#a66), [71](#a71), [72](#a72), [58](#a58), [73](#a73), [74](#a74), [59](#a59) to [62](#a62), [75](#a75), [63](#a63), [76](#a76), [77](#a77) to [82](#a82), [83](#a83) to [87](#a87) and [88](#a88) to [92](#a92)). 35 notices: nineteen from 14 September to 31 December 1909, the first five weeks after the last one by “H. de S.”, six from April 1910, five from May and five from June. The BNE has no open copies of *El Liberal* for January to March 1910. He writes without the h (*asta*, *oi*, *elado*, *ambriento*) and twice names a place in clear, *plagran*, which we cannot identify. He is ill and desperate. They speak of a funeral, of some *dichos* (a formal promise of marriage), of a niece's wedding, of going to the theatre if H wears “a cape” and not “an overcoat”, of a signal with a flag, of a letter he wants to give her and of the moustache he burnt while curling it. The one of 31 December calls her “grandma”, speaks of a *rorro* (a baby) and calls him “step-grandfather”. In April 1910 the key changes a little, but the phrases are the same (“I adore you to distraction”, “madly”, “Always”): he goes off to the country, asks whether she is playing hard to get and tells her she shows herself too much. In May he says the concierge has seen no one, asks her not to go out on “Friday the 13th” and to beware of “trams, crushes and fellows”; twice he says he went “by motorbike”. In June he tells her that so much shifting of the “net curtains” drove him mad and that he has taken a room “while the work lasts”, in a place where “nobody will see you”. Only one is signed, “H. de A.”. He may be the same sweetheart as in 1908-1909: the same newspaper, the same numbers for the vowels and similar phrases (“do not forget me for a moment”, “delirium”), the place S and, in the first ones, words written backwards. That is a deduction.
 - **The letter to Micape, 1913** ([27](#a27) and [28](#a28)). A man who signs “C.” writes “Micape” long letters split into seven or eight notices in a row. Almost everything is in clear, in telegram style. He puts into numbers only what compromises or hurts him most.
 - **C., in *Nuevo Mundo*, 1907** ([29](#a29), [30](#a30) and [57](#a57)). Notices almost wholly in cipher, signed “C.” and written in the feminine. The June and July ones sit just below a letter from Radamés; the August one does not. She may be the one answering him, but that is a deduction. Nothing links her to the C. of Micape, who writes in another newspaper five years later. There are at least three notices in the same key in *ABC*, August and September 1907; the BNE search engine gives snippets that read (*volver*, *ilusión*, *verte*, *te quiero con verdadero…*), but those pages can only be seen at the BNE and **we have not seen them**.
 - **Radamés, in *Nuevo Mundo*, 1908-1911** ([33](#a33) to [48](#a48) and [50](#a50) to [56](#a56)). 23 letters, almost all in clear, with a few words in cipher: the day he will arrive, a sickbed, some treads on the foot and, above all, the *señalitas* (little signals) she must put in her notices, such as “a dot after the María of the signature”. The search engine finds about 33 letters signed Radamés between June 1907 and December 1909, and at least ten more from 1910 and 1911; the last ones speak of a “season” and a theatre box. Here are only the 23 that have words in cipher and that we have seen on the page.
@@ -2695,6 +2700,174 @@ The 1 of “1¦2” is a large initial. It reads in full, with no misprints. Wit
 
 ---
 
+<a id="a88"></a>
+
+### 88 · 2 June 1910 · “Breathing your breath”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789, with brackets; 6 = b · 74 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=019daf26-3c1f-4b17-aa05-2988f6163fe3&amp;page=4"><img src="docs/img/88_1910-06-02.png" alt="Clipping of the notice in El Liberal, 2 June 1910"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 2 June 1910, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Es indudable que 1¦2 45 (2) 2
+72 95 (7) (6) 15 (9) 1¦2 2 95
+(7) estoy á tu lado 63 (2) 5 935,
+74 (7) p 375 (9) (2) 2 1¦2 1 5834
+(9) 1¦2 2, junto á 4 (7) 4 (6) 147
+p 2 932 1¦2 5 (9) 3 (2) 458 que
+tan 82-(6) 2 94 p 2 (9) 4. Fuí á
+la 1 cha de ohi 2(?), pero no vi.
+```
+
+**What it says**
+
+> Es indudable que te adoro más cuanto más estoy á tu lado, vida mía, respirando tu aliento, junto á ese cuerpo mío tan ideal, que tan loco me pone. Fuí á la [?1 cha de ohi] [...], pero no vi.
+>
+> *There is no doubt that I adore you more the more I am at your side, my life, breathing your breath, next to that body of mine so ideal, that drives me so mad. I went to the [?1 cha de ohi] […], but did not see.*
+
+The E is a large initial. With the May key untouched, all the cipher reads except the last sign: *te adoro más cuanto más* (I adore you more the more), *vida mía* (my life), *respirando tu aliento* (breathing your breath), *ese cuerpo mío tan ideal* (that body of mine so ideal), *loco me pone* (drives me mad). The p is in clear inside the cipher, as in May. We cannot read the end, “Fuí á la 1 cha de ohi 2”: “1 cha de ohi” is in clear and the bare 2 would give an o. *cha* also appears, in clear, on 28 June (notice 92). 2 June 1910 was a Thursday.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=019daf26-3c1f-4b17-aa05-2988f6163fe3&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a89"></a>
+
+### 89 · 3 June 1910 · “I went mad”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789, with brackets; 6 = b · 37 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=9485d908-082a-438f-87f1-2563ce0efd3e&amp;page=4"><img src="docs/img/89_1910-06-03.png" alt="Clipping of the notice in El Liberal, 3 June 1910"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 3 June 1910, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+Con tanta variación (2) 463
+(7) 3862(?) (7) me volví loco;
+me daba el corazón que no
+te iba á ver; tú has tenido
+la culpa, pues debiste desde
+el primer momento asegurar
+(6) 5774 1¦2 475.
+```
+
+**What it says**
+
+> Con tanta variación de visillos me volví loco; me daba el corazón que no te iba á ver; tú has tenido la culpa, pues debiste desde el primer momento asegurar carretera.
+>
+> *With so much shifting of the net curtains I went mad; my heart told me I was not going to see you; it was your fault, for you should have secured the road from the very first moment.*
+
+The C is a large initial. Almost everything is in clear. The cipher, with the May key untouched, gives “debisilbos” and *carretera* (road). The third sign of “3862” looks like a 6 or a broken 8: with an 8 it gives *de visillos* (of the net curtains), which the sentence needs; in May the b also stands for v. We do not know what *asegurar carretera* (secure the road) means. 3 June 1910 was a Friday.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9485d908-082a-438f-87f1-2563ce0efd3e&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a90"></a>
+
+### 90 · 22 June 1910 · “Do you remember me?”
+
+**El Liberal**, Madrid, p. 6 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789, with brackets; 6 = b · 28 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=466f3be2-96d9-4bac-b808-07e47f8ea72e&amp;page=6"><img src="docs/img/90_1910-06-22.png" alt="Clipping of the notice in El Liberal, 22 June 1910"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 22 June 1910, p. 6, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+(2) 463592 (7) 64 7 (9) 2 (7) 233-
+48 6347 (9) 4 (7); 1¦2 4 5 (2)
+272 ¿1¦2 45 (6) 14 7 (2) 5 (7) (2)
+493?
+```
+
+**What it says**
+
+> Debíamos vernos [h]oy y el viernes; te adoro. ¿Te acuerdas de mí?
+>
+> *We were to see each other today and on Friday; I adore you. Do you remember me?*
+
+The (2) at the start is a large initial. It is all in cipher and reads in full with the May key untouched, with no misprints: the bare 6 is the b of *debíamos* (we were to) and the v of *vernos* (see each other) and *viernes* (Friday). The h of *hoy* (today) is not written. The 9 of “493” is broken. 22 June 1910 was a Wednesday.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=466f3be2-96d9-4bac-b808-07e47f8ea72e&page=6) · [↑ All the notices](#todos)
+
+---
+
+<a id="a91"></a>
+
+### 91 · 27 June 1910 · “Nobody will see you”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789, with brackets; 6 = b · 86 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=0961d21d-26e0-48b9-b072-95fbd5f35605&amp;page=4"><img src="docs/img/91_1910-06-27.png" alt="Clipping of the notice in El Liberal, 27 June 1910"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 27 June 1910, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+No podemos en unos días
+376(?) Sp(?) 2758-66(?) (9)(?) 3(?) 94(?) (7)(?);
+hoy (7) 365 (7) 1¦2 44 (7) p47574
+(6) 5775 (9) z5 para que veas
+(2) 2 (9) (2) 4 (9) 2 (7) 647492
+(7), pues ya tengo tomadas
+56 3 1¦2 5 (6) 32 (9) 934 (9) 1¦2
+75 (7) dure 852676(?); no lo dejes
+si puedes mira que 852675 (2)
+17575 quince (2) 35 (7) 4 (7) 1
+(9) buen (7) 3 1¦2 323 (9) 2 1¦2
+46475 (9) 5 (2) 84(?).
+```
+
+**What it says**
+
+> No podemos en unos días [...]; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
+>
+> *We cannot in a few days […]; today, if you go, I will wait for you [in] Carranza so that you see where we will meet, for I have already taken a room while the work lasts; do not miss it, if you can; mind that the work will last fifteen days. It is a good place and nobody will see you.*
+
+The N is a large initial. With the May key untouched come *si vas te esperaré* (if you go I will wait for you), *donde nos veremos* (where we will meet), *habitación mientras* (a room while), *la obra durará* (the work will last), *días; es un* (days; it is a) and *sitio y no te verá nadie* (place and nobody will see you). The second line, “376 Sp 2758-66 (9) 3 94 (7)”, gives “irb Sp oral-bb nimes”: we cannot read it. “852676” gives “laobrb”: with a 5 at the end, *la obra* (the work), as it comes two lines below. “84” gives “le”: with a 3 instead of the 8, *nadie* (nobody); in this print the 3 and the 8 look alike. The z and the p are in clear inside the cipher. The h of *habitación* is not written; *tomadas* (taken) is printed like that, in the plural, in clear. 27 June 1910 was a Monday.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0961d21d-26e0-48b9-b072-95fbd5f35605&page=4) · [↑ All the notices](#todos)
+
+---
+
+<a id="a92"></a>
+
+### 92 · 28 June 1910 · “I supposed you would be worse”
+
+**El Liberal**, Madrid, p. 4 (moderate republican, on the left)  
+*Unsigned · Love message · Key: 54321 and 6789, with brackets; 6 = b · 52 words*
+
+<p align="center"><a href="https://hemerotecadigital.bne.es/hd/es/viewer?id=87633b9a-c498-482a-934d-2877709c3afd&amp;page=4"><img src="docs/img/92_1910-06-28.png" alt="Clipping of the notice in El Liberal, 28 June 1910"></a><br><sub>Photo: Biblioteca Nacional de España, El Liberal, 28 June 1910, p. 4, CC BY 4.0; cropped.</sub></p>
+
+**As printed**
+
+```text
+(6) 292 2.ª (7) 4 (9) 58 (6) 5884
+4 (7) 1¦2 1 645 (7) 1¦2 5 las
+9; me fuí contrariado porque
+supuse que 4 (7) 1¦2 5735 (7)
+p427. En cha 1¦2 4 (2) 4 (6) 35
+(7) 3 habías 72 1¦2 285 nota que
+te dí por la mañana.
+```
+
+**What it says**
+
+> Como 2.ª señal, calle; estuve [h]asta las 9; me fuí contrariado porque supuse que estarías peor. En [?cha] te decía si habías roto la nota que te dí por la mañana.
+>
+> *As 2nd signal, street; I was there until 9; I left upset because I supposed you would be worse. In [?cha] I asked you whether you had torn up the note I gave you in the morning.*
+
+The (6) at the start is a large initial. With the May key untouched all the cipher reads: *como* (as), *señal, calle* (signal, street), *estuve hasta* (I was there until), *estarías peor* (you would be worse), *te decía si* (I asked you whether) and *roto la* (torn the). “2.ª” is in clear, like the “2.ª” and “3.ª” of May. The h of *hasta* (until) is not written. *cha* is in clear and we do not know what it is; it also appears on 2 June (notice 88). 28 June 1910 was a Tuesday.
+
+➜ [See the page at the BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=87633b9a-c498-482a-934d-2877709c3afd&page=4) · [↑ All the notices](#todos)
+
+---
+
 <a id="a53"></a>
 
 ### 53 · 28 July 1910 · “That silence, so inexplicable”
@@ -3044,7 +3217,7 @@ There are no portraits of the writers and nothing is known about them. We do kno
 | *La Correspondencia de España* | News item of 1896 | 1859‑1925 | News, monarchist, no party | Centre |
 | *El Nacional* | News item of 1896 | 1894‑1934 | We have found no source | No data |
 | *Nuevo Mundo* | 29 | 1895‑1933 | Illustrated news and entertainment weekly; the record gives it no political line | No data |
-| *El Liberal* | 55 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
+| *El Liberal* | 60 | 1879‑1939 | Moderate republican, against Maura's conservatives | Moderate left |
 | *ABC* | 1 | Since&nbsp;1903 | Monarchist and conservative | Right |
 | *El Gran Bufón* | 2 | 1912‑1913 | Humour and satire against those in power, no declared party | Critical, no party |
 
@@ -3064,12 +3237,12 @@ There are no portraits of the writers and nothing is known about them. We do kno
 
 ## Reliability and limits
 
-- **Checked.** The 86 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 4,119 printed words, 23 are unread and 57 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
+- **Checked.** The 91 notices that have a copy were read on the page, enlarged. A [program](analisis/comprobar_lecturas.py) applies the key to the copy and confirms that the reading comes out, word by word. Of 4,119 printed words, 23 are unread and 57 are read as misprints or variant spellings. That proves that the reading follows from the copy, not that the copy is perfect.
 - **The keys of *Nuevo Mundo*, tested apart.** Before looking for each key we set some words aside and did not use them to find it. With the key already fixed, Radamés's gave *punto*, *María*, *firma*, *reclamo* and *semanario*: all five fit their sentence. None of the other 109 keys of the same kind gets more than one right. Four more letters, which we looked at on the page only afterwards, gave *iré*, *anónimo* and *central* with the same key. C.'s gave *vuelvas*, *enfadarte*, *renacida* and *calma*. The fifth gives “litomio”; later, Cyphersolver suggested reading it as *Lito mío* ([issue 5199](https://github.com/dbourdeau/cyphersolver/issues/5199)), and we give it as doubtful. A third letter from C. ([57](#a57)), found later, reads in full with the same key: its nine words in cipher, letter for letter. This [program](analisis/leer_radames.py) repeats the tests; as its sample of Spanish it uses *Don Quixote* from Project Gutenberg.
 - **Radamés in 1910 and 1911, with the key untouched.** These seven letters turned up later and were not used to find the key. Of their 18 words in cipher, 12 come out clean, such as *rayitas*, *fecha*, *cinco*, *llegaré* or *Aragón*. Four more come out one letter off, which we explain in each entry. Two remain doubtful: *Vejer*, which looks like a name, and “mimín”.
 - **Zaragoza's key (49) is the least tested.** It is a single, short letter. We found the key from its first eight words in cipher and then read the next twelve without changing it. But we had seen those twelve while copying: they were not set aside beforehand. A [program](analisis/leer_zaragoza.py) repeats this. On the twelve, the key gives 8 words that are in *Don Quixote*; the best of the other 119 ways of sharing out the vowels gives 7. The keys 54321 and 12345 give none of the 20. The margin is small because short words, such as *el*, *ella* or *ven*, also come out with other keys.
-- **H. de A.'s key (58 to 87), tested apart.** We found it from four December notices ([59](#a59) to [62](#a62)) and wrote it down. Then we tested it, untouched, on two more: the one of 30 December ([63](#a63)), copied before we had the key and not used to obtain any sign, and the one of 26 November ([58](#a58)), which we found with the key already written down. Out come *entierro* (funeral), *dichos*, *va con capa* (wears a cape), *con gabán* (with an overcoat), *con locura* (madly), *o más que tú* (or more than you) and *la niebla* (the fog). A [program](analisis/leer_hda.py) repeats this: in those two notices, 71% of the letters form words of three letters or more found in *Don Quixote*; with 1000 random keys over the same signs, the average is 5% and the best 28%. There are printing errors, explained in each entry: four times a 6 where an a is needed, and a few stray signs. After we published, three more turned up. Those of 20 October ([64](#a64)) and 23 October ([66](#a66)) come out with the key untouched (*cure*, *con locura*, *salir cuando*, *estoi desesperado*); none of 1000 random keys matches them. The one of 4 October ([65](#a65)) also has words written backwards: with the key, letting each word run either way, 85% of the letters form words (46% if not); with 1000 random keys and the same freedom, the best reaches 49%. In the other notices of the series, letting words run backwards adds at most 11 points; in this one, 39. We then tested the turning round, with the test written down first, on four September notices not used to formulate it ([67](#a67) to [70](#a70)): with the key, 75% of their letters form words (46% without turning round); with 1000 random keys and the same freedom, the best reaches 47%. Turning words round passes the test. The readings of 65 and of the September notices are still partial: some groups are unread and some signs do not fit. When November and December were swept again with a new detector, six more turned up ([71](#a71) to [76](#a76)), not used for anything: with the key untouched, 66% of their letters form words; with 1000 random keys, the mean is 5% and the best 26%. They carry the same printing misprints, explained in each entry. In April 1910 six more turned up with four new signs: single digits in brackets. We worked them out from one notice only, that of 3 April ([77](#a77)): (9) = n, (7) = s, (2) = d and (6) = c. We copied the other five ([78](#a78) to [82](#a82)) after writing the key down: with it, 57% of their letters form words; with 1000 random keys, the mean is 6% and the best 30%. Reading the brackets as the 1909 digit inside them brings it down to 35%. The test was written down before measuring. In May 1910 the detector found five more ([83](#a83) to [87](#a87)). With the April key untouched, 64% of their letters form words; with 1000 random keys, the mean is 6% and the best 28%. In the one of 7 May ([84](#a84)) three words need the 6 without brackets to be b, not c: “tranbía” (tram), *abiertos* (open) and *buenos* (good). April already had two such 6s, recorded as misprints ([80](#a80) and [82](#a82)). We tested it, with the test written down first, on the three notices found afterwards ([85](#a85) to [87](#a87)): of the 25 letters, the one that gives most words for the bare 6 is v, with 72%; c, the 1909 value, gives 61%. The b ranks lower because *Don Quixote* spells *tranvía*, *olvides* or *veamos* with a v. For H. de A. they are the same letter: he writes “abisto” for *ha visto* (has seen).
-- **All or almost.** 49 notices are read in full. The others have some gap or one of the 36 doubtful words, marked with [?].
+- **H. de A.'s key (58 to 92), tested apart.** We found it from four December notices ([59](#a59) to [62](#a62)) and wrote it down. Then we tested it, untouched, on two more: the one of 30 December ([63](#a63)), copied before we had the key and not used to obtain any sign, and the one of 26 November ([58](#a58)), which we found with the key already written down. Out come *entierro* (funeral), *dichos*, *va con capa* (wears a cape), *con gabán* (with an overcoat), *con locura* (madly), *o más que tú* (or more than you) and *la niebla* (the fog). A [program](analisis/leer_hda.py) repeats this: in those two notices, 71% of the letters form words of three letters or more found in *Don Quixote*; with 1000 random keys over the same signs, the average is 5% and the best 28%. There are printing errors, explained in each entry: four times a 6 where an a is needed, and a few stray signs. After we published, three more turned up. Those of 20 October ([64](#a64)) and 23 October ([66](#a66)) come out with the key untouched (*cure*, *con locura*, *salir cuando*, *estoi desesperado*); none of 1000 random keys matches them. The one of 4 October ([65](#a65)) also has words written backwards: with the key, letting each word run either way, 85% of the letters form words (46% if not); with 1000 random keys and the same freedom, the best reaches 49%. In the other notices of the series, letting words run backwards adds at most 11 points; in this one, 39. We then tested the turning round, with the test written down first, on four September notices not used to formulate it ([67](#a67) to [70](#a70)): with the key, 75% of their letters form words (46% without turning round); with 1000 random keys and the same freedom, the best reaches 47%. Turning words round passes the test. The readings of 65 and of the September notices are still partial: some groups are unread and some signs do not fit. When November and December were swept again with a new detector, six more turned up ([71](#a71) to [76](#a76)), not used for anything: with the key untouched, 66% of their letters form words; with 1000 random keys, the mean is 5% and the best 26%. They carry the same printing misprints, explained in each entry. In April 1910 six more turned up with four new signs: single digits in brackets. We worked them out from one notice only, that of 3 April ([77](#a77)): (9) = n, (7) = s, (2) = d and (6) = c. We copied the other five ([78](#a78) to [82](#a82)) after writing the key down: with it, 57% of their letters form words; with 1000 random keys, the mean is 6% and the best 30%. Reading the brackets as the 1909 digit inside them brings it down to 35%. The test was written down before measuring. In May 1910 the detector found five more ([83](#a83) to [87](#a87)). With the April key untouched, 64% of their letters form words; with 1000 random keys, the mean is 6% and the best 28%. In the one of 7 May ([84](#a84)) three words need the 6 without brackets to be b, not c: “tranbía” (tram), *abiertos* (open) and *buenos* (good). April already had two such 6s, recorded as misprints ([80](#a80) and [82](#a82)). We tested it, with the test written down first, on the three notices found afterwards ([85](#a85) to [87](#a87)): of the 25 letters, the one that gives most words for the bare 6 is v, with 72%; c, the 1909 value, gives 61%. The b ranks lower because *Don Quixote* spells *tranvía*, *olvides* or *veamos* with a v. For H. de A. they are the same letter: he writes “abisto” for *ha visto* (has seen). In June 1910 the detector found five more ([88](#a88) to [92](#a92)), which we copied from the page before measuring. With the May key untouched, 66% of their letters form words; with 1000 random keys, the mean is 6% and the best 31%. The test was written down before measuring.
+- **All or almost.** 51 notices are read in full. The others have some gap or one of the 38 doubtful words, marked with [?].
 - **Deduced.** That the 22 notices of 1908-1909 are by the same couple, and what S, C and H mean. That H. de A. is the same sweetheart, and what the *dichos* are. In *Nuevo Mundo*, that C. is answering Radamés, and what the *señalitas* and “la general” are.
 - **Not seen.** The one in *ABC* can only be consulted on the computers inside the BNE. We copied it from the fragment shown by the search engine.
 - **Notices are missing, almost certainly.** The BNE search engine finds only what the machine read correctly, and it reads these notices badly. We have found none between 1914 and 1939; that does not prove there were none ([what we have searched up to the war](#despues) and [during it](guerra.md#mirado)). Few keys were tried, all of them simple.

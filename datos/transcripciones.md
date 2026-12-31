@@ -1361,6 +1361,103 @@ La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio»
 
 El 1 de «1¦2» es una inicial grande. Se lee entero, sin erratas. Con la clave de abril sin tocar salen «ten mucho cuidado con», «apreturas y tíos», «no te», «de lo que te adoro». Las dos palabras que faltan piden el 6 suelto como b: «tranbías» (tranvías) y «olbides» (olvides). Es la confirmación del signo: este anuncio se encontró después de proponerlo con los anuncios 83 y 84. La h de «mucho» va en claro.
 
+## 88. 1910-06-02, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=019daf26-3c1f-4b17-aa05-2988f6163fe3&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Es indudable que 1¦2 45 (2) 2
+72 95 (7) (6) 15 (9) 1¦2 2 95
+(7) estoy á tu lado 63 (2) 5 935,
+74 (7) p 375 (9) (2) 2 1¦2 1 5834
+(9) 1¦2 2, junto á 4 (7) 4 (6) 147
+p 2 932 1¦2 5 (9) 3 (2) 458 que
+tan 82-(6) 2 94 p 2 (9) 4. Fuí á
+la 1 cha de ohi 2(?), pero no vi.
+```
+
+**Lectura.** Es indudable que te adoro más cuanto más estoy á tu lado, vida mía, respirando tu aliento, junto á ese cuerpo mío tan ideal, que tan loco me pone. Fuí á la [?1 cha de ohi] [...], pero no vi.
+
+La E es una inicial grande. Con la clave de mayo sin tocar se lee todo lo cifrado menos el último signo: «te adoro más cuanto más», «vida mía», «respirando tu aliento», «ese cuerpo mío tan ideal», «loco me pone». La p va en claro dentro de lo cifrado, como en mayo. El final, «Fuí á la 1 cha de ohi 2», no lo sabemos leer: «1 cha de ohi» va en claro y el 2 suelto daría una o. «cha» sale también, en claro, el 28 de junio (anuncio 92). El 2 de junio de 1910 fue jueves.
+
+## 89. 1910-06-03, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=9485d908-082a-438f-87f1-2563ce0efd3e&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+Con tanta variación (2) 463
+(7) 3862(?) (7) me volví loco;
+me daba el corazón que no
+te iba á ver; tú has tenido
+la culpa, pues debiste desde
+el primer momento asegurar
+(6) 5774 1¦2 475.
+```
+
+**Lectura.** Con tanta variación de visillos me volví loco; me daba el corazón que no te iba á ver; tú has tenido la culpa, pues debiste desde el primer momento asegurar carretera.
+
+Leído como errata o con otra grafía: `3862` → «illo».
+
+La C es una inicial grande. Casi todo va en claro. Lo cifrado, con la clave de mayo sin tocar, da «debisilbos» y «carretera». El tercer signo de «3862» parece un 6 o un 8 roto: con un 8 sale «de visillos», que es lo que pide la frase; en mayo la b vale también v. No sabemos qué quiere decir «asegurar carretera». El 3 de junio de 1910 fue viernes.
+
+## 90. 1910-06-22, *El Liberal*, p. 6
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=466f3be2-96d9-4bac-b808-07e47f8ea72e&page=6) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+(2) 463592 (7) 64 7 (9) 2 (7) 233-
+48 6347 (9) 4 (7); 1¦2 4 5 (2)
+272 ¿1¦2 45 (6) 14 7 (2) 5 (7) (2)
+493?
+```
+
+**Lectura.** Debíamos vernos [h]oy y el viernes; te adoro. ¿Te acuerdas de mí?
+
+El (2) del principio es una inicial grande. Va todo cifrado y se lee entero con la clave de mayo sin tocar, sin erratas: el 6 suelto es la b de «debíamos» y la v de «vernos» y «viernes». La h de «hoy» no se escribe. El 9 de «493» está roto. El 22 de junio de 1910 fue miércoles.
+
+## 91. 1910-06-27, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0961d21d-26e0-48b9-b072-95fbd5f35605&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+No podemos en unos días
+376(?) Sp(?) 2758-66(?) (9)(?) 3(?) 94(?) (7)(?);
+hoy (7) 365 (7) 1¦2 44 (7) p47574
+(6) 5775 (9) z5 para que veas
+(2) 2 (9) (2) 4 (9) 2 (7) 647492
+(7), pues ya tengo tomadas
+56 3 1¦2 5 (6) 32 (9) 934 (9) 1¦2
+75 (7) dure 852676(?); no lo dejes
+si puedes mira que 852675 (2)
+17575 quince (2) 35 (7) 4 (7) 1
+(9) buen (7) 3 1¦2 323 (9) 2 1¦2
+46475 (9) 5 (2) 84(?).
+```
+
+**Lectura.** No podemos en unos días [...]; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
+
+Leído como errata o con otra grafía: `852676` → «la obra»; `84` → «ie».
+
+La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea, «376 Sp 2758-66 (9) 3 94 (7)», da «irb Sp oral-bb nimes»: no la sabemos leer. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes.
+
+## 92. 1910-06-28, *El Liberal*, p. 4
+
+[Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=87633b9a-c498-482a-934d-2877709c3afd&page=4) · Clave: vocales 5=a 4=e 3=i 2=o 1=u; 6=b (o v) 7=r 8=l 9=m; (9)=n (7)=s (2)=d (6)=c, 1¦2=t; espacios al azar · Sin firma
+
+```text
+(6) 292 2.ª (7) 4 (9) 58 (6) 5884
+4 (7) 1¦2 1 645 (7) 1¦2 5 las
+9; me fuí contrariado porque
+supuse que 4 (7) 1¦2 5735 (7)
+p427. En cha 1¦2 4 (2) 4 (6) 35
+(7) 3 habías 72 1¦2 285 nota que
+te dí por la mañana.
+```
+
+**Lectura.** Como 2.ª señal, calle; estuve [h]asta las 9; me fuí contrariado porque supuse que estarías peor. En [?cha] te decía si habías roto la nota que te dí por la mañana.
+
+El (6) del principio es una inicial grande. Con la clave de mayo sin tocar se lee todo lo cifrado: «como», «señal, calle», «estuve hasta», «estarías peor», «te decía si» y «roto la». «2.ª» va en claro, como el «2.ª» y el «3.ª» de mayo. La h de «hasta» no se escribe. «cha» va en claro y no sabemos qué es; sale también el 2 de junio (anuncio 88). El 28 de junio de 1910 fue martes.
+
 ## 53. 1910-07-28, *Nuevo Mundo*, p. 38
 
 [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=445dd297-8039-4162-9d53-10f0316a4a3c&page=38) · Clave: vocal dos puestos después y consonante tres antes (b c d f g h j k l ll m n ñ p q r s t v x y z) · Firma: Radamés
