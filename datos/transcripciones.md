@@ -1292,7 +1292,7 @@ p475 (6) 32 (9) 4 (9) 4(?) 5895 (6)
 
 Leído como errata o con otra grafía: `4` → «el».
 
-La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y en «92 (2) 2 (7)» habíamos copiado 3 por 2 («midos»). Es un 2 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438), como lee Cyphersolver: en esta página la parte baja del 2 es maciza (diagonal y base), como en el 2 de «de» en la misma línea, y la del 3 tiene un hueco. Se lee «de buenos modos». La H, en claro, quizá es la inicial de quien firma.
+La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; puede ser otra cifra. Con la clave de abril sin tocar salen «en el tran-ia», «cristales», «malo», «desesperación», «alma», «como amor en el» y «-uenos». Las tres palabras que faltan piden que el 6 suelto valga b: «tranbía» (tranvía), «abiertos» y «buenos». En «en e alma» falta el 8 de «el». La primera palabra de la última línea está mal impresa y no se lee, y en «92 (2) 2 (7)» habíamos copiado 3 por 2 («midos»). Es un 2 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438), como lee Cyphersolver: en esta página la parte baja del 2 es maciza (diagonal y base), como en el 2 de «buenos» en la misma línea, y la del 3 tiene un hueco. Se lee «de buenos modos». La H, en claro, quizá es la inicial de quien firma.
 
 ## 85. 1910-05-08, *El Liberal*, p. 4
 
