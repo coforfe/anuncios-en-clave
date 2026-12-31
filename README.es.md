@@ -1399,13 +1399,13 @@ yotse
 
 <details><summary><b>Cómo salió impreso</b></summary>
 
-> Me causó impresión grandísima telegrama **ilaluka**. Quedó disgustadísimo y con duda si lo vió ó ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente á **yolqñih(?)** creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta y como no veo ni **pollihuqip** me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por tí, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu—Radamés.
+> Me causó impresión grandísima telegrama **ilaluka**. Quedé disgustadísimo y con duda si lo vió ó ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente á **yolqñih(?)** creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta y como no veo ni **pollihuqip** me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por tí, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu—Radamés.
 
 </details>
 
 **Qué dice**
 
-> Me causó impresión grandísima telegrama anónimo. Quedó disgustadísimo y con duda si lo vio o ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente a central creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta, y como no veo ni señalitas me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por ti, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu Radamés.
+> Me causó impresión grandísima telegrama anónimo. Quedé disgustadísimo y con duda si lo vio o ignora tu tío. Indudable procedencia. Se lo tenía anunciado tu tío desde lo ocurrido. He ido más frecuentemente a central creyendo tendría con este motivo lo tan siempre esperado, quedando apenadísimo con su falta, y como no veo ni señalitas me vuelvo loco pensando si será continuación frialdad para quien cada día se desvive más por ti, queriéndote con más embelesamiento, delirio y sinceridad. Bien tuyísimo, angelín mío, te será siempre tu Radamés.
 
 «Anónimo» y «central» son palabras nuevas y salieron con la clave sin tocar. «ilaluka» y «pollihuqip» van partidas entre dos renglones; detrás de «ilalu» hay una marca alta en lugar del guion. En «yolqñih» la cuarta letra parece una q, pero la imagen es basta; con g daría «cenkral». Que sea la Central de Telégrafos, por el telegrama de la frase anterior, es una deducción.
 
