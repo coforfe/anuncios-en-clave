@@ -1249,15 +1249,15 @@ La B es una inicial grande. Con la clave sin tocar salen «durar», «esto» y �
 5.ª g(?) 3 1¦2 4 (7) 1 (6) 4 (2) 4,
 nfte(?) 63 (7) 565(?) (2) 2 1¦2 57
 (2) 4 ni 5,347 95 (9) 5 (9) 5
-¿673(?) (9)(?) (6)(?) 5?(?) tengo 934 (2) 2
+¿673(?) (9) (6) 5? tengo 934 (2) 2
 p 772(?) 1¦2 3. Siempre.
 ```
 
-**Lectura.** 5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[...]? Tengo miedo [?por] ti. Siempre.
+**Lectura.** 5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[?Bronca]? Tengo miedo [?por] ti. Siempre.
 
-Leído como errata o con otra grafía: `g` → «s»; `nfte` → «ni te»; `772` → «or».
+Leído como errata o con otra grafía: `g` → «s»; `nfte` → «ni te»; `673` → «bro»; `772` → «or».
 
-El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿brinca?»: es una palabra, pero no vemos qué pinta aquí, y la dejamos sin leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
+El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿brinca?», que no tiene sentido aquí. Cyphersolver lee «¿bronca?» (aviso 5438), con un 2 donde copiamos 3, y lo adoptamos con dudas. En la página (BNE, 31-12-2026) el signo no se decide: comparados con los 2 y 3 seguros del anuncio, dos de los 3 seguros salen más cerca de los 2, así que la comparación no sirve en esta página. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
 
 ## 52. 1910-05-05, *Nuevo Mundo*, p. 34
 
@@ -1300,7 +1300,7 @@ La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; p
 
 ```text
 Hoy 1.ª j(?) (9) 92 1¦2 2, después
-9162358(?) (6) 69(?) p2, solo, de
+9162358(?) (6) 59 p2, solo, de
 manera que no 2.ª 3.ª tuyo
 mientras aliente y confía en
 (2) 32 (7) 3 (9) 2 (2) 1 (2) 4 (7)
@@ -1308,11 +1308,11 @@ mientras aliente y confía en
 locura.
 ```
 
-**Lectura.** Hoy 1.ª [?en] moto; después [...] campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.
+**Lectura.** Hoy 1.ª [?en] moto; después me voi al campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.
 
-Leído como errata o con otra grafía: `j` → «e»; `69` → «am»; `f343` → «fiel».
+Leído como errata o con otra grafía: `j` → «e»; `9162358` → «me voi al»; `f343` → «fiel».
 
-La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «muboial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
+La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. En «(6) 59 p2» (campo) habíamos copiado 6 por 5. Es un 5 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): barra plana que sale de la izquierda y, debajo, solo el asta, como el 5 de «358». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» lo lee Cyphersolver (aviso 5438) como «me voi al» (me voy al), con un 4 donde copiamos 1; encaja con «Hoy voy al campo», del anuncio 78. En la página ese signo es un asta fina que se ensancha abajo: puede ser un 4 estrecho, como el de «f343», o un 1; no se decide. Va todo junto, sin espacios. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
 
 ## 86. 1910-05-12, *El Liberal*, p. 4
 
@@ -1330,16 +1330,16 @@ muy bien (6) 2 (9) p4 732 (2) 3
 (6) 2. 2.ª fué 4 (9) 92 1¦2 2. Ma-
 ñana (9) 2 (7) 58g 5 (7) 6347 (9)(?)
 4 (7) 3 (13). ¿Te parece que (9)
-2 (7) 645 92 (7) 4 (7) 4(?) (7) 565(?) (2)
+2 (7) 645 92 (7) 4 (7) 4 (7) 565(?) (2)
 2 con mucho (6) 13 (2) 5 (2)
 3(?)?; 1¦2 45 (2) 272.
 ```
 
-**Lectura.** No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos este sábado con mucho cuidado? Te adoro.
+**Lectura.** No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos ese sábado con mucho cuidado? Te adoro.
 
-Leído como errata o con otra grafía: `52` → «ad»; `4` → «te»; `3` → «o».
+Leído como errata o con otra grafía: `52` → «ad»; `3` → «o».
 
-La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». En «(6) 13 (2) 5 (2) 3» habíamos copiado (7) por (2). Es (2) (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): bola arriba a la izquierda, diagonal y base plana. El último signo, al principio de la línea siguiente, sigue dudoso entre 3 y 2: leemos «cuidado» con una errata. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
+La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». «4 (7) 4» es «ese», como lee Cyphersolver (aviso 5438): «ese sábado». Antes leíamos «este», con una letra de menos. En «(6) 13 (2) 5 (2) 3» habíamos copiado (7) por (2). Es (2) (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): bola arriba a la izquierda, diagonal y base plana. El último signo, al principio de la línea siguiente, sigue dudoso entre 3 y 2: leemos «cuidado» con una errata. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
 
 ## 87. 1910-05-24, *El Liberal*, p. 4
 
@@ -1417,7 +1417,7 @@ El (2) del principio es una inicial grande. Va todo cifrado y se lee entero con 
 
 ```text
 No podemos en unos días
-376(?) Sp(?) 2758-66(?) (9)(?) 3(?) 94(?) (7)(?);
+376(?) Sp 2758-65 (9) 3 94(?) (7);
 hoy (7) 365 (7) 1¦2 44 (7) p47574
 (6) 5775 (9) z5 para que veas
 (2) 2 (9) (2) 4 (9) 2 (7) 647492
@@ -1430,11 +1430,11 @@ si puedes mira que 852675 (2)
 46475 (9) 5 (2) 84(?).
 ```
 
-**Lectura.** No podemos en unos días [...]; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
+**Lectura.** No podemos en unos días ir a S por albañiles; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
 
-Leído como errata o con otra grafía: `852676` → «la obra»; `84` → «ie».
+Leído como errata o con otra grafía: `376` → «ir a»; `852676` → «la obra»; `84` → «ie»; `94` → «le».
 
-La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea, «376 Sp 2758-66 (9) 3 94 (7)», da «irb Sp oral-bb nimes»: no la sabemos leer. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes.
+La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea la ha leído Cyphersolver (aviso 5438): «ir a S por albañiles», que encaja con «mientras dure la obra» y «la obra durará quince días». En la página (en la BNE, píxel a píxel, el 31-12-2026, frente a los 5 y 6 seguros del anuncio), el segundo 6 de «66» es un 5: «2758-65», «albañ-». La imagen es de blanco y negro puro. El último signo de «376» («ir a») no se decide entre 6 y 5, ni el primero de «94» («le») entre 9 y 8: quedan como erratas dudosas. Delante de «376» hay una mancha negra; si tapa algún signo, no se ve. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes.
 
 ## 92. 1910-06-28, *El Liberal*, p. 4
 

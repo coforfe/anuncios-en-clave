@@ -154,7 +154,7 @@ Van por fecha. El número de cada uno no cambia al añadir otros: del 1 al 28 so
 | 88 | 2&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«Respirando tu aliento»](#a88) | 74 | Casi&nbsp;entero |
 | 89 | 3&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«Me volví loco»](#a89) | 37 | Entero |
 | 90 | 22&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«¿Te acuerdas de mí?»](#a90) | 28 | Entero |
-| 91 | 27&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«No te verá nadie»](#a91) | 86 | Casi&nbsp;entero |
+| 91 | 27&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«No te verá nadie»](#a91) | 86 | Entero |
 | 92 | 28&nbsp;jun&nbsp;1910 | *El&nbsp;Liberal* | — | [«Supuse que estarías peor»](#a92) | 52 | Casi&nbsp;entero |
 | 53 | 28&nbsp;jul&nbsp;1910 | *Nuevo&nbsp;Mundo* | Radamés | [«Ese silencio tan inexplicable»](#a53) | 86 | Entero |
 | 93 | 16&nbsp;ago&nbsp;1910 | *El&nbsp;Liberal* | F.&nbsp;B. | [«Triste sin noticias»](#a93) | 18 | Casi&nbsp;entero |
@@ -2342,15 +2342,15 @@ La B es una inicial grande. Con la clave sin tocar salen «durar», «esto» y �
 5.ª g(?) 3 1¦2 4 (7) 1 (6) 4 (2) 4,
 nfte(?) 63 (7) 565(?) (2) 2 1¦2 57
 (2) 4 ni 5,347 95 (9) 5 (9) 5
-¿673(?) (9)(?) (6)(?) 5?(?) tengo 934 (2) 2
+¿673(?) (9) (6) 5? tengo 934 (2) 2
 p 772(?) 1¦2 3. Siempre.
 ```
 
 **Qué dice**
 
-> 5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[...]? Tengo miedo [?por] ti. Siempre.
+> 5.ª [?Si] te sucede, ni te vi sábado tarde ni ayer mañana. ¿[?Bronca]? Tengo miedo [?por] ti. Siempre.
 
-El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿brinca?»: es una palabra, pero no vemos qué pinta aquí, y la dejamos sin leer. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
+El 5 es una inicial grande, con «ª» volada, en claro, como el «1.ª» y el «3.ª» de abril. Con la clave de abril sin tocar salen «te sucede», «tarde», «ni ayer mañana» y «tengo miedo». En este anuncio el 6 suelto vale b, y la b vale también v: «63» da «bi», es decir, «vi». El signo del medio de «sábado» parece un 6 mal impreso. La g del principio la leemos como s, con dudas («si te sucede»). «nfte» es «ni te» mal impreso. «¿673 (9) (6) 5?» da «¿brinca?», que no tiene sentido aquí. Cyphersolver lee «¿bronca?» (aviso 5438), con un 2 donde copiamos 3, y lo adoptamos con dudas. En la página (BNE, 31-12-2026) el signo no se decide: comparados con los 2 y 3 seguros del anuncio, dos de los 3 seguros salen más cerca de los 2, así que la comparación no sirve en esta página. Al final, «p 772 1¦2 3» pide «p 27 1¦2 3», «por ti»: dudoso. El 2 de mayo de 1910 fue lunes: «sábado tarde» es el 30 de abril, día del anuncio 82.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5107e616-38c3-447f-8417-161d4899d60e&page=5) · [↑ Todos los anuncios](#todos)
 
@@ -2426,7 +2426,7 @@ La inicial grande, con «ª» volada, parece un 8 con el trazo de arriba roto; p
 
 ```text
 Hoy 1.ª j(?) (9) 92 1¦2 2, después
-9162358(?) (6) 69(?) p2, solo, de
+9162358(?) (6) 59 p2, solo, de
 manera que no 2.ª 3.ª tuyo
 mientras aliente y confía en
 (2) 32 (7) 3 (9) 2 (2) 1 (2) 4 (7)
@@ -2436,9 +2436,9 @@ locura.
 
 **Qué dice**
 
-> Hoy 1.ª [?en] moto; después [...] campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.
+> Hoy 1.ª [?en] moto; después me voi al campo, solo, de manera que no 2.ª 3.ª. Tuyo mientras aliente, y confía en Dios y no dudes: te seré fiel hasta la locura.
 
-La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. «(6) 69 p2» da «ccmpo»: con el 6 por 5 de siempre, «campo». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» da «muboial»: no lo sabemos leer. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
+La H es una inicial grande. Con la clave de abril sin tocar salen «moto», «Dios y no dudes» y «te seré». El signo antes de «(9) 92 1¦2 2» está roto: lo leemos como un 4, «en moto», con dudas; el anuncio 86 trae «4 (9) 92 1¦2 2» entero. En «(6) 59 p2» (campo) habíamos copiado 6 por 5. Es un 5 (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): barra plana que sale de la izquierda y, debajo, solo el asta, como el 5 de «358». «f343» da «fiei»: con un 8 en lugar del último 3, «fiel»; en esta impresión se parecen. «9162358» lo lee Cyphersolver (aviso 5438) como «me voi al» (me voy al), con un 4 donde copiamos 1; encaja con «Hoy voy al campo», del anuncio 78. En la página ese signo es un asta fina que se ensancha abajo: puede ser un 4 estrecho, como el de «f343», o un 1; no se decide. Va todo junto, sin espacios. Los ordinales 1.ª, 2.ª y 3.ª van en claro; no sabemos a qué se refieren.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=e0b48e21-ef0a-436f-af0d-b24f8debac8b&page=4) · [↑ Todos los anuncios](#todos)
 
@@ -2467,16 +2467,16 @@ muy bien (6) 2 (9) p4 732 (2) 3
 (6) 2. 2.ª fué 4 (9) 92 1¦2 2. Ma-
 ñana (9) 2 (7) 58g 5 (7) 6347 (9)(?)
 4 (7) 3 (13). ¿Te parece que (9)
-2 (7) 645 92 (7) 4 (7) 4(?) (7) 565(?) (2)
+2 (7) 645 92 (7) 4 (7) 4 (7) 565(?) (2)
 2 con mucho (6) 13 (2) 5 (2)
 3(?)?; 1¦2 45 (2) 272.
 ```
 
 **Qué dice**
 
-> No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos este sábado con mucho cuidado? Te adoro.
+> No he tenido contestación al anuncio. Dice la portera que no [h]a visto a nadie, ni tampoco H. entre 1.ª y 2.ª. Por cierto que aquella [...] desde distancia, y le tapé muy bien con periódico. 2.ª fue en moto. Mañana no salgas: viernes y 13. ¿Te parece que nos veamos ese sábado con mucho cuidado? Te adoro.
 
-La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». En «es e sábado» falta el 1¦2 de «este». En «(6) 13 (2) 5 (2) 3» habíamos copiado (7) por (2). Es (2) (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): bola arriba a la izquierda, diagonal y base plana. El último signo, al principio de la línea siguiente, sigue dudoso entre 3 y 2: leemos «cuidado» con una errata. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
+La N es una inicial grande. Con la clave de abril sin tocar salen «al anuncio», «la portera», «desde distancia», «le tape», «con periódico», «en moto», «no salgas», «nos -eamos» y «te adoro». Con el 6 suelto como b salen «abisto» (ha visto, sin h, como «asta» y «oi» en 1909), «biernes» (viernes) y «beamos» (veamos). El 12 de mayo de 1910 fue jueves: «mañana» es el viernes 13. «52» va sin paréntesis donde hace falta «5 (2)», «a nadie». «4 (7) 4» es «ese», como lee Cyphersolver (aviso 5438): «ese sábado». Antes leíamos «este», con una letra de menos. En «(6) 13 (2) 5 (2) 3» habíamos copiado (7) por (2). Es (2) (en la BNE, píxel a píxel, el 31-12-2026, a propuesta de Cyphersolver, aviso 5438): bola arriba a la izquierda, diagonal y base plana. El último signo, al principio de la línea siguiente, sigue dudoso entre 3 y 2: leemos «cuidado» con una errata. «63asp» empieza por «bi» (vi); el resto no lo sabemos leer. «2.ª fue en moto» repite las palabras del anuncio 85.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=5268eabc-9c40-404c-8112-9e1560e2a5d6&page=4) · [↑ Todos los anuncios](#todos)
 
@@ -2615,7 +2615,7 @@ El (2) del principio es una inicial grande. Va todo cifrado y se lee entero con 
 
 ```text
 No podemos en unos días
-376(?) Sp(?) 2758-66(?) (9)(?) 3(?) 94(?) (7)(?);
+376(?) Sp 2758-65 (9) 3 94(?) (7);
 hoy (7) 365 (7) 1¦2 44 (7) p47574
 (6) 5775 (9) z5 para que veas
 (2) 2 (9) (2) 4 (9) 2 (7) 647492
@@ -2630,9 +2630,9 @@ si puedes mira que 852675 (2)
 
 **Qué dice**
 
-> No podemos en unos días [...]; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
+> No podemos en unos días ir a S por albañiles; hoy, si vas, te esperaré [en] Carranza para que veas donde nos veremos, pues ya tengo tomadas [h]abitación mientras dure la obra; no lo dejes, si puedes; mira que la obra durará quince días. Es un buen sitio y no te verá nadie.
 
-La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea, «376 Sp 2758-66 (9) 3 94 (7)», da «irb Sp oral-bb nimes»: no la sabemos leer. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes.
+La N es una inicial grande. Con la clave de mayo sin tocar salen «si vas te esperaré», «donde nos veremos», «habitación mientras», «la obra durará», «días; es un» y «sitio y no te verá nadie». La segunda línea la ha leído Cyphersolver (aviso 5438): «ir a S por albañiles», que encaja con «mientras dure la obra» y «la obra durará quince días». En la página (en la BNE, píxel a píxel, el 31-12-2026, frente a los 5 y 6 seguros del anuncio), el segundo 6 de «66» es un 5: «2758-65», «albañ-». La imagen es de blanco y negro puro. El último signo de «376» («ir a») no se decide entre 6 y 5, ni el primero de «94» («le») entre 9 y 8: quedan como erratas dudosas. Delante de «376» hay una mancha negra; si tapa algún signo, no se ve. «852676» da «laobrb»: con un 5 al final, «la obra», como sale dos líneas más abajo. «84» da «le»: con un 3 en lugar del 8, «nadie»; en esta impresión el 3 y el 8 se parecen. La z y la p van en claro dentro de lo cifrado. La h de «habitación» no se escribe; «tomadas» va así, en plural, en claro. El 27 de junio de 1910 fue lunes.
 
 ➜ [Ver la página en la BNE](https://hemerotecadigital.bne.es/hd/es/viewer?id=0961d21d-26e0-48b9-b072-95fbd5f35605&page=4) · [↑ Todos los anuncios](#todos)
 
@@ -3164,7 +3164,7 @@ De los firmantes no hay retratos ni datos. Sí se sabe en qué periódicos publi
 - **La clave de Zaragoza (49) es la menos probada.** Es una sola carta y corta. La sacamos con sus ocho primeras palabras en clave y después leímos las doce siguientes sin cambiarla. Pero esas doce las habíamos visto al copiar: no se apartaron antes. Un [programa](analisis/leer_zaragoza.py) lo repite. Con las doce, la clave da 8 palabras que están en el *Quijote*; la mejor de las otras 119 maneras de repartir las vocales da 7. Las claves 54321 y 12345 no dan ninguna de las 20. El margen es corto porque las palabras cortas, como «el», «ella» o «ven», salen también con otras claves.
 - **La clave de H. de A. (58 a 92 y 94 a 98), probada aparte.** La sacamos con cuatro anuncios de diciembre ([59](#a59) a [62](#a62)) y la dejamos escrita. Después la probamos sin tocarla con otros dos: el del 30 de diciembre ([63](#a63)), copiado antes de tener la clave, que no sirvió para sacar ningún signo, y el del 26 de noviembre ([58](#a58)), que encontramos ya con la clave escrita. Salen «entierro», «dichos», «va con capa», «con gabán», «con locura», «o más que tú» y «la niebla». Un [programa](analisis/leer_hda.py) lo repite: en esos dos anuncios, el 71 % de las letras forma palabras del *Quijote* de tres letras o más; con 1000 claves al azar de los mismos signos, la media es el 5 % y la mejor, el 28 %. Hay erratas de imprenta, explicadas en cada ficha: cuatro veces un 6 donde hace falta una a, y algún signo suelto. Después de publicar aparecieron tres más. El del 20 de octubre ([64](#a64)) y el del 23 ([66](#a66)) salen con la clave sin tocar («cure», «con locura», «salir cuando», «estoi desesperado»); de 1000 claves al azar, ninguna los iguala. El del 4 de octubre ([65](#a65)) tiene además palabras al revés: con la clave, y dejando que cada palabra vaya derecha o al revés, el 85 % de las letras forma palabras (el 46 % si no se deja); con 1000 claves al azar y la misma libertad, la mejor llega al 49 %. En los otros anuncios de la serie, dejar dar la vuelta sube como mucho 11 puntos; en este, 39. Luego probamos la vuelta, con la prueba escrita antes, en cuatro anuncios de septiembre que no se usaron para formularla ([67](#a67) a [70](#a70)): con la clave, el 75 % de sus letras forma palabras (el 46 % sin dar la vuelta); de 1000 claves al azar con la misma libertad, la mejor llega al 47 %. La vuelta pasa la prueba. Las lecturas del 65 y de los de septiembre siguen siendo en parte: hay grupos sin leer y signos que no cuadran. Al repasar noviembre y diciembre con un detector nuevo aparecieron seis más ([71](#a71) a [76](#a76)), que no se usaron para nada: con la clave sin tocar, el 66 % de sus letras forma palabras; con 1000 claves al azar, la media es el 5 % y la mejor, el 26 %. Llevan las mismas erratas de imprenta, explicadas en cada ficha. En abril de 1910 aparecieron seis más con cuatro signos nuevos: cifras solas entre paréntesis. Los sacamos de uno solo, el del 3 de abril ([77](#a77)): (9) = n, (7) = s, (2) = d y (6) = c. Los otros cinco ([78](#a78) a [82](#a82)) los copiamos después de escribir la clave: con ella, el 57 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 30 %. Si los paréntesis se leen como la cifra de 1909 que llevan dentro, baja al 35 %. La prueba estaba escrita antes de medir. En mayo de 1910 el detector encontró cinco más ([83](#a83) a [87](#a87)). Con la clave de abril sin tocar, el 64 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 28 %. En el del 7 de mayo ([84](#a84)) tres palabras piden que el 6 sin paréntesis sea b y no c: «tranbía», «abiertos» y «buenos». En abril ya había dos 6 así, apuntados como erratas ([80](#a80) y [82](#a82)). Lo probamos, con la prueba escrita antes, en los tres anuncios encontrados después ([85](#a85) a [87](#a87)): de las 25 letras, la que más palabras da para el 6 suelto es la v, con el 72 %; la c, la de 1909, da el 61 %. La b queda más abajo porque el *Quijote* escribe con v «tranvía», «olvides» o «veamos». Para H. de A. son la misma letra: escribe «abisto» por «ha visto». En junio de 1910 el detector encontró cinco más ([88](#a88) a [92](#a92)), que copiamos de la página antes de medir. Con la clave de mayo sin tocar, el 66 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 31 %. La prueba estaba escrita antes de medir. En septiembre de 1910 apareció uno más ([94](#a94)), copiado de la página antes de medir (al copiarlo ya se reconocían algunas palabras). Con la clave de mayo sin tocar, y la copia tal cual, con sus erratas y sus grupos sin leer, el 35 % de sus letras forma palabras; con 1000 claves al azar, la media es el 4 % y la mejor, el 32 %. Ninguna lo iguala, pero la distancia es corta: un tercio del anuncio no se lee. En octubre aparecieron cuatro más, cada uno con su prueba escrita antes de medir. El del 3 de octubre ([95](#a95)) se lee entero con la clave de mayo sin tocar: el 68 % de sus letras forma palabras; con 1000 claves al azar, la media es el 6 % y la mejor, el 46 %. El del 4 ([96](#a96)) va medio en claro y solo tiene 27 signos en clave: forman palabras el 44 %, pero 9 de 1000 claves al azar llegan a eso. Con tan poco, la prueba no decide; su lectura se apoya en la clave probada en los demás. Los del 19 ([97](#a97)) y el 27 ([98](#a98)) también van medio en claro: el 67 % y el 84 % de sus letras en clave forman palabras; de 1000 claves al azar, una llega al 67 % y ninguna al 84 %.
 - **La clave de F. B. (93), probada en parte.** Es un solo anuncio, así que la probamos dentro de él. Escribimos la clave solo con la línea 3 y el principio de la 4 («enseguida», «triste», «sin», «noticias») y la aplicamos sin tocarla al resto. El resto no estaba tapado: lo habíamos visto al copiarlo. Un [programa](analisis/leer_fb.py) lo mide: en el resto, el 44 % de las letras forma palabras del *Quijote* de tres letras o más; con 1000 claves al azar de los mismos signos, la media es el 5 % y la mejor, el 32 %. La prueba estaba escrita antes de medir. Salen «paradero», «darse» y «de»; «noticia», «importante» y «dime» llevan erratas. Tres cifras, el 2, el 3 y el 4, solo salen en palabras sin probar o sin leer. Después, a propuesta de Cyphersolver ([aviso 5651](https://github.com/dbourdeau/cyphersolver/issues/5651)), volvimos a mirar seis signos en la página: corregimos tres en la copia y damos como dudosas «darte», «detalles» y «besos», que no entran en esta prueba.
-- **Entero o casi.** 54 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 43 palabras dudosas, marcadas con [?].
+- **Entero o casi.** 55 anuncios se leen enteros. En los demás hay algún hueco o alguna de las 44 palabras dudosas, marcadas con [?].
 - **Deducido.** Que los 22 anuncios de 1908-1909 sean de la misma pareja, y qué significan S, C y H. Que H. de A. sea el mismo novio, y qué son los «dichos». En *Nuevo Mundo*, que C. conteste a Radamés y qué son las «señalitas» y «la general».
 - **Sin ver.** El de *ABC* solo se puede consultar en los ordenadores de la BNE. Lo copiamos del trozo que enseña el buscador.
 - **Faltan anuncios, casi seguro.** El buscador de la BNE solo encuentra lo que la máquina leyó bien, y estos anuncios los lee mal. No hemos encontrado ninguno entre 1914 y 1939; eso no prueba que no los hubiera ([qué hemos mirado hasta la guerra](#despues) y [durante la guerra](guerra.es.md#mirado)). Se probaron pocas claves, todas sencillas.
